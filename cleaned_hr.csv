@@ -1,0 +1,1460 @@
+EmployeeNumber,Age,Attrition,AttritionCount,BusinessTravel,Department,DistanceFromHome,EducationField,Gender,HourlyRate,JobRole,JobSatisfactionRating,WorkLifeBalanceRating,PerformanceRating,MaritalStatus,MonthlyIncome,OverTime,PercentSalaryHike,YearsAtCompany,YearsSinceLastPromotion,AgeGroup,AttritionFlag
+EM010,59,No,0,Travel_Rarely,Research & Development,3,Medical,Female,81,Laboratory Technician,1,2,4,Married,2670.0,Yes,20,1,0,Over 45,0
+EM011,30,No,0,Travel_Rarely,Research & Development,24,Life Sciences,Male,67,Laboratory Technician,3,3,4,Divorced,2693.0,No,22,1,0,25-34,0
+EM039,33,No,0,Travel_Rarely,Research & Development,2,Medical,Male,78,Laboratory Technician,4,3,3,Single,2496.0,No,11,1,0,25-34,0
+EM042,39,Yes,1,Travel_Rarely,Sales,5,Technical Degree,Male,56,Sales Representative,4,4,3,Married,2086.0,No,14,1,0,35-45,1
+EM051,36,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Female,82,Research Scientist,1,4,3,Married,3419.0,Yes,14,1,0,35-45,0
+EM053,35,No,0,Travel_Rarely,Research & Development,4,Other,Male,75,Laboratory Technician,4,3,3,Divorced,1951.0,No,12,1,0,35-45,0
+EM054,27,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,33,Laboratory Technician,1,3,3,Divorced,2341.0,No,13,1,0,25-34,0
+EM055,26,Yes,1,Travel_Rarely,Research & Development,25,Life Sciences,Male,48,Laboratory Technician,3,2,3,Single,2293.0,No,12,1,0,25-34,1
+EM061,37,No,0,Travel_Rarely,Research & Development,19,Life Sciences,Male,73,Research Scientist,2,3,4,Married,3022.0,No,21,1,0,35-45,0
+EM063,35,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,36,Laboratory Technician,4,3,3,Married,2269.0,No,19,1,0,35-45,0
+EM064,48,Yes,1,Travel_Rarely,Research & Development,1,Life Sciences,Male,98,Laboratory Technician,3,3,3,Single,5381.0,Yes,13,1,0,Over 45,1
+EM086,45,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,59,Research Scientist,1,3,3,Divorced,9724.0,No,17,1,0,35-45,0
+EM090,36,Yes,1,Travel_Rarely,Research & Development,9,Medical,Male,79,Research Scientist,3,2,3,Married,3388.0,Yes,17,1,0,35-45,1
+EM097,36,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,55,Laboratory Technician,4,3,3,Married,3038.0,No,12,1,0,35-45,0
+EM0134,32,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,71,Research Scientist,1,3,3,Single,2956.0,No,13,1,0,25-34,0
+EM0151,34,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,45,Research Scientist,2,3,3,Divorced,4505.0,No,15,1,0,25-34,0
+EM0155,36,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Female,39,Laboratory Technician,4,3,4,Divorced,2835.0,No,22,1,0,35-45,0
+EM0201,19,No,0,Travel_Rarely,Research & Development,3,Medical,Female,79,Laboratory Technician,2,3,3,Single,1483.0,No,14,1,0,Under 25,0
+EM0211,51,No,0,Travel_Rarely,Research & Development,7,Medical,Male,34,Manufacturing Director,3,3,3,Married,6132.0,No,17,1,0,Over 45,0
+EM0214,58,No,0,Travel_Rarely,Research & Development,9,Medical,Female,75,Research Scientist,2,2,4,Married,3346.0,Yes,20,1,0,Over 45,0
+EM0261,35,Yes,1,Travel_Rarely,Research & Development,23,Life Sciences,Male,50,Manufacturing Director,3,3,3,Married,5916.0,Yes,13,1,0,35-45,1
+EM0271,38,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,88,Manufacturing Director,3,3,3,Married,6553.0,No,14,1,0,35-45,0
+EM0282,38,Yes,1,Travel_Rarely,Research & Development,29,Medical,Male,70,Healthcare Representative,1,3,3,Married,6673.0,Yes,19,1,0,35-45,1
+EM0298,41,No,0,Travel_Rarely,Sales,6,Life Sciences,Female,75,Manager,4,3,3,Single,13591.0,Yes,18,1,0,35-45,0
+EM0309,59,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Male,70,Research Scientist,4,3,3,Married,2177.0,No,17,1,0,Over 45,0
+EM0334,41,No,0,Travel_Rarely,Research & Development,19,Life Sciences,Male,36,Research Scientist,1,2,3,Divorced,3072.0,No,16,1,0,35-45,0
+EM0353,51,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,96,Research Scientist,4,2,3,Married,2723.0,No,11,1,0,Over 45,0
+EM0445,39,Yes,1,Travel_Rarely,Sales,3,Medical,Female,41,Sales Executive,3,2,3,Married,4907.0,Yes,18,1,0,35-45,1
+EM0451,43,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Female,43,Healthcare Representative,1,2,3,Married,9985.0,No,16,1,0,35-45,0
+EM0468,42,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Female,44,Research Director,4,3,3,Single,15992.0,No,14,1,0,35-45,0
+EM0477,42,No,0,Travel_Rarely,Research & Development,2,Other,Male,98,Healthcare Representative,4,3,4,Single,6781.0,No,23,1,0,35-45,0
+EM0485,33,Yes,1,Travel_Rarely,Sales,5,Marketing,Female,34,Sales Representative,3,3,3,Single,2851.0,Yes,13,1,0,25-34,1
+EM0494,21,Yes,1,Travel_Rarely,Sales,12,Life Sciences,Female,90,Sales Representative,2,3,3,Single,2716.0,No,15,1,0,Under 25,1
+EM0496,35,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,97,Healthcare Representative,2,3,3,Single,6540.0,No,19,1,0,35-45,0
+EM0508,30,No,0,Travel_Rarely,Sales,2,Technical Degree,Male,72,Sales Representative,2,3,3,Married,2476.0,No,18,1,0,25-34,0
+EM0518,37,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,49,Manufacturing Director,2,2,3,Single,4197.0,Yes,12,1,0,35-45,0
+EM0521,40,No,0,Travel_Rarely,Research & Development,2,Medical,Female,78,Laboratory Technician,3,3,4,Married,3448.0,No,22,1,0,35-45,0
+EM0566,19,Yes,1,Travel_Rarely,Human Resources,2,Technical Degree,Male,52,HR,4,4,3,Single,2564.0,No,12,1,0,Under 25,1
+EM0568,57,No,0,Travel_Rarely,Sales,29,Marketing,Male,56,Manager,4,2,3,Divorced,14118.0,No,12,1,0,Over 45,0
+EM0578,54,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,42,Laboratory Technician,3,3,3,Single,3780.0,No,11,1,0,Over 45,0
+EM0622,26,Yes,1,Travel_Rarely,Research & Development,24,Technical Degree,Male,66,Laboratory Technician,4,1,3,Single,2340.0,Yes,18,1,0,25-34,1
+EM0634,38,No,0,Travel_Rarely,Research & Development,10,Medical,Female,76,Healthcare Representative,3,3,3,Married,9824.0,No,19,1,0,35-45,0
+EM0643,24,No,0,Travel_Rarely,Research & Development,17,Other,Male,94,Laboratory Technician,2,3,4,Married,2127.0,No,21,1,0,Under 25,0
+EM0657,20,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,83,Research Scientist,2,4,3,Single,2836.0,No,13,1,0,Under 25,0
+EM0661,43,No,0,Travel_Rarely,Research & Development,6,Other,Male,50,Research Director,4,2,3,Divorced,16627.0,Yes,14,1,0,35-45,0
+EM0715,37,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,80,Research Scientist,4,3,3,Single,4680.0,No,17,1,0,35-45,0
+EM0743,38,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,81,Manufacturing Director,3,4,3,Single,7861.0,Yes,14,1,0,35-45,0
+EM0749,29,No,0,Travel_Rarely,Sales,10,Life Sciences,Male,99,Sales Representative,3,3,3,Single,2642.0,No,11,1,0,25-34,0
+EM0773,38,No,0,Travel_Rarely,Research & Development,2,Medical,Male,92,Research Scientist,3,1,3,Married,3057.0,Yes,13,1,0,35-45,0
+EM0816,29,Yes,1,Travel_Rarely,Research & Development,1,Life Sciences,Female,36,Laboratory Technician,1,3,3,Married,2319.0,Yes,11,1,0,25-34,1
+EM0834,45,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,95,Research Scientist,3,3,3,Single,2274.0,No,14,1,0,35-45,0
+EM0868,37,No,0,Travel_Rarely,Sales,16,Marketing,Male,66,Sales Executive,3,3,3,Divorced,6334.0,No,19,1,0,35-45,0
+EM0911,32,Yes,1,Travel_Rarely,Research & Development,25,Life Sciences,Male,87,Laboratory Technician,4,1,4,Single,2795.0,Yes,24,1,0,25-34,1
+EM0920,43,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,55,Manufacturing Director,2,4,4,Divorced,4765.0,No,21,1,0,35-45,0
+EM0923,21,Yes,1,Travel_Rarely,Research & Development,18,Other,Female,65,Research Scientist,4,2,3,Single,2693.0,No,19,1,0,Under 25,1
+EM0933,27,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Female,76,Research Scientist,3,3,3,Single,2318.0,No,19,1,0,25-34,0
+EM0952,25,Yes,1,Travel_Rarely,Sales,19,Marketing,Male,36,Sales Representative,2,3,3,Married,2413.0,Yes,18,1,0,25-34,1
+EM0954,40,No,0,Travel_Rarely,Sales,10,Marketing,Male,67,Sales Executive,2,2,3,Divorced,9705.0,No,12,1,0,35-45,0
+EM0959,19,Yes,1,Travel_Rarely,Sales,21,Other,Male,37,Sales Representative,2,4,3,Single,2121.0,Yes,13,1,0,Under 25,1
+EM0960,20,Yes,1,Travel_Rarely,Research & Development,4,Technical Degree,Male,84,Laboratory Technician,1,3,3,Single,2973.0,No,19,1,0,Under 25,1
+EM0977,58,Yes,1,Travel_Rarely,Research & Development,2,Technical Degree,Male,51,Research Scientist,3,3,4,Single,2479.0,No,24,1,0,Over 45,1
+EM01016,20,Yes,1,Travel_Rarely,Research & Development,11,Medical,Female,98,Research Scientist,1,3,3,Single,2600.0,Yes,15,1,0,Under 25,1
+EM01029,42,No,0,Travel_Rarely,Sales,5,Marketing,Male,90,Manager,3,4,3,Married,18303.0,No,13,1,0,35-45,0
+EM01030,50,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,64,Laboratory Technician,4,3,3,Married,2380.0,No,18,1,0,Over 45,0
+EM01033,37,Yes,1,Travel_Rarely,Research & Development,11,Medical,Female,61,Healthcare Representative,2,1,3,Married,4777.0,No,15,1,0,35-45,1
+EM01036,38,No,0,Travel_Rarely,Sales,3,Life Sciences,Male,42,Sales Executive,4,3,3,Single,6861.0,Yes,12,1,0,35-45,0
+EM01052,36,Yes,1,Travel_Rarely,Research & Development,15,Other,Male,81,Laboratory Technician,3,2,3,Divorced,4834.0,No,14,1,0,35-45,1
+EM01055,34,No,0,Travel_Rarely,Sales,10,Life Sciences,Female,87,Sales Representative,3,3,3,Married,2220.0,Yes,19,1,0,25-34,0
+EM01056,28,No,0,Travel_Rarely,Sales,10,Medical,Male,74,Sales Representative,2,3,4,Married,1052.0,No,22,1,0,25-34,0
+EM01076,43,No,0,Travel_Rarely,Sales,25,Medical,Male,79,Sales Executive,4,3,3,Divorced,10798.0,No,13,1,0,35-45,0
+EM01105,37,No,0,Travel_Rarely,Sales,10,Life Sciences,Female,88,Sales Executive,4,3,3,Divorced,6694.0,Yes,14,1,0,35-45,0
+EM01107,26,Yes,1,Travel_Rarely,Research & Development,21,Medical,Male,37,Laboratory Technician,3,2,4,Divorced,2377.0,No,20,1,0,25-34,1
+EM01125,38,No,0,Travel_Rarely,Sales,2,Marketing,Male,32,Sales Executive,2,3,3,Single,7351.0,No,16,1,0,35-45,0
+EM01148,42,No,0,Travel_Rarely,Research & Development,29,Medical,Male,56,Laboratory Technician,4,3,3,Single,4272.0,No,19,1,0,35-45,0
+EM01158,41,No,0,Travel_Rarely,Research & Development,12,Life Sciences,Male,46,Laboratory Technician,4,3,3,Married,4766.0,Yes,11,1,0,35-45,0
+EM01175,28,Yes,1,Travel_Rarely,Research & Development,12,Life Sciences,Female,79,Laboratory Technician,4,2,3,Married,2515.0,Yes,11,1,0,25-34,1
+EM01193,19,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,54,Research Scientist,1,3,4,Single,2552.0,No,25,1,0,Under 25,0
+EM01219,24,Yes,1,Travel_Rarely,Research & Development,17,Life Sciences,Female,97,Laboratory Technician,2,1,3,Married,2210.0,No,13,1,0,Under 25,1
+EM01256,49,No,0,Travel_Rarely,Research & Development,4,Medical,Male,85,Manager,3,4,3,Married,18711.0,No,13,1,0,Over 45,0
+EM01258,48,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,76,Laboratory Technician,2,2,3,Single,2559.0,No,11,1,0,Over 45,0
+EM01263,48,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,76,Research Director,4,4,3,Single,18265.0,No,12,1,0,Over 45,0
+EM01265,34,No,0,Travel_Rarely,Research & Development,20,Technical Degree,Female,89,Research Scientist,3,2,3,Married,2585.0,No,17,1,0,25-34,0
+EM01269,19,No,0,Travel_Rarely,Research & Development,25,Life Sciences,Female,57,Research Scientist,4,3,3,Single,2994.0,Yes,12,1,0,Under 25,0
+EM01270,23,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,47,Research Scientist,3,3,4,Married,1223.0,No,22,1,0,Under 25,0
+EM01292,42,No,0,Travel_Rarely,Research & Development,7,Medical,Female,78,Research Scientist,2,3,3,Married,2372.0,Yes,16,1,0,35-45,0
+EM01364,27,No,0,Travel_Rarely,Sales,11,Medical,Female,98,Sales Representative,4,3,3,Married,2534.0,No,14,1,0,25-34,0
+EM01433,31,Yes,1,Travel_Rarely,Research & Development,8,Life Sciences,Female,34,Research Scientist,2,4,3,Single,1261.0,No,12,1,0,25-34,1
+EM01492,35,No,0,Travel_Rarely,Sales,7,Life Sciences,Male,76,Sales Representative,3,3,3,Married,2404.0,No,13,1,0,35-45,0
+EM01506,28,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,72,Research Scientist,3,1,3,Divorced,1563.0,No,14,1,0,25-34,0
+EM01542,42,No,0,Travel_Rarely,Research & Development,2,Medical,Male,68,Laboratory Technician,2,3,3,Married,4841.0,No,14,1,0,35-45,0
+EM01551,24,No,0,Travel_Rarely,Research & Development,21,Technical Degree,Male,57,Laboratory Technician,1,3,3,Divorced,2296.0,No,14,1,0,Under 25,0
+EM01558,29,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,91,Research Scientist,3,2,3,Married,2451.0,No,18,1,0,25-34,0
+EM01569,35,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Female,69,Laboratory Technician,1,3,3,Divorced,2074.0,Yes,12,1,0,35-45,1
+EM01577,34,No,0,Travel_Rarely,Research & Development,7,Medical,Male,35,Research Scientist,4,1,3,Single,2972.0,No,13,1,0,25-34,0
+EM01581,26,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Female,89,Research Scientist,4,3,4,Married,2061.0,No,21,1,0,25-34,0
+EM01585,36,No,0,Travel_Rarely,Sales,1,Life Sciences,Female,73,Sales Executive,3,3,3,Single,6815.0,No,13,1,0,35-45,0
+EM01591,50,No,0,Travel_Rarely,Sales,9,Marketing,Male,59,Manager,3,3,3,Married,19331.0,Yes,16,1,0,Over 45,0
+EM01595,42,No,0,Travel_Rarely,Research & Development,9,Other,Male,93,Manager,4,3,4,Single,19613.0,No,22,1,0,35-45,0
+EM01601,35,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,63,Laboratory Technician,4,2,3,Married,2690.0,No,18,1,0,35-45,0
+EM01604,28,Yes,1,Travel_Rarely,Research & Development,24,Medical,Male,51,Laboratory Technician,2,3,3,Married,2408.0,Yes,17,1,0,25-34,1
+EM01692,32,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Male,95,Laboratory Technician,2,3,3,Single,1393.0,No,12,1,0,25-34,1
+EM01714,24,Yes,1,Travel_Rarely,Human Resources,22,Human Resources,Male,58,HR,3,3,3,Married,1555.0,No,11,1,0,Under 25,1
+EM01724,40,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,92,Manufacturing Director,1,3,3,Married,6516.0,Yes,16,1,0,35-45,0
+EM01761,31,Yes,1,Travel_Rarely,Sales,16,Marketing,Male,70,Sales Executive,3,3,3,Married,8161.0,No,13,1,0,25-34,1
+EM01762,29,No,0,Travel_Rarely,Research & Development,4,Technical Degree,Female,91,Research Scientist,1,3,3,Divorced,2109.0,No,13,1,0,25-34,0
+EM01770,55,No,0,Travel_Rarely,Research & Development,2,Medical,Male,60,Research Director,1,3,3,Married,19038.0,No,12,1,0,Over 45,0
+EM01783,22,Yes,1,Travel_Rarely,Research & Development,8,Medical,Female,79,Laboratory Technician,1,3,3,Married,2398.0,Yes,17,1,0,Under 25,1
+EM01842,31,Yes,1,Travel_Rarely,Human Resources,18,Human Resources,Male,89,HR,1,3,3,Married,2956.0,No,17,1,0,25-34,1
+EM01847,36,No,0,Travel_Rarely,Research & Development,2,Other,Female,73,Research Scientist,2,3,4,Married,6962.0,Yes,22,1,0,35-45,0
+EM01865,29,No,0,Travel_Rarely,Human Resources,6,Medical,Male,87,Human Resources,2,3,3,Married,2804.0,No,11,1,0,25-34,0
+EM01875,28,No,0,Travel_Rarely,Sales,3,Medical,Female,78,Sales Representative,2,3,3,Married,2856.0,No,19,1,0,25-34,0
+EM01876,30,Yes,1,Travel_Rarely,Sales,9,Medical,Male,89,Sales Representative,4,2,3,Single,1081.0,No,13,1,0,25-34,1
+EM01878,22,Yes,1,Travel_Rarely,Research & Development,7,Life Sciences,Male,75,Research Scientist,2,3,4,Single,2472.0,Yes,23,1,0,Under 25,1
+EM01938,58,No,0,Travel_Rarely,Sales,21,Life Sciences,Female,72,Manager,4,2,3,Married,17875.0,Yes,13,1,0,Over 45,0
+EM01961,38,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,59,Sales Representative,1,2,3,Single,2858.0,No,14,1,0,35-45,0
+EM01966,32,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,56,Manufacturing Director,4,3,4,Single,9679.0,No,24,1,0,25-34,0
+EM01974,31,No,0,Travel_Rarely,Research & Development,2,Medical,Female,59,Laboratory Technician,4,3,3,Divorced,1129.0,Yes,11,1,0,25-34,0
+EM02012,40,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,83,Laboratory Technician,4,2,3,Married,2406.0,No,19,1,0,35-45,0
+EM022,22,No,0,Non-Travel,Research & Development,16,Medical,Male,96,Laboratory Technician,4,2,3,Divorced,2935.0,Yes,13,1,0,Under 25,0
+EM0139,37,No,0,Non-Travel,Research & Development,2,Life Sciences,Male,100,Healthcare Representative,4,4,3,Divorced,5163.0,No,14,1,0,35-45,0
+EM0224,27,No,0,Non-Travel,Research & Development,3,Medical,Male,79,Research Scientist,3,2,3,Divorced,2566.0,Yes,15,1,0,25-34,0
+EM0342,37,Yes,1,Travel_Frequently,Research & Development,10,Medical,Male,61,Manufacturing Director,3,3,3,Divorced,10048.0,No,11,1,0,35-45,1
+EM0392,44,Yes,1,Travel_Frequently,Research & Development,24,Life Sciences,Male,43,Laboratory Technician,3,1,4,Divorced,3161.0,Yes,22,1,0,35-45,1
+EM0407,36,No,0,Travel_Frequently,Research & Development,18,Life Sciences,Male,81,Laboratory Technician,4,3,3,Married,3688.0,No,18,1,0,35-45,0
+EM0479,36,No,0,Non-Travel,Sales,1,Medical,Female,45,Sales Executive,4,3,3,Single,6653.0,No,15,1,0,35-45,0
+EM0487,46,No,0,Non-Travel,Research & Development,7,Medical,Female,30,Manufacturing Director,3,4,3,Married,5258.0,No,14,1,0,Over 45,0
+EM0514,30,Yes,1,Travel_Frequently,Research & Development,4,Technical Degree,Male,40,Research Scientist,4,3,4,Single,2285.0,Yes,23,1,0,25-34,1
+EM0556,38,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,42,Laboratory Technician,4,3,4,Married,1702.0,Yes,23,1,0,35-45,0
+EM0587,31,Yes,1,Travel_Frequently,Research & Development,20,Life Sciences,Male,66,Healthcare Representative,3,3,3,Married,9824.0,No,12,1,0,25-34,1
+EM0615,40,No,0,Non-Travel,Sales,28,Other,Male,58,Sales Executive,1,3,3,Divorced,10932.0,No,15,1,0,35-45,0
+EM0648,30,Yes,1,Travel_Frequently,Sales,12,Life Sciences,Male,74,Sales Representative,1,4,3,Married,2033.0,No,18,1,0,25-34,1
+EM0680,30,No,0,Travel_Frequently,Research & Development,3,Medical,Female,71,Research Scientist,3,3,4,Divorced,2083.0,No,20,1,0,25-34,0
+EM0684,45,Yes,1,Travel_Frequently,Sales,26,Life Sciences,Female,100,Sales Executive,1,3,3,Married,4286.0,No,14,1,0,35-45,1
+EM0704,35,No,0,Non-Travel,Research & Development,3,Life Sciences,Male,41,Laboratory Technician,3,3,3,Married,1281.0,No,18,1,0,35-45,0
+EM0771,35,No,0,Non-Travel,Research & Development,2,Life Sciences,Female,61,Healthcare Representative,1,4,3,Divorced,5093.0,No,11,1,0,35-45,0
+EM0812,24,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,60,Laboratory Technician,2,3,3,Divorced,2694.0,No,11,1,0,Under 25,0
+EM0832,40,No,0,Travel_Frequently,Research & Development,16,Medical,Male,51,Laboratory Technician,3,3,3,Single,5094.0,No,14,1,0,35-45,0
+EM0918,58,Yes,1,Travel_Frequently,Research & Development,2,Life Sciences,Male,57,Laboratory Technician,4,2,3,Divorced,2380.0,Yes,14,1,0,Over 45,1
+EM0964,40,No,0,Travel_Frequently,Research & Development,9,Medical,Male,35,Research Scientist,2,3,3,Divorced,3617.0,Yes,14,1,0,35-45,0
+EM0986,40,Yes,1,Non-Travel,Sales,24,Life Sciences,Female,100,Sales Executive,2,2,3,Single,13194.0,Yes,16,1,0,35-45,1
+EM01111,28,Yes,1,Travel_Frequently,Research & Development,1,Medical,Male,45,Laboratory Technician,2,3,3,Divorced,2596.0,No,15,1,0,25-34,1
+EM01180,40,No,0,Travel_Frequently,Research & Development,26,Medical,Female,92,Research Scientist,4,1,3,Married,4422.0,Yes,13,1,0,35-45,0
+EM01190,32,No,0,Non-Travel,Sales,2,Life Sciences,Female,76,Sales Representative,1,3,3,Divorced,2827.0,No,12,1,0,25-34,0
+EM01210,41,Yes,1,Non-Travel,Research & Development,5,Life Sciences,Male,95,Research Scientist,1,1,3,Divorced,2107.0,No,17,1,0,35-45,1
+EM01242,42,No,0,Travel_Frequently,Research & Development,26,Medical,Female,60,Research Director,1,3,3,Married,13191.0,Yes,17,1,0,35-45,0
+EM01248,19,Yes,1,Non-Travel,Research & Development,10,Medical,Female,96,Research Scientist,2,4,4,Single,1859.0,Yes,25,1,0,Under 25,1
+EM01379,31,Yes,1,Travel_Frequently,Sales,2,Life Sciences,Female,90,Sales Representative,4,4,3,Single,2785.0,No,14,1,0,25-34,1
+EM01427,31,Yes,1,Travel_Frequently,Sales,1,Life Sciences,Female,50,Sales Representative,3,3,3,Single,1359.0,No,12,1,0,25-34,1
+EM01458,39,Yes,1,Non-Travel,Research & Development,2,Life Sciences,Female,54,Laboratory Technician,1,4,4,Single,3646.0,Yes,23,1,0,35-45,1
+EM01481,44,No,0,Travel_Frequently,Sales,1,Marketing,Female,79,Sales Executive,3,2,3,Married,4768.0,No,12,1,0,35-45,0
+EM01482,30,No,0,Non-Travel,Research & Development,7,Technical Degree,Male,64,Research Scientist,3,2,3,Divorced,1274.0,No,13,1,0,25-34,0
+EM01495,24,No,0,Non-Travel,Sales,13,Life Sciences,Female,78,Sales Representative,2,3,3,Married,2033.0,No,13,1,0,Under 25,0
+EM01731,47,No,0,Non-Travel,Sales,2,Marketing,Male,87,Sales Executive,2,1,3,Married,4978.0,No,11,1,0,Over 45,0
+EM01767,43,Yes,1,Travel_Frequently,Research & Development,17,Technical Degree,Male,38,Research Scientist,3,3,3,Married,2437.0,Yes,16,1,0,35-45,1
+EM01928,29,Yes,1,Travel_Frequently,Sales,24,Technical Degree,Male,45,Sales Representative,1,3,3,Single,1091.0,No,17,1,0,25-34,1
+EM01944,27,Yes,1,Travel_Frequently,Human Resources,22,Human Resources,Female,58,Human Resources,2,3,3,Married,2863.0,No,12,1,0,25-34,1
+EM01994,33,No,0,Non-Travel,Research & Development,1,Medical,Male,59,Laboratory Technician,3,2,3,Divorced,2008.0,No,12,1,0,25-34,0
+EM062,46,No,0,Travel_Frequently,Sales,5,Marketing,Male,98,Sales Executive,4,3,4,Single,5772.0,Yes,21,9,0,Over 45,0
+EM085,36,No,0,Travel_Frequently,Research & Development,11,Life Sciences,Male,95,Manufacturing Director,2,3,3,Single,6499.0,No,13,6,0,35-45,0
+EM0129,28,No,0,Non-Travel,Sales,4,Medical,Male,43,Sales Executive,3,4,3,Married,4221.0,No,15,5,0,25-34,0
+EM0141,50,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,73,Research Director,2,2,3,Married,18172.0,Yes,19,8,0,Over 45,0
+EM0147,34,Yes,1,Travel_Frequently,Research & Development,7,Life Sciences,Male,66,Laboratory Technician,3,3,4,Single,6074.0,Yes,24,9,0,25-34,1
+EM0159,30,No,0,Travel_Frequently,Research & Development,23,Life Sciences,Male,96,Research Scientist,3,2,4,Divorced,2613.0,No,25,10,0,25-34,0
+EM0160,33,No,0,Non-Travel,Sales,22,Marketing,Male,95,Sales Executive,2,4,3,Married,6146.0,No,13,7,0,25-34,0
+EM0179,51,Yes,1,Travel_Frequently,Research & Development,8,Life Sciences,Male,53,Manufacturing Director,4,3,3,Single,10650.0,No,15,4,0,Over 45,1
+EM0195,32,No,0,Travel_Frequently,Sales,9,Medical,Male,35,Sales Executive,4,4,3,Divorced,4668.0,No,17,8,0,25-34,0
+EM0208,29,No,0,Non-Travel,Research & Development,1,Technical Degree,Male,41,Manufacturing Director,3,3,3,Married,4319.0,No,13,10,0,25-34,0
+EM0235,19,Yes,1,Travel_Frequently,Sales,1,Technical Degree,Female,100,Sales Representative,1,4,4,Single,2325.0,No,21,0,0,Under 25,1
+EM0270,42,No,0,Non-Travel,Research & Development,21,Medical,Female,36,Manufacturing Director,3,3,3,Divorced,5265.0,No,16,5,0,35-45,0
+EM0287,40,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,63,Healthcare Representative,4,1,3,Married,4876.0,No,14,3,0,35-45,0
+EM0293,27,No,0,Travel_Frequently,Sales,20,Life Sciences,Female,90,Sales Executive,3,3,3,Single,9981.0,No,14,7,0,25-34,0
+EM0299,30,Yes,1,Travel_Frequently,Sales,26,Marketing,Female,52,Sales Executive,1,2,3,Single,6696.0,No,15,6,0,25-34,1
+EM0306,37,No,0,Travel_Frequently,Research & Development,11,Other,Male,47,Research Director,4,3,3,Divorced,12185.0,Yes,14,10,0,35-45,0
+EM0314,35,No,0,Travel_Frequently,Sales,1,Marketing,Female,92,Sales Executive,3,4,3,Single,8789.0,No,14,10,0,35-45,0
+EM0341,45,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Male,77,Manufacturing Director,3,3,3,Married,6434.0,No,17,3,0,35-45,0
+EM0359,32,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Male,100,Laboratory Technician,2,1,4,Married,2794.0,No,20,5,0,25-34,0
+EM0380,37,No,0,Non-Travel,Research & Development,1,Medical,Female,80,Research Director,4,3,3,Divorced,13603.0,Yes,18,5,0,35-45,0
+EM0388,29,No,0,Travel_Frequently,Sales,2,Life Sciences,Male,44,Sales Executive,4,2,3,Single,4554.0,No,18,10,0,25-34,0
+EM0419,36,No,0,Non-Travel,Research & Development,24,Life Sciences,Female,47,Laboratory Technician,2,3,3,Married,5674.0,No,15,9,0,35-45,0
+EM0446,33,No,0,Travel_Frequently,Sales,10,Marketing,Male,46,Sales Executive,4,2,3,Single,4682.0,No,14,7,0,25-34,0
+EM0448,43,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Female,82,Laboratory Technician,3,4,3,Divorced,5257.0,No,11,9,0,35-45,0
+EM0450,54,No,0,Travel_Frequently,Research & Development,20,Life Sciences,Female,31,Research Scientist,3,2,3,Single,4869.0,No,12,4,0,Over 45,0
+EM0467,47,No,0,Travel_Frequently,Sales,4,Medical,Male,99,Sales Representative,3,3,3,Single,2976.0,No,19,0,0,Over 45,0
+EM0469,29,No,0,Non-Travel,Sales,2,Life Sciences,Male,61,Sales Executive,3,2,3,Married,4649.0,No,14,4,0,25-34,0
+EM0502,34,Yes,1,Non-Travel,Sales,19,Marketing,Male,67,Sales Executive,4,2,3,Single,5304.0,Yes,13,5,0,25-34,1
+EM0510,26,Yes,1,Travel_Frequently,Research & Development,3,Technical Degree,Male,73,Research Scientist,1,3,4,Single,3102.0,No,22,6,0,25-34,1
+EM0547,42,No,0,Travel_Frequently,Research & Development,29,Life Sciences,Female,92,Research Scientist,3,3,3,Divorced,4556.0,No,11,5,0,35-45,0
+EM0551,42,No,0,Travel_Frequently,Research & Development,28,Technical Degree,Female,88,Healthcare Representative,4,4,3,Married,4523.0,No,11,6,0,35-45,0
+EM0590,34,Yes,1,Travel_Frequently,Human Resources,23,Human Resources,Female,43,Human Resources,1,3,3,Divorced,9950.0,Yes,15,3,0,25-34,1
+EM0602,39,No,0,Travel_Frequently,Research & Development,8,Life Sciences,Female,48,Laboratory Technician,3,3,3,Married,3755.0,No,11,8,0,35-45,0
+EM0616,41,No,0,Non-Travel,Research & Development,2,Other,Female,62,Healthcare Representative,3,3,3,Single,6811.0,Yes,17,8,0,35-45,0
+EM0714,27,No,0,Travel_Frequently,Sales,3,Medical,Female,71,Sales Executive,4,3,4,Divorced,4647.0,Yes,20,6,0,25-34,0
+EM0742,36,No,0,Non-Travel,Research & Development,8,Life Sciences,Female,63,Research Director,1,3,3,Married,11713.0,No,14,8,0,35-45,0
+EM0789,36,No,0,Non-Travel,Sales,8,Life Sciences,Male,76,Sales Executive,1,3,3,Single,7587.0,No,15,10,0,35-45,0
+EM0850,27,No,0,Non-Travel,Research & Development,3,Medical,Male,50,Research Scientist,4,2,3,Married,1706.0,No,11,0,0,25-34,0
+EM0861,30,No,0,Travel_Frequently,Research & Development,5,Life Sciences,Male,75,Research Scientist,4,2,3,Divorced,3761.0,No,12,5,0,25-34,0
+EM0867,52,No,0,Travel_Frequently,Research & Development,25,Medical,Female,81,Manufacturing Director,4,3,4,Married,13826.0,No,22,9,0,Over 45,0
+EM0882,32,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,61,Laboratory Technician,4,3,3,Divorced,2314.0,No,12,3,0,25-34,0
+EM0900,37,No,0,Travel_Frequently,Sales,21,Medical,Female,54,Sales Representative,4,3,3,Married,2973.0,No,15,5,0,35-45,0
+EM0904,37,No,0,Non-Travel,Sales,19,Medical,Male,32,Sales Executive,2,3,3,Single,7642.0,Yes,13,10,0,35-45,0
+EM0947,31,No,0,Non-Travel,Sales,20,Marketing,Female,45,Sales Executive,3,2,3,Married,6932.0,No,13,9,0,25-34,0
+EM0951,32,No,0,Non-Travel,Research & Development,1,Life Sciences,Female,70,Laboratory Technician,2,3,4,Married,2332.0,No,20,3,0,25-34,0
+EM0956,26,No,0,Travel_Frequently,Sales,1,Medical,Male,52,Sales Executive,1,3,3,Single,4294.0,No,12,7,0,25-34,0
+EM0972,45,No,0,Non-Travel,Research & Development,4,Life Sciences,Male,57,Laboratory Technician,2,2,3,Married,4447.0,No,12,9,0,35-45,0
+EM0974,29,No,0,Travel_Frequently,Sales,20,Technical Degree,Female,84,Sales Representative,4,3,3,Married,2157.0,No,15,3,0,25-34,0
+EM0990,36,No,0,Non-Travel,Sales,8,Technical Degree,Male,84,Sales Executive,4,3,3,Divorced,5079.0,No,13,7,0,35-45,0
+EM0999,41,No,0,Travel_Frequently,Research & Development,9,Medical,Male,64,Research Director,3,4,3,Divorced,19419.0,No,17,18,0,35-45,0
+EM01002,45,No,0,Non-Travel,Research & Development,23,Life Sciences,Male,42,Laboratory Technician,1,3,3,Married,3633.0,Yes,15,9,0,35-45,0
+EM01006,38,No,0,Travel_Frequently,Research & Development,10,Medical,Male,66,Research Scientist,3,2,3,Married,2684.0,No,17,2,0,35-45,0
+EM01011,31,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,96,Manufacturing Director,1,3,3,Married,4148.0,No,12,4,0,25-34,0
+EM01040,50,No,0,Non-Travel,Sales,1,Life Sciences,Female,95,Sales Executive,3,3,3,Married,6347.0,No,12,18,0,Over 45,0
+EM01071,56,No,0,Travel_Frequently,Research & Development,9,Medical,Female,63,Research Scientist,3,3,3,Married,2942.0,No,19,5,0,Over 45,0
+EM01077,20,Yes,1,Travel_Frequently,Sales,9,Marketing,Female,54,Sales Representative,4,3,3,Single,2323.0,Yes,14,2,0,Under 25,1
+EM01103,34,No,0,Travel_Frequently,Research & Development,3,Life Sciences,Male,45,Healthcare Representative,4,2,3,Single,7756.0,No,17,6,0,25-34,0
+EM01113,50,Yes,1,Travel_Frequently,Sales,1,Other,Male,81,Sales Executive,3,3,3,Single,4728.0,Yes,14,0,0,Over 45,1
+EM01114,33,No,0,Travel_Frequently,Sales,7,Life Sciences,Female,30,Sales Executive,2,3,3,Married,4302.0,No,17,3,0,25-34,0
+EM01115,34,No,0,Non-Travel,Research & Development,3,Life Sciences,Male,40,Research Scientist,4,3,3,Married,2979.0,No,17,0,0,25-34,0
+EM01126,43,No,0,Travel_Frequently,Research & Development,27,Life Sciences,Female,83,Manufacturing Director,1,3,3,Married,10820.0,No,11,8,0,35-45,0
+EM01132,39,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,70,Laboratory Technician,2,2,3,Single,6782.0,No,15,5,0,35-45,0
+EM01133,36,No,0,Non-Travel,Research & Development,18,Life Sciences,Male,78,Manufacturing Director,4,3,4,Single,7779.0,No,20,11,0,35-45,0
+EM01137,35,No,0,Travel_Frequently,Sales,11,Marketing,Male,54,Sales Executive,4,3,3,Divorced,4968.0,No,11,5,0,35-45,0
+EM01140,34,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,95,Manufacturing Director,3,2,3,Single,4033.0,No,11,3,0,25-34,0
+EM01154,28,No,0,Travel_Frequently,Research & Development,6,Life Sciences,Male,39,Research Scientist,3,3,3,Divorced,2703.0,Yes,14,3,0,25-34,0
+EM01203,22,Yes,1,Travel_Frequently,Research & Development,3,Life Sciences,Male,48,Research Scientist,4,3,3,Married,2853.0,Yes,11,0,0,Under 25,1
+EM01206,44,No,0,Non-Travel,Research & Development,17,Life Sciences,Male,74,Research Scientist,3,3,3,Single,2290.0,No,13,0,0,35-45,0
+EM01212,40,No,0,Travel_Frequently,Sales,2,Medical,Male,62,Sales Executive,2,3,3,Married,4327.0,No,12,0,0,35-45,0
+EM01220,33,No,0,Travel_Frequently,Sales,25,Medical,Female,82,Sales Executive,3,2,3,Married,4539.0,No,12,10,0,25-34,0
+EM01231,42,No,0,Non-Travel,Human Resources,2,Medical,Male,79,Human Resources,1,4,3,Married,6272.0,No,16,4,0,35-45,0
+EM01235,32,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Female,38,Research Scientist,3,3,3,Single,4998.0,Yes,14,8,0,25-34,0
+EM01257,36,No,0,Travel_Frequently,Research & Development,3,Technical Degree,Male,46,Research Scientist,2,2,3,Married,3692.0,No,12,11,0,35-45,0
+EM01286,28,No,0,Travel_Frequently,Research & Development,1,Medical,Male,44,Laboratory Technician,3,2,3,Single,2154.0,Yes,11,4,0,25-34,0
+EM01306,45,No,0,Travel_Frequently,Research & Development,25,Medical,Female,83,Manager,2,3,4,Single,18061.0,No,22,0,0,35-45,0
+EM01340,40,No,0,Non-Travel,Research & Development,16,Life Sciences,Male,74,Research Scientist,3,3,3,Divorced,3544.0,No,16,4,0,35-45,0
+EM01371,27,No,0,Travel_Frequently,Sales,2,Life Sciences,Male,43,Sales Executive,4,3,4,Single,5071.0,No,20,6,0,25-34,0
+EM01374,34,No,0,Non-Travel,Research & Development,26,Technical Degree,Female,92,Research Scientist,3,3,4,Divorced,2029.0,No,20,5,0,25-34,0
+EM01382,38,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Male,57,Research Scientist,3,3,3,Divorced,2610.0,No,11,4,0,35-45,0
+EM01397,39,No,0,Non-Travel,Research & Development,25,Life Sciences,Male,71,Healthcare Representative,3,3,4,Married,10920.0,No,21,6,0,35-45,0
+EM01401,52,No,0,Travel_Frequently,Research & Development,28,Medical,Female,59,Manufacturing Director,3,2,3,Married,13247.0,Yes,11,5,0,Over 45,0
+EM01449,40,No,0,Non-Travel,Research & Development,9,Other,Male,81,Laboratory Technician,3,4,3,Divorced,3975.0,No,11,8,0,35-45,0
+EM01471,44,No,0,Non-Travel,Research & Development,5,Life Sciences,Male,90,Laboratory Technician,3,3,3,Single,3162.0,No,14,5,0,35-45,0
+EM01477,33,No,0,Travel_Frequently,Sales,7,Medical,Male,54,Sales Executive,1,3,3,Married,4373.0,No,14,4,0,25-34,0
+EM01487,29,Yes,1,Travel_Frequently,Sales,13,Technical Degree,Female,51,Sales Executive,2,1,3,Single,5765.0,No,11,5,0,25-34,1
+EM01494,24,Yes,1,Travel_Frequently,Research & Development,9,Medical,Male,89,Laboratory Technician,1,2,3,Single,3172.0,Yes,11,0,0,Under 25,1
+EM01504,28,Yes,1,Travel_Frequently,Research & Development,2,Medical,Male,38,Laboratory Technician,1,2,3,Single,2561.0,No,11,0,0,25-34,1
+EM01513,29,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Female,97,Laboratory Technician,2,3,3,Married,3180.0,No,13,3,0,25-34,0
+EM01594,36,No,0,Travel_Frequently,Research & Development,6,Life Sciences,Male,80,Laboratory Technician,1,3,3,Married,5562.0,Yes,13,3,0,35-45,0
+EM01613,31,No,0,Travel_Frequently,Sales,2,Other,Male,54,Sales Executive,1,3,3,Single,5332.0,No,13,5,0,25-34,0
+EM01642,44,No,0,Travel_Frequently,Human Resources,1,Human Resources,Male,37,Human Resources,4,3,3,Married,5743.0,Yes,11,10,0,35-45,0
+EM01653,25,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,77,Manufacturing Director,3,3,3,Divorced,5206.0,No,17,7,0,25-34,0
+EM01745,30,No,0,Travel_Frequently,Research & Development,2,Technical Degree,Female,78,Research Scientist,1,3,3,Single,4968.0,No,16,9,0,25-34,0
+EM01753,29,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,70,Healthcare Representative,3,4,3,Single,6294.0,Yes,12,3,0,25-34,0
+EM01760,38,No,0,Travel_Frequently,Research & Development,2,Medical,Female,75,Laboratory Technician,2,2,3,Married,2468.0,No,14,6,0,35-45,0
+EM01764,32,No,0,Non-Travel,Research & Development,5,Technical Degree,Male,65,Research Scientist,2,3,3,Single,2718.0,No,14,7,0,25-34,0
+EM01774,34,No,0,Non-Travel,Sales,10,Life Sciences,Male,87,Sales Executive,3,3,3,Divorced,4001.0,Yes,14,15,0,25-34,0
+EM01775,53,No,0,Non-Travel,Research & Development,1,Medical,Female,60,Manufacturing Director,3,2,4,Married,12965.0,Yes,20,3,0,Over 45,0
+EM01807,34,Yes,1,Travel_Frequently,Research & Development,9,Life Sciences,Male,93,Laboratory Technician,1,2,3,Married,5346.0,No,17,7,0,25-34,1
+EM01850,27,No,0,Travel_Frequently,Research & Development,5,Life Sciences,Female,53,Laboratory Technician,4,2,3,Single,2379.0,Yes,14,5,0,25-34,0
+EM01853,32,No,0,Travel_Frequently,Sales,10,Marketing,Male,79,Sales Executive,4,4,3,Single,4648.0,No,13,0,0,25-34,0
+EM01890,36,No,0,Travel_Frequently,Human Resources,2,Human Resources,Male,94,Human Resources,4,2,4,Single,3886.0,No,21,10,0,35-45,0
+EM01922,45,No,0,Travel_Frequently,Research & Development,1,Medical,Male,44,Healthcare Representative,3,3,3,Single,5399.0,No,12,4,0,35-45,0
+EM01927,28,No,0,Travel_Frequently,Sales,1,Life Sciences,Male,42,Sales Executive,4,3,3,Married,6834.0,Yes,12,7,0,25-34,0
+EM01937,38,No,0,Travel_Frequently,Research & Development,8,Medical,Female,58,Research Scientist,2,3,3,Divorced,2133.0,Yes,16,20,0,35-45,0
+EM01939,32,Yes,1,Travel_Frequently,Research & Development,5,Life Sciences,Female,47,Research Scientist,3,3,3,Single,2432.0,Yes,14,4,0,25-34,1
+EM01949,36,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,66,Laboratory Technician,2,3,4,Married,2810.0,No,22,5,0,35-45,0
+EM01967,31,Yes,1,Travel_Frequently,Sales,26,Marketing,Male,63,Sales Executive,4,3,3,Married,5617.0,Yes,11,10,0,25-34,1
+EM02019,52,No,0,Non-Travel,Sales,29,Life Sciences,Male,40,Sales Representative,4,2,3,Divorced,3482.0,No,15,9,0,Over 45,0
+EM02025,36,No,0,Travel_Frequently,Research & Development,4,Life Sciences,Female,97,Manufacturing Director,2,3,3,Divorced,5131.0,No,13,4,0,35-45,0
+EM02044,50,Yes,1,Travel_Frequently,Sales,1,Life Sciences,Male,94,Sales Executive,3,3,3,Divorced,6728.0,No,12,6,0,Over 45,1
+EM02049,35,No,0,Travel_Frequently,Research & Development,18,Life Sciences,Male,80,Healthcare Representative,3,4,3,Married,5689.0,Yes,14,10,0,35-45,0
+EM02061,36,No,0,Travel_Frequently,Research & Development,23,Medical,Male,41,Laboratory Technician,4,3,3,Married,2571.0,No,17,5,0,35-45,0
+EM02065,49,No,0,Travel_Frequently,Sales,2,Medical,Male,63,Sales Executive,2,2,3,Married,5390.0,No,14,9,0,Over 45,0
+EM01,41,Yes,1,Travel_Rarely,Sales,1,Life Sciences,Female,94,Sales Executive,4,1,3,Single,5993.0,Yes,11,6,0,35-45,1
+EM047,50,Yes,1,Travel_Rarely,Sales,3,Marketing,Male,86,Sales Representative,3,3,3,Married,2683.0,Yes,14,3,0,Over 45,1
+EM072,26,No,0,Travel_Rarely,Sales,23,Marketing,Female,47,Sales Executive,4,2,3,Married,4157.0,Yes,19,2,0,25-34,0
+EM0103,46,No,0,Travel_Rarely,Human Resources,5,Medical,Male,80,Human Resources,2,3,4,Divorced,5021.0,Yes,22,4,0,Over 45,0
+EM0113,23,No,0,Travel_Rarely,Sales,2,Technical Degree,Male,62,Sales Representative,1,3,3,Divorced,2322.0,No,13,0,0,Under 25,0
+EM0128,24,No,0,Travel_Rarely,Sales,3,Other,Female,33,Sales Executive,3,2,4,Married,4999.0,No,21,3,0,Under 25,0
+EM0133,37,Yes,1,Travel_Rarely,Human Resources,6,Human Resources,Male,63,Human Resources,1,3,4,Divorced,2073.0,Yes,22,3,0,35-45,1
+EM0142,25,Yes,1,Travel_Rarely,Sales,5,Marketing,Male,46,Sales Executive,3,3,3,Single,5744.0,Yes,11,6,0,25-34,1
+EM0167,19,Yes,1,Travel_Rarely,Sales,22,Marketing,Male,50,Sales Representative,3,2,3,Single,1675.0,Yes,19,0,0,Under 25,1
+EM0176,41,No,0,Travel_Rarely,Sales,9,Life Sciences,Male,96,Sales Executive,3,3,3,Divorced,8189.0,Yes,13,9,0,35-45,0
+EM0204,35,No,0,Travel_Rarely,Sales,1,Marketing,Male,94,Sales Executive,2,3,3,Married,7295.0,No,13,10,0,35-45,0
+EM0230,38,No,0,Travel_Rarely,Sales,1,Life Sciences,Female,59,Sales Executive,4,4,4,Single,8686.0,No,22,8,0,35-45,0
+EM0248,41,Yes,1,Travel_Rarely,Sales,20,Marketing,Female,70,Sales Representative,2,2,4,Single,3140.0,Yes,22,4,0,35-45,1
+EM0303,54,No,0,Travel_Rarely,Sales,3,Marketing,Female,52,Sales Executive,1,3,3,Married,5940.0,No,14,6,0,Over 45,0
+EM0323,50,No,0,Travel_Rarely,Sales,1,Medical,Female,68,Manager,4,2,3,Divorced,19517.0,No,11,7,0,Over 45,0
+EM0349,29,No,0,Travel_Rarely,Sales,20,Marketing,Male,45,Sales Executive,4,3,3,Divorced,6931.0,No,14,3,0,25-34,0
+EM0366,29,No,0,Travel_Rarely,Sales,2,Medical,Male,78,Sales Executive,2,3,3,Married,6644.0,No,19,0,0,25-34,0
+EM0410,41,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,88,Manager,2,3,3,Single,16015.0,No,19,22,0,35-45,0
+EM0453,40,No,0,Travel_Rarely,Sales,1,Medical,Male,57,Sales Executive,4,2,4,Married,7457.0,Yes,22,4,0,35-45,0
+EM0458,27,No,0,Travel_Rarely,Sales,8,Marketing,Female,56,Sales Executive,2,3,3,Married,6214.0,No,18,8,0,25-34,0
+EM0473,48,No,0,Travel_Rarely,Sales,29,Medical,Female,91,Manager,3,1,4,Married,12504.0,No,21,0,0,Over 45,0
+EM0498,28,No,0,Travel_Rarely,Sales,9,Life Sciences,Male,92,Sales Executive,4,3,3,Single,5253.0,No,16,7,0,25-34,0
+EM0500,51,No,0,Travel_Rarely,Sales,14,Life Sciences,Female,87,Sales Executive,4,2,3,Married,4936.0,No,11,7,0,Over 45,0
+EM0534,41,No,0,Travel_Rarely,Sales,1,Marketing,Male,49,Sales Executive,1,3,3,Married,8392.0,No,16,10,0,35-45,0
+EM0604,31,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,77,Sales Executive,4,4,3,Single,6582.0,Yes,13,6,0,25-34,0
+EM0618,26,No,0,Travel_Rarely,Sales,29,Medical,Male,45,Sales Executive,3,3,3,Divorced,4306.0,No,12,0,0,25-34,0
+EM0645,25,No,0,Travel_Rarely,Sales,13,Medical,Male,40,Sales Representative,3,3,3,Married,2096.0,No,11,7,0,25-34,0
+EM0665,44,No,0,Travel_Rarely,Human Resources,1,Life Sciences,Female,50,Human Resources,3,4,3,Single,5985.0,No,11,2,0,35-45,0
+EM0666,34,No,0,Travel_Rarely,Sales,14,Technical Degree,Female,31,Sales Representative,3,3,3,Divorced,2579.0,Yes,18,8,0,25-34,0
+EM0667,27,Yes,1,Travel_Rarely,Sales,2,Marketing,Male,85,Sales Representative,1,3,3,Divorced,3041.0,No,11,4,0,25-34,1
+EM0709,38,No,0,Travel_Rarely,Sales,7,Marketing,Female,46,Sales Executive,4,3,4,Single,4028.0,No,20,7,0,35-45,0
+EM0722,32,No,0,Travel_Rarely,Sales,10,Marketing,Male,55,Sales Executive,4,2,3,Single,5396.0,No,12,10,0,25-34,0
+EM0805,35,No,0,Travel_Rarely,Sales,8,Life Sciences,Female,72,Sales Representative,4,2,3,Married,2572.0,No,16,3,0,35-45,0
+EM0819,33,Yes,1,Travel_Rarely,Sales,16,Marketing,Female,69,Sales Executive,1,3,3,Single,5324.0,No,15,3,0,25-34,1
+EM0847,34,No,0,Travel_Rarely,Human Resources,3,Human Resources,Male,88,Human Resources,4,1,3,Married,3737.0,No,19,3,0,25-34,0
+EM0855,33,No,0,Travel_Rarely,Sales,1,Medical,Male,48,Sales Executive,1,3,4,Divorced,4037.0,No,22,9,0,25-34,0
+EM0896,29,Yes,1,Travel_Rarely,Sales,1,Medical,Female,48,Sales Representative,3,3,3,Divorced,2800.0,Yes,19,3,0,25-34,1
+EM0910,33,No,0,Travel_Rarely,Human Resources,3,Human Resources,Male,57,Human Resources,2,4,3,Divorced,2277.0,Yes,11,4,0,25-34,0
+EM0916,28,No,0,Travel_Rarely,Sales,5,Medical,Male,98,Sales Executive,4,3,3,Single,4908.0,No,14,4,0,25-34,0
+EM0922,20,Yes,1,Travel_Rarely,Sales,2,Medical,Female,49,Sales Representative,3,2,3,Single,2044.0,No,13,2,0,Under 25,1
+EM0984,35,No,0,Travel_Rarely,Sales,3,Life Sciences,Male,92,Sales Executive,4,3,3,Divorced,7823.0,No,13,10,0,35-45,0
+EM0985,39,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,41,Sales Executive,3,3,3,Single,7880.0,No,18,8,0,35-45,0
+EM01003,47,No,0,Travel_Rarely,Sales,4,Life Sciences,Female,83,Sales Executive,4,3,3,Single,4163.0,Yes,17,9,0,Over 45,0
+EM01047,34,No,0,Travel_Rarely,Sales,1,Marketing,Male,75,Sales Executive,4,2,3,Divorced,9725.0,No,11,15,0,25-34,0
+EM01048,59,No,0,Travel_Rarely,Sales,1,Technical Degree,Male,66,Manager,4,1,3,Married,11904.0,Yes,14,6,0,Over 45,0
+EM01049,45,No,0,Travel_Rarely,Human Resources,24,Medical,Male,36,Human Resources,2,3,3,Single,2177.0,No,16,6,0,35-45,0
+EM01211,30,No,0,Travel_Rarely,Sales,29,Life Sciences,Male,61,Sales Executive,1,3,3,Divorced,4115.0,No,19,4,0,25-34,0
+EM01254,59,No,0,Travel_Rarely,Sales,3,Life Sciences,Female,48,Sales Executive,4,3,3,Single,5171.0,No,17,6,0,Over 45,0
+EM01268,33,No,0,Travel_Rarely,Sales,10,Marketing,Male,82,Sales Executive,3,3,3,Divorced,8380.0,Yes,14,9,0,25-34,0
+EM01280,46,No,0,Travel_Rarely,Sales,4,Marketing,Female,33,Manager,2,3,3,Married,18789.0,No,14,11,0,Over 45,0
+EM01281,34,No,0,Travel_Rarely,Sales,2,Marketing,Female,86,Sales Executive,1,3,3,Single,4538.0,Yes,12,3,0,25-34,0
+EM01304,32,No,0,Travel_Rarely,Sales,8,Medical,Male,56,Sales Executive,4,4,3,Married,6209.0,No,15,10,0,25-34,0
+EM01352,51,No,0,Travel_Rarely,Human Resources,5,Life Sciences,Male,84,Manager,2,3,3,Divorced,14026.0,Yes,11,33,0,Over 45,0
+EM01408,42,No,0,Travel_Rarely,Human Resources,10,Human Resources,Female,31,Manager,1,3,3,Married,16799.0,No,14,20,0,35-45,0
+EM01419,29,No,0,Travel_Rarely,Human Resources,17,Other,Male,51,Human Resources,1,2,3,Single,7988.0,No,13,10,0,25-34,0
+EM01428,30,No,0,Travel_Rarely,Sales,7,Marketing,Female,73,Sales Executive,1,3,3,Divorced,4779.0,No,14,3,0,25-34,0
+EM01436,36,No,0,Travel_Rarely,Sales,16,Marketing,Female,98,Sales Executive,1,2,3,Married,5647.0,No,13,3,0,35-45,0
+EM01446,32,No,0,Travel_Rarely,Sales,7,Marketing,Male,97,Sales Executive,4,2,3,Married,9204.0,No,12,4,0,25-34,0
+EM01461,31,No,0,Travel_Rarely,Human Resources,8,Medical,Female,96,Human Resources,2,3,3,Single,2109.0,No,18,3,0,25-34,0
+EM01497,29,No,0,Travel_Rarely,Sales,19,Life Sciences,Male,77,Sales Executive,3,3,3,Divorced,8620.0,No,14,10,0,25-34,0
+EM01602,46,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,56,Manager,1,1,3,Single,17567.0,No,15,26,0,Over 45,0
+EM01669,29,No,0,Travel_Rarely,Sales,5,Medical,Male,43,Sales Executive,2,2,3,Divorced,4187.0,Yes,13,10,0,25-34,0
+EM01670,33,No,0,Travel_Rarely,Sales,2,Medical,Male,93,Sales Executive,4,3,3,Divorced,5505.0,No,14,6,0,25-34,0
+EM01673,31,No,0,Travel_Rarely,Sales,5,Life Sciences,Female,67,Sales Executive,4,3,3,Married,5476.0,No,11,10,0,25-34,0
+EM01678,41,No,0,Travel_Rarely,Sales,23,Life Sciences,Male,80,Sales Executive,3,3,3,Single,7082.0,Yes,16,2,0,35-45,0
+EM01680,20,No,0,Travel_Rarely,Sales,9,Life Sciences,Male,54,Sales Representative,1,3,3,Single,2728.0,No,11,2,0,Under 25,0
+EM01702,23,Yes,1,Travel_Rarely,Sales,7,Life Sciences,Male,99,Sales Representative,4,3,4,Divorced,2275.0,Yes,21,3,0,Under 25,1
+EM01732,46,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,74,Sales Executive,4,2,3,Divorced,10368.0,Yes,12,10,0,Over 45,0
+EM01734,32,Yes,1,Travel_Rarely,Sales,1,Life Sciences,Male,34,Sales Executive,2,3,3,Single,6735.0,No,15,0,0,25-34,1
+EM01739,32,No,0,Travel_Rarely,Sales,19,Life Sciences,Male,80,Sales Executive,3,1,3,Married,9610.0,No,13,4,0,25-34,0
+EM01758,33,Yes,1,Travel_Rarely,Sales,16,Life Sciences,Female,74,Sales Executive,1,2,4,Single,8564.0,Yes,20,0,0,25-34,1
+EM01835,38,No,0,Travel_Rarely,Sales,2,Marketing,Female,77,Sales Representative,4,2,4,Married,5405.0,Yes,20,4,0,35-45,0
+EM01869,46,Yes,1,Travel_Rarely,Sales,10,Life Sciences,Female,64,Sales Executive,2,3,4,Married,7314.0,No,21,8,0,Over 45,1
+EM01898,27,No,0,Travel_Rarely,Sales,2,Medical,Female,89,Sales Executive,3,2,3,Single,6500.0,No,14,8,0,25-34,0
+EM01915,34,No,0,Travel_Rarely,Sales,3,Medical,Female,75,Sales Executive,4,2,3,Married,8103.0,Yes,12,4,0,25-34,0
+EM01924,33,No,0,Travel_Rarely,Sales,10,Marketing,Male,43,Sales Executive,3,2,3,Single,5487.0,No,14,10,0,25-34,0
+EM01935,56,No,0,Travel_Rarely,Sales,11,Marketing,Female,89,Sales Executive,1,3,3,Married,5380.0,No,16,0,0,Over 45,0
+EM01943,42,No,0,Travel_Rarely,Sales,12,Marketing,Male,77,Sales Executive,4,3,3,Divorced,5087.0,Yes,12,0,0,35-45,0
+EM01962,35,No,0,Travel_Rarely,Sales,7,Life Sciences,Female,55,Sales Executive,4,3,3,Married,5204.0,Yes,11,10,0,35-45,0
+EM01965,27,No,0,Travel_Rarely,Sales,9,Marketing,Male,44,Sales Executive,4,3,3,Single,4105.0,No,14,7,0,25-34,0
+EM02045,36,No,0,Travel_Rarely,Sales,11,Marketing,Female,100,Sales Executive,4,2,3,Married,6652.0,No,13,6,0,35-45,0
+EM02060,26,No,0,Travel_Rarely,Sales,5,Other,Female,30,Sales Representative,3,3,3,Single,2966.0,No,18,4,0,25-34,0
+EM04,37,Yes,1,Travel_Rarely,Research & Development,2,Other,Male,92,Laboratory Technician,3,3,3,Single,2090.0,Yes,15,0,0,35-45,1
+EM015,29,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Female,49,Laboratory Technician,3,3,3,Single,4193.0,Yes,12,9,0,25-34,0
+EM019,28,Yes,1,Travel_Rarely,Research & Development,24,Life Sciences,Male,50,Laboratory Technician,3,3,3,Single,2028.0,Yes,14,4,0,25-34,1
+EM021,32,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,80,Research Scientist,2,2,3,Divorced,3298.0,Yes,12,6,0,25-34,0
+EM030,21,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,96,Research Scientist,4,3,3,Single,1232.0,No,14,0,0,Under 25,0
+EM077,37,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,51,Manufacturing Director,3,4,3,Divorced,5993.0,No,18,7,0,35-45,0
+EM096,32,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,66,Research Scientist,2,3,3,Married,6220.0,No,17,10,0,25-34,0
+EM0101,45,No,0,Travel_Rarely,Research & Development,6,Other,Male,52,Research Director,1,4,3,Married,13245.0,Yes,14,0,0,35-45,0
+EM0105,35,No,0,Travel_Rarely,Research & Development,1,Medical,Male,30,Research Scientist,3,3,3,Single,2859.0,No,18,6,0,35-45,0
+EM0112,56,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,49,Manufacturing Director,4,2,3,Single,7260.0,No,11,6,0,Over 45,0
+EM0116,51,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,96,Laboratory Technician,4,3,4,Married,2075.0,No,23,4,0,Over 45,0
+EM0126,54,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Female,60,Research Director,3,1,3,Married,13549.0,No,12,4,0,Over 45,0
+EM0144,22,No,0,Travel_Rarely,Research & Development,15,Medical,Female,59,Laboratory Technician,4,3,3,Single,2871.0,No,15,0,0,Under 25,0
+EM0178,36,No,0,Travel_Rarely,Research & Development,6,Medical,Male,84,Manufacturing Director,2,3,4,Divorced,4941.0,No,20,3,0,35-45,0
+EM0192,45,No,0,Travel_Rarely,Research & Development,29,Medical,Male,83,Research Scientist,4,2,3,Single,3452.0,No,13,6,0,35-45,0
+EM0206,45,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,60,Laboratory Technician,2,1,3,Divorced,2348.0,No,18,17,0,35-45,0
+EM0242,33,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,90,Research Scientist,4,4,3,Single,2500.0,No,14,3,0,25-34,0
+EM0246,31,No,0,Travel_Rarely,Research & Development,12,Medical,Female,95,Research Scientist,4,3,4,Married,3929.0,Yes,23,4,0,25-34,0
+EM0249,50,No,0,Travel_Rarely,Research & Development,1,Medical,Male,86,Laboratory Technician,3,2,3,Married,3690.0,No,15,3,0,Over 45,0
+EM0260,27,No,0,Travel_Rarely,Research & Development,9,Medical,Female,99,Research Scientist,2,2,3,Single,2279.0,No,16,7,0,25-34,0
+EM0288,46,No,0,Travel_Rarely,Research & Development,1,Medical,Male,97,Healthcare Representative,1,3,3,Divorced,9396.0,No,16,4,0,Over 45,0
+EM0315,29,Yes,1,Travel_Rarely,Research & Development,18,Medical,Male,86,Research Scientist,4,2,3,Single,2389.0,Yes,13,4,0,25-34,1
+EM0338,33,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Female,63,Research Scientist,4,2,3,Married,2911.0,No,13,2,0,25-34,0
+EM0340,37,No,0,Travel_Rarely,Research & Development,1,Medical,Female,83,Research Scientist,1,2,3,Married,3920.0,No,14,3,0,35-45,0
+EM0347,42,No,0,Travel_Rarely,Research & Development,17,Life Sciences,Female,82,Research Scientist,1,3,3,Single,6545.0,Yes,13,3,0,35-45,0
+EM0362,32,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,84,Laboratory Technician,1,3,3,Single,2176.0,No,13,6,0,25-34,0
+EM0364,28,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Male,79,Laboratory Technician,3,1,3,Single,3485.0,No,11,0,0,25-34,1
+EM0389,55,No,0,Travel_Rarely,Research & Development,20,Technical Degree,Male,37,Laboratory Technician,4,3,3,Married,5415.0,Yes,19,10,0,Over 45,0
+EM0394,26,Yes,1,Travel_Rarely,Research & Development,16,Medical,Male,45,Laboratory Technician,2,3,3,Divorced,2373.0,Yes,13,3,0,25-34,1
+EM0412,28,No,0,Travel_Rarely,Research & Development,16,Medical,Male,68,Healthcare Representative,1,3,3,Single,5661.0,No,19,8,0,25-34,0
+EM0421,38,No,0,Travel_Rarely,Research & Development,25,Life Sciences,Female,81,Research Director,2,3,3,Married,12061.0,No,17,10,0,35-45,0
+EM0431,49,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,90,Healthcare Representative,3,3,3,Single,13964.0,Yes,12,7,0,Over 45,0
+EM0439,32,No,0,Travel_Rarely,Research & Development,2,Medical,Female,74,Research Scientist,4,2,3,Single,5055.0,No,16,7,0,25-34,0
+EM0454,29,Yes,1,Travel_Rarely,Research & Development,8,Other,Male,77,Laboratory Technician,1,2,3,Married,2119.0,Yes,11,7,0,25-34,1
+EM0460,37,No,0,Travel_Rarely,Research & Development,5,Medical,Male,61,Manufacturing Director,4,2,3,Divorced,6347.0,No,16,6,0,35-45,0
+EM0464,35,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Male,62,Manufacturing Director,2,3,3,Single,8095.0,No,13,16,0,35-45,0
+EM0465,23,No,0,Travel_Rarely,Research & Development,26,Life Sciences,Male,83,Research Scientist,4,2,3,Divorced,2904.0,No,12,4,0,Under 25,0
+EM0471,32,No,0,Travel_Rarely,Research & Development,2,Medical,Female,75,Laboratory Technician,2,3,3,Married,2370.0,No,13,8,0,25-34,0
+EM0538,25,Yes,1,Travel_Rarely,Research & Development,3,Medical,Male,91,Laboratory Technician,1,3,3,Married,4031.0,No,13,2,0,25-34,1
+EM0544,45,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,69,Research Scientist,4,2,4,Married,2654.0,No,21,2,0,35-45,0
+EM0550,46,No,0,Travel_Rarely,Research & Development,18,Medical,Female,87,Manufacturing Director,3,2,3,Divorced,4810.0,No,14,10,0,Over 45,0
+EM0560,26,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Female,90,Research Scientist,4,1,4,Divorced,2886.0,No,22,3,0,25-34,0
+EM0564,29,No,0,Travel_Rarely,Research & Development,3,Medical,Male,93,Research Director,3,3,3,Married,11935.0,No,18,10,0,25-34,0
+EM0575,46,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,51,Research Director,3,1,3,Married,17861.0,No,13,3,0,Over 45,0
+EM0581,31,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,33,Manufacturing Director,2,4,4,Divorced,10648.0,No,25,13,0,25-34,0
+EM0586,35,No,0,Travel_Rarely,Research & Development,16,Life Sciences,Male,72,Healthcare Representative,3,3,3,Married,7632.0,Yes,12,8,0,35-45,0
+EM0612,33,No,0,Travel_Rarely,Research & Development,1,Medical,Female,95,Research Director,3,3,3,Divorced,16184.0,No,19,6,0,25-34,0
+EM0638,49,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Male,58,Research Director,3,3,3,Divorced,19502.0,Yes,17,31,0,Over 45,0
+EM0652,35,No,0,Travel_Rarely,Research & Development,25,Other,Male,54,Laboratory Technician,4,3,3,Single,3681.0,No,14,3,0,35-45,0
+EM0662,38,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,43,Research Scientist,1,2,3,Single,2619.0,No,17,0,0,35-45,0
+EM0664,48,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,40,Manager,1,1,3,Married,15402.0,No,11,3,0,Over 45,0
+EM0671,44,No,0,Travel_Rarely,Research & Development,3,Other,Male,35,Manager,4,4,3,Married,19513.0,Yes,12,2,0,35-45,0
+EM0679,32,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Female,92,Research Scientist,4,2,3,Married,6322.0,Yes,12,6,0,25-34,0
+EM0686,26,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,71,Laboratory Technician,4,3,3,Married,2659.0,Yes,13,3,0,25-34,0
+EM0699,36,No,0,Travel_Rarely,Research & Development,9,Medical,Male,48,Manufacturing Director,2,3,3,Divorced,8847.0,Yes,11,3,0,35-45,0
+EM0705,23,No,0,Travel_Rarely,Research & Development,4,Medical,Male,58,Research Scientist,1,4,3,Married,2819.0,No,16,3,0,Under 25,0
+EM0725,27,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,68,Manufacturing Director,1,3,3,Married,7412.0,No,11,9,0,25-34,0
+EM0758,23,No,0,Travel_Rarely,Research & Development,9,Medical,Male,37,Laboratory Technician,1,4,3,Married,2500.0,No,14,4,0,Under 25,0
+EM0764,27,No,0,Travel_Rarely,Research & Development,7,Medical,Female,55,Healthcare Representative,1,1,3,Single,6811.0,No,19,7,0,25-34,0
+EM0775,34,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,32,Manufacturing Director,1,3,3,Divorced,5121.0,No,14,0,0,25-34,0
+EM0784,23,No,0,Travel_Rarely,Research & Development,10,Medical,Male,79,Research Scientist,3,3,3,Single,3505.0,No,18,2,0,Under 25,0
+EM0806,30,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,38,Laboratory Technician,3,3,4,Married,3833.0,No,21,2,0,25-34,0
+EM0811,23,Yes,1,Travel_Rarely,Research & Development,6,Life Sciences,Male,63,Laboratory Technician,1,3,4,Married,1601.0,Yes,21,0,0,Under 25,1
+EM0815,50,No,0,Travel_Rarely,Research & Development,2,Medical,Male,64,Research Director,3,3,3,Married,17639.0,No,16,4,0,Over 45,0
+EM0823,36,No,0,Travel_Rarely,Research & Development,1,Other,Female,35,Manufacturing Director,2,3,3,Married,5228.0,No,15,9,0,35-45,0
+EM0824,29,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Male,81,Research Scientist,3,3,4,Married,2700.0,No,24,10,0,25-34,0
+EM0827,42,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,43,Manufacturing Director,4,3,3,Married,6062.0,Yes,13,4,0,35-45,0
+EM0833,30,No,0,Travel_Rarely,Research & Development,2,Medical,Female,52,Manufacturing Director,4,2,4,Single,6877.0,Yes,24,0,0,25-34,0
+EM0844,27,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Male,42,Research Director,4,3,3,Divorced,12808.0,Yes,16,9,0,25-34,0
+EM0854,25,No,0,Travel_Rarely,Research & Development,2,Medical,Male,65,Research Scientist,1,2,3,Single,3424.0,No,13,4,0,25-34,0
+EM0874,44,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,62,Laboratory Technician,4,2,4,Married,2818.0,Yes,24,3,0,35-45,0
+EM0887,49,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,36,Research Scientist,1,3,3,Married,3580.0,No,16,4,0,Over 45,0
+EM0895,31,No,0,Travel_Rarely,Research & Development,11,Life Sciences,Male,48,Research Scientist,4,3,3,Married,2356.0,Yes,19,6,0,25-34,0
+EM0912,29,No,0,Travel_Rarely,Research & Development,7,Medical,Female,62,Laboratory Technician,4,3,3,Divorced,2532.0,No,14,4,0,25-34,0
+EM0926,22,Yes,1,Travel_Rarely,Research & Development,3,Life Sciences,Female,34,Manufacturing Director,3,4,3,Married,4171.0,Yes,19,3,0,Under 25,1
+EM0939,33,No,0,Travel_Rarely,Research & Development,1,Other,Male,100,Research Scientist,1,3,3,Single,2799.0,Yes,11,3,0,25-34,0
+EM0940,58,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Female,37,Healthcare Representative,2,3,3,Divorced,10552.0,Yes,13,6,0,Over 45,0
+EM0942,35,No,0,Travel_Rarely,Research & Development,21,Life Sciences,Female,51,Healthcare Representative,4,1,4,Married,4014.0,Yes,25,10,0,35-45,0
+EM0945,48,No,0,Travel_Rarely,Research & Development,20,Medical,Male,51,Research Scientist,3,2,3,Married,2259.0,No,17,0,0,Over 45,0
+EM0949,36,No,0,Travel_Rarely,Research & Development,7,Other,Male,65,Research Scientist,4,3,3,Single,4678.0,No,18,6,0,35-45,0
+EM0994,29,Yes,1,Travel_Rarely,Research & Development,10,Life Sciences,Female,92,Research Scientist,1,3,4,Single,2404.0,Yes,20,0,0,25-34,1
+EM0995,33,No,0,Travel_Rarely,Research & Development,13,Life Sciences,Female,53,Research Scientist,4,3,3,Single,3452.0,No,18,3,0,25-34,0
+EM01007,46,No,0,Travel_Rarely,Research & Development,7,Medical,Male,75,Manufacturing Director,3,3,3,Divorced,10845.0,No,13,8,0,Over 45,0
+EM01010,35,Yes,1,Travel_Rarely,Research & Development,14,Other,Male,39,Laboratory Technician,2,1,4,Divorced,3743.0,Yes,24,4,0,35-45,1
+EM01013,54,No,0,Travel_Rarely,Research & Development,17,Technical Degree,Female,56,Manufacturing Director,3,3,3,Married,10739.0,No,11,10,0,Over 45,0
+EM01062,37,No,0,Travel_Rarely,Research & Development,3,Other,Female,35,Healthcare Representative,2,2,3,Single,4107.0,No,15,4,0,35-45,0
+EM01084,30,No,0,Travel_Rarely,Research & Development,20,Other,Male,85,Manufacturing Director,1,2,3,Married,9957.0,No,15,6,0,25-34,0
+EM01085,41,No,0,Travel_Rarely,Research & Development,7,Technical Degree,Female,43,Research Scientist,3,3,3,Married,3376.0,No,13,10,0,35-45,0
+EM01177,26,No,0,Travel_Rarely,Research & Development,3,Medical,Male,82,Laboratory Technician,4,3,4,Married,4420.0,No,22,8,0,25-34,0
+EM01192,29,No,0,Travel_Rarely,Research & Development,6,Medical,Female,54,Laboratory Technician,4,3,3,Married,3131.0,No,13,10,0,25-34,0
+EM01195,45,No,0,Travel_Rarely,Research & Development,7,Medical,Female,83,Research Scientist,3,2,3,Married,4477.0,Yes,19,3,0,35-45,0
+EM01200,44,Yes,1,Travel_Rarely,Research & Development,10,Life Sciences,Male,96,Research Scientist,3,3,3,Single,2936.0,Yes,11,6,0,35-45,1
+EM01217,46,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,52,Research Director,2,3,3,Married,19081.0,No,11,4,0,Over 45,0
+EM01250,54,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Male,85,Research Director,4,3,3,Married,17779.0,No,14,10,0,Over 45,0
+EM01251,31,No,0,Travel_Rarely,Research & Development,11,Medical,Male,80,Healthcare Representative,1,2,3,Married,6833.0,Yes,12,6,0,25-34,0
+EM01255,43,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Male,96,Research Director,4,3,3,Married,19740.0,No,14,8,0,35-45,0
+EM01295,44,Yes,1,Travel_Rarely,Research & Development,15,Medical,Female,73,Healthcare Representative,4,3,3,Married,7978.0,No,11,10,0,35-45,1
+EM01321,30,No,0,Travel_Rarely,Research & Development,17,Medical,Female,95,Manager,1,3,4,Married,11916.0,Yes,23,9,0,25-34,0
+EM01361,40,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,88,Laboratory Technician,2,3,4,Married,2387.0,No,22,4,0,35-45,0
+EM01363,48,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,54,Manufacturing Director,4,3,3,Single,7898.0,No,11,10,0,Over 45,0
+EM01369,35,No,0,Travel_Rarely,Research & Development,1,Medical,Female,60,Laboratory Technician,4,3,3,Married,5363.0,No,12,9,0,35-45,0
+EM01411,37,No,0,Travel_Rarely,Research & Development,11,Medical,Female,94,Laboratory Technician,3,3,3,Single,3629.0,No,18,3,0,35-45,0
+EM01415,25,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Male,81,Laboratory Technician,4,2,3,Married,3229.0,No,11,3,0,25-34,0
+EM01417,26,No,0,Travel_Rarely,Research & Development,7,Other,Male,100,Laboratory Technician,1,3,3,Single,3578.0,No,12,7,0,25-34,0
+EM01424,55,No,0,Travel_Rarely,Research & Development,1,Medical,Male,81,Research Director,4,4,3,Divorced,14732.0,No,13,7,0,Over 45,0
+EM01448,41,No,0,Travel_Rarely,Research & Development,5,Medical,Male,90,Research Scientist,3,2,3,Married,2127.0,Yes,12,4,0,35-45,0
+EM01460,45,No,0,Travel_Rarely,Research & Development,20,Medical,Male,95,Healthcare Representative,1,3,3,Divorced,10851.0,Yes,18,7,0,35-45,0
+EM01484,49,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,35,Healthcare Representative,2,3,3,Divorced,10466.0,No,14,8,0,Over 45,0
+EM01515,33,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,69,Healthcare Representative,3,3,3,Single,6388.0,Yes,17,0,0,25-34,0
+EM01522,29,Yes,1,Travel_Rarely,Research & Development,1,Technical Degree,Male,100,Research Scientist,1,1,3,Single,2362.0,No,13,9,0,25-34,1
+EM01544,29,No,0,Travel_Rarely,Research & Development,8,Other,Female,39,Healthcare Representative,1,3,3,Married,9715.0,No,13,7,0,25-34,0
+EM01599,43,No,0,Travel_Rarely,Research & Development,27,Technical Degree,Male,87,Laboratory Technician,2,3,3,Divorced,4876.0,No,12,6,0,35-45,0
+EM01607,32,No,0,Travel_Rarely,Research & Development,5,Other,Female,35,Research Scientist,4,3,3,Married,3312.0,No,17,3,0,25-34,0
+EM01619,27,No,0,Travel_Rarely,Research & Development,19,Other,Male,67,Laboratory Technician,1,3,3,Divorced,4066.0,No,11,7,0,25-34,0
+EM01627,39,No,0,Travel_Rarely,Research & Development,3,Medical,Male,76,Laboratory Technician,3,3,3,Divorced,3069.0,No,15,10,0,35-45,0
+EM01631,37,No,0,Travel_Rarely,Research & Development,19,Life Sciences,Male,85,Manufacturing Director,3,2,3,Married,5768.0,No,17,4,0,35-45,0
+EM01647,27,No,0,Travel_Rarely,Research & Development,8,Medical,Female,86,Research Scientist,3,3,3,Married,3517.0,No,17,3,0,25-34,0
+EM01649,40,Yes,1,Travel_Rarely,Research & Development,7,Life Sciences,Male,73,Laboratory Technician,1,1,3,Single,2166.0,Yes,14,4,0,35-45,1
+EM01651,36,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Female,42,Healthcare Representative,1,3,3,Married,8008.0,No,12,3,0,35-45,0
+EM01677,49,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,36,Manager,3,3,3,Single,15379.0,No,14,8,0,Over 45,0
+EM01682,36,No,0,Travel_Rarely,Research & Development,26,Life Sciences,Male,80,Healthcare Representative,3,2,3,Married,5347.0,No,14,3,0,35-45,0
+EM01687,38,No,0,Travel_Rarely,Research & Development,4,Medical,Female,87,Laboratory Technician,3,2,3,Married,3306.0,No,19,0,0,35-45,0
+EM01718,26,No,0,Travel_Rarely,Research & Development,17,Medical,Male,62,Laboratory Technician,3,4,3,Married,2305.0,No,15,3,0,25-34,0
+EM01727,46,No,0,Travel_Rarely,Research & Development,13,Life Sciences,Male,34,Healthcare Representative,2,3,3,Single,5562.0,No,14,10,0,Over 45,0
+EM01728,35,No,0,Travel_Rarely,Research & Development,27,Life Sciences,Male,49,Manufacturing Director,3,3,3,Married,6883.0,No,16,7,0,35-45,0
+EM01729,30,No,0,Travel_Rarely,Research & Development,16,Life Sciences,Male,33,Research Scientist,4,2,3,Married,2862.0,No,12,10,0,25-34,0
+EM01802,40,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,99,Laboratory Technician,1,2,3,Married,3377.0,No,17,4,0,35-45,0
+EM01803,42,No,0,Travel_Rarely,Research & Development,13,Medical,Male,95,Healthcare Representative,1,2,3,Married,5538.0,No,18,0,0,35-45,0
+EM01809,37,Yes,1,Travel_Rarely,Research & Development,10,Medical,Male,58,Manufacturing Director,1,1,3,Single,4213.0,No,15,10,0,35-45,1
+EM01816,30,No,0,Travel_Rarely,Research & Development,10,Medical,Female,64,Manufacturing Director,3,3,3,Single,9667.0,No,14,7,0,25-34,0
+EM01860,42,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,81,Laboratory Technician,3,3,3,Single,3968.0,No,13,0,0,35-45,0
+EM01881,31,No,0,Travel_Rarely,Research & Development,20,Life Sciences,Male,89,Laboratory Technician,3,3,3,Divorced,4197.0,No,11,10,0,25-34,0
+EM01886,35,No,0,Travel_Rarely,Research & Development,16,Other,Female,44,Manufacturing Director,2,3,3,Married,4788.0,Yes,11,3,0,35-45,0
+EM01960,28,Yes,1,Travel_Rarely,Research & Development,17,Technical Degree,Male,32,Laboratory Technician,4,2,3,Divorced,2367.0,No,12,4,0,25-34,1
+EM01971,43,No,0,Travel_Rarely,Research & Development,11,Life Sciences,Male,30,Healthcare Representative,3,3,3,Married,7510.0,No,17,10,0,35-45,0
+EM01992,25,No,0,Travel_Rarely,Research & Development,2,Other,Male,57,Laboratory Technician,3,2,3,Divorced,3977.0,Yes,19,2,0,25-34,0
+EM02008,35,No,0,Travel_Rarely,Research & Development,9,Medical,Male,48,Research Scientist,3,3,3,Single,5098.0,No,19,10,0,35-45,0
+EM02034,41,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Female,60,Manufacturing Director,2,3,4,Married,13570.0,No,23,20,0,35-45,0
+EM02053,29,No,0,Travel_Rarely,Research & Development,13,Other,Male,46,Laboratory Technician,2,3,3,Married,4025.0,Yes,13,4,0,25-34,0
+EM02064,27,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,87,Manufacturing Director,2,3,4,Married,6142.0,Yes,20,6,0,25-34,0
+EM014,35,No,0,Travel_Rarely,Research & Development,16,Medical,Male,84,Laboratory Technician,2,3,3,Married,2426.0,No,13,5,0,35-45,0
+EM027,36,Yes,1,Travel_Rarely,Sales,9,Life Sciences,Male,82,Sales Representative,1,3,4,Single,3407.0,No,23,5,0,35-45,1
+EM084,55,No,0,Travel_Rarely,Research & Development,8,Medical,Female,33,Manager,3,3,3,Divorced,14756.0,Yes,14,5,0,Over 45,0
+EM094,29,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,76,Research Scientist,2,3,4,Married,2703.0,No,23,5,0,25-34,0
+EM0102,37,No,0,Travel_Rarely,Research & Development,7,Medical,Male,30,Research Director,3,4,3,Single,13664.0,No,13,5,0,35-45,0
+EM0190,32,Yes,1,Travel_Rarely,Research & Development,9,Medical,Female,41,Laboratory Technician,1,4,4,Single,4200.0,No,22,5,0,25-34,1
+EM0194,30,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Female,75,Research Scientist,3,2,3,Single,2632.0,No,14,5,0,25-34,0
+EM0221,28,No,0,Travel_Rarely,Research & Development,21,Medical,Male,42,Research Scientist,4,1,3,Married,2713.0,No,11,5,0,25-34,0
+EM0240,45,No,0,Travel_Rarely,Sales,4,Life Sciences,Female,30,Sales Executive,1,4,3,Divorced,5006.0,Yes,11,5,0,35-45,0
+EM0297,30,Yes,1,Travel_Rarely,Research & Development,3,Technical Degree,Female,88,Research Scientist,1,3,3,Single,2657.0,Yes,11,5,0,25-34,1
+EM0325,33,Yes,1,Travel_Rarely,Research & Development,14,Medical,Male,58,Laboratory Technician,4,1,3,Married,2436.0,Yes,13,5,0,25-34,1
+EM0377,28,No,0,Travel_Rarely,Research & Development,9,Medical,Male,94,Research Scientist,4,2,4,Married,2070.0,No,23,5,0,25-34,0
+EM0378,37,No,0,Travel_Rarely,Sales,6,Medical,Male,98,Sales Executive,4,4,3,Married,6502.0,No,14,5,0,35-45,0
+EM0395,28,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,66,Research Scientist,4,3,4,Single,3310.0,No,21,5,0,25-34,0
+EM0423,31,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Male,86,Research Scientist,4,3,3,Married,4821.0,Yes,12,5,0,25-34,0
+EM0437,27,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,74,Sales Executive,3,3,3,Single,4478.0,Yes,11,5,0,25-34,0
+EM0486,37,No,0,Travel_Rarely,Research & Development,10,Medical,Female,98,Laboratory Technician,1,3,4,Married,3452.0,No,20,5,0,35-45,0
+EM0497,27,No,0,Travel_Rarely,Research & Development,1,Medical,Male,82,Laboratory Technician,2,3,3,Divorced,3816.0,No,11,5,0,25-34,0
+EM0499,49,No,0,Travel_Rarely,Research & Development,7,Other,Male,31,Healthcare Representative,3,3,4,Single,10965.0,No,24,5,0,Over 45,0
+EM0507,24,No,0,Travel_Rarely,Sales,10,Marketing,Female,77,Sales Executive,3,4,3,Divorced,4260.0,Yes,12,5,0,Under 25,0
+EM0526,43,No,0,Travel_Rarely,Research & Development,8,Other,Female,74,Healthcare Representative,3,3,3,Divorced,4522.0,Yes,14,5,0,35-45,0
+EM0543,52,No,0,Travel_Rarely,Research & Development,3,Medical,Male,39,Manufacturing Director,3,3,3,Married,7969.0,Yes,14,5,0,Over 45,0
+EM0548,30,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,43,Manufacturing Director,4,3,4,Single,6091.0,No,20,5,0,25-34,0
+EM0574,47,No,0,Travel_Rarely,Research & Development,2,Medical,Female,65,Manufacturing Director,4,3,3,Divorced,5070.0,No,13,5,0,Over 45,0
+EM0613,31,No,0,Travel_Rarely,Sales,7,Life Sciences,Male,44,Manager,4,2,4,Divorced,11557.0,No,21,5,0,25-34,0
+EM0620,35,No,0,Travel_Rarely,Sales,1,Medical,Female,80,Sales Executive,3,3,3,Single,4859.0,No,16,5,0,35-45,0
+EM0655,27,No,0,Travel_Rarely,Research & Development,6,Medical,Female,66,Research Scientist,3,2,3,Divorced,2187.0,No,12,5,0,25-34,0
+EM0829,36,No,0,Travel_Rarely,Human Resources,13,Human Resources,Male,36,Human Resources,2,3,3,Married,2143.0,No,13,5,0,35-45,0
+EM0859,32,No,0,Travel_Rarely,Sales,13,Life Sciences,Male,73,Sales Executive,4,2,3,Divorced,4403.0,No,11,5,0,25-34,0
+EM0862,53,No,0,Travel_Rarely,Sales,7,Marketing,Female,78,Sales Executive,4,3,3,Married,10934.0,Yes,18,5,0,Over 45,0
+EM0864,45,No,0,Travel_Rarely,Sales,9,Marketing,Male,74,Sales Executive,1,3,3,Divorced,10761.0,Yes,12,5,0,35-45,0
+EM0869,28,No,0,Travel_Rarely,Human Resources,8,Medical,Male,63,Human Resources,4,3,3,Divorced,4936.0,No,13,5,0,25-34,0
+EM0878,36,No,0,Travel_Rarely,Human Resources,8,Life Sciences,Male,77,Human Resources,1,3,4,Married,2342.0,No,21,5,0,35-45,0
+EM0879,25,No,0,Travel_Rarely,Sales,3,Other,Male,98,Sales Executive,1,3,3,Married,4194.0,Yes,18,5,0,25-34,0
+EM0885,25,No,0,Travel_Rarely,Sales,4,Marketing,Male,87,Sales Executive,1,4,3,Married,4256.0,No,12,5,0,25-34,0
+EM0909,39,No,0,Travel_Rarely,Human Resources,2,Life Sciences,Female,42,Human Resources,4,3,3,Married,5204.0,No,11,5,0,35-45,0
+EM0936,42,No,0,Travel_Rarely,Sales,14,Medical,Female,68,Sales Executive,3,3,3,Single,6244.0,No,17,5,0,35-45,0
+EM0996,45,No,0,Travel_Rarely,Research & Development,1,Medical,Female,91,Laboratory Technician,4,3,3,Divorced,2270.0,No,14,5,0,35-45,0
+EM01004,30,Yes,1,Travel_Rarely,Research & Development,22,Life Sciences,Female,48,Research Scientist,3,3,3,Married,2132.0,Yes,11,5,0,25-34,1
+EM01136,28,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,67,Research Scientist,2,1,3,Married,3201.0,No,17,5,0,25-34,0
+EM01157,33,Yes,1,Travel_Rarely,Sales,9,Marketing,Female,77,Sales Executive,1,3,3,Single,8224.0,Yes,17,5,0,25-34,1
+EM01259,27,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,76,Research Scientist,3,3,3,Divorced,2517.0,No,11,5,0,25-34,0
+EM01310,39,Yes,1,Travel_Rarely,Research & Development,23,Medical,Male,93,Research Scientist,1,3,3,Single,3904.0,No,13,5,0,35-45,1
+EM01367,51,No,0,Travel_Rarely,Research & Development,11,Technical Degree,Female,82,Manufacturing Director,2,2,3,Single,13142.0,No,16,5,0,Over 45,0
+EM01387,28,No,0,Travel_Rarely,Sales,26,Life Sciences,Male,48,Sales Executive,1,3,3,Married,4724.0,No,11,5,0,25-34,0
+EM01409,52,No,0,Travel_Rarely,Research & Development,8,Other,Female,54,Laboratory Technician,1,1,3,Married,2950.0,No,13,5,0,Over 45,0
+EM01425,36,No,0,Travel_Rarely,Sales,3,Marketing,Female,99,Sales Executive,2,3,3,Single,4907.0,Yes,16,5,0,35-45,0
+EM01445,24,No,0,Travel_Rarely,Sales,4,Medical,Female,42,Sales Executive,3,3,3,Married,4162.0,Yes,12,5,0,Under 25,0
+EM01447,34,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,86,Laboratory Technician,2,2,3,Married,3294.0,No,17,5,0,25-34,0
+EM01502,33,No,0,Travel_Rarely,Research & Development,4,Medical,Female,82,Laboratory Technician,2,3,3,Married,3838.0,No,11,5,0,25-34,0
+EM01516,32,No,0,Travel_Rarely,Research & Development,10,Medical,Male,64,Manager,4,4,4,Single,11244.0,No,25,5,0,25-34,0
+EM01545,33,No,0,Travel_Rarely,Research & Development,25,Life Sciences,Male,44,Manufacturing Director,2,3,3,Single,4320.0,No,13,5,0,25-34,0
+EM01546,45,No,0,Travel_Rarely,Research & Development,28,Technical Degree,Male,97,Research Scientist,4,3,4,Married,2132.0,No,20,5,0,35-45,0
+EM01587,35,No,0,Travel_Rarely,Research & Development,10,Medical,Female,51,Healthcare Representative,3,3,3,Single,4907.0,Yes,16,5,0,35-45,0
+EM01622,28,No,0,Travel_Rarely,Research & Development,27,Medical,Female,39,Manufacturing Director,1,2,4,Divorced,4877.0,No,21,5,0,25-34,0
+EM01638,38,No,0,Travel_Rarely,Research & Development,2,Medical,Female,54,Manufacturing Director,3,4,3,Married,7756.0,Yes,19,5,0,35-45,0
+EM01664,36,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Male,79,Healthcare Representative,1,3,4,Divorced,6842.0,No,20,5,0,35-45,0
+EM01707,24,No,0,Travel_Rarely,Research & Development,9,Medical,Male,62,Research Scientist,3,3,3,Married,4401.0,No,16,5,0,Under 25,0
+EM01721,31,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,69,Laboratory Technician,3,4,3,Married,3477.0,No,14,5,0,25-34,0
+EM01744,45,No,0,Travel_Rarely,Human Resources,4,Life Sciences,Female,56,Human Resources,3,4,4,Married,9756.0,No,21,5,0,35-45,0
+EM01749,31,No,0,Travel_Rarely,Sales,5,Technical Degree,Male,51,Sales Executive,3,3,3,Married,8346.0,No,19,5,0,25-34,0
+EM01757,49,No,0,Travel_Rarely,Sales,11,Marketing,Female,80,Sales Executive,4,4,3,Single,4507.0,No,12,5,0,Over 45,0
+EM01768,42,No,0,Travel_Rarely,Research & Development,12,Medical,Male,57,Laboratory Technician,2,2,4,Divorced,2766.0,No,22,5,0,35-45,0
+EM01772,41,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,94,Laboratory Technician,1,3,4,Divorced,2289.0,No,20,5,0,35-45,0
+EM01782,38,No,0,Travel_Rarely,Research & Development,6,Other,Female,40,Laboratory Technician,3,3,3,Married,3702.0,No,11,5,0,35-45,0
+EM01787,37,No,0,Travel_Rarely,Sales,9,Marketing,Male,46,Sales Executive,2,3,3,Married,4189.0,No,14,5,0,35-45,0
+EM01799,28,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,82,Research Scientist,4,4,3,Married,2044.0,No,11,5,0,25-34,0
+EM01822,40,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,52,Healthcare Representative,4,3,3,Divorced,6513.0,No,17,5,0,35-45,0
+EM01826,35,No,0,Travel_Rarely,Research & Development,23,Medical,Male,91,Laboratory Technician,3,4,3,Married,2705.0,No,16,5,0,35-45,0
+EM01873,55,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,98,Research Scientist,4,4,4,Married,2662.0,No,20,5,0,Over 45,0
+EM01885,37,No,0,Travel_Rarely,Research & Development,7,Medical,Male,78,Research Scientist,1,3,4,Married,4284.0,Yes,22,5,0,35-45,0
+EM01940,38,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,71,Research Scientist,4,4,3,Divorced,4771.0,No,19,5,0,35-45,0
+EM01945,35,No,0,Travel_Rarely,Sales,18,Medical,Male,71,Sales Executive,1,1,3,Married,5561.0,No,16,5,0,35-45,0
+EM01954,29,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,89,Healthcare Representative,1,2,3,Married,5373.0,No,12,5,0,25-34,0
+EM02018,25,No,0,Travel_Rarely,Sales,8,Other,Female,85,Sales Executive,3,2,4,Divorced,4907.0,Yes,22,5,0,25-34,0
+EM02037,41,No,0,Travel_Rarely,Sales,3,Life Sciences,Male,57,Sales Executive,2,3,3,Divorced,8938.0,No,11,5,0,35-45,0
+EM02046,45,No,0,Travel_Rarely,Sales,20,Life Sciences,Female,50,Sales Executive,3,3,3,Single,4850.0,No,15,5,0,35-45,0
+EM02051,40,No,0,Travel_Rarely,Research & Development,2,Medical,Female,98,Research Scientist,3,3,3,Married,2001.0,No,14,5,0,35-45,0
+EM02054,29,No,0,Travel_Rarely,Research & Development,28,Medical,Female,73,Research Scientist,1,1,3,Single,3785.0,No,14,5,0,25-34,0
+EM068,44,No,0,Travel_Rarely,Sales,1,Marketing,Female,75,Sales Executive,1,2,4,Divorced,5454.0,Yes,21,4,1,35-45,0
+EM0106,55,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,70,Sales Executive,4,3,3,Married,10239.0,No,14,1,1,Over 45,0
+EM0120,51,No,0,Travel_Rarely,Sales,21,Marketing,Male,71,Sales Executive,4,1,4,Single,5441.0,Yes,22,10,1,Over 45,0
+EM0131,58,No,0,Travel_Rarely,Sales,10,Medical,Male,37,Sales Executive,3,2,3,Single,13872.0,No,13,37,1,Over 45,0
+EM0152,37,No,0,Travel_Rarely,Sales,3,Life Sciences,Male,87,Sales Executive,4,3,3,Single,7428.0,No,12,5,1,35-45,0
+EM0283,29,Yes,1,Travel_Rarely,Sales,27,Marketing,Female,35,Sales Executive,4,2,4,Married,7639.0,No,22,10,1,25-34,1
+EM0327,43,No,0,Travel_Rarely,Sales,16,Marketing,Female,80,Manager,4,3,4,Married,16064.0,Yes,22,17,1,35-45,0
+EM0330,32,No,0,Travel_Rarely,Sales,4,Life Sciences,Female,56,Sales Representative,2,3,3,Married,3931.0,No,11,4,1,25-34,0
+EM0424,31,No,0,Travel_Rarely,Human Resources,2,Human Resources,Male,62,Human Resources,1,3,3,Married,6410.0,No,12,2,1,25-34,0
+EM0438,31,No,0,Travel_Rarely,Sales,7,Marketing,Male,73,Sales Executive,4,3,3,Divorced,7547.0,No,12,7,1,25-34,0
+EM0456,30,No,0,Travel_Rarely,Sales,5,Marketing,Female,30,Sales Executive,3,3,3,Divorced,6118.0,No,13,10,1,25-34,0
+EM0463,29,No,0,Travel_Rarely,Sales,10,Marketing,Female,39,Sales Executive,2,3,3,Divorced,8268.0,Yes,14,7,1,25-34,0
+EM0470,42,No,0,Travel_Rarely,Human Resources,2,Technical Degree,Male,52,Human Resources,3,3,3,Divorced,2696.0,Yes,11,3,1,35-45,0
+EM0492,40,Yes,1,Travel_Rarely,Sales,22,Marketing,Male,68,Sales Executive,3,3,3,Married,6380.0,Yes,12,6,1,35-45,1
+EM0516,40,No,0,Travel_Rarely,Sales,2,Marketing,Female,46,Sales Executive,2,3,3,Divorced,5715.0,No,12,5,1,35-45,0
+EM0527,25,No,0,Travel_Rarely,Sales,4,Life Sciences,Female,99,Sales Executive,4,3,3,Single,4487.0,Yes,11,5,1,25-34,0
+EM0554,24,Yes,1,Travel_Rarely,Sales,1,Technical Degree,Female,62,Sales Representative,2,3,3,Single,3202.0,Yes,16,5,1,Under 25,1
+EM0558,40,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,79,Manager,3,3,3,Married,18041.0,No,14,20,1,35-45,0
+EM0580,46,No,0,Travel_Rarely,Sales,10,Marketing,Female,94,Sales Executive,4,3,3,Married,9071.0,Yes,19,3,1,Over 45,0
+EM0585,30,No,0,Travel_Rarely,Sales,7,Marketing,Male,57,Sales Representative,2,3,3,Single,2983.0,No,14,3,1,25-34,0
+EM0641,26,No,0,Travel_Rarely,Sales,28,Marketing,Male,66,Sales Executive,2,4,4,Married,6272.0,No,20,5,1,25-34,0
+EM0650,31,Yes,1,Travel_Rarely,Sales,13,Medical,Male,46,Sales Executive,1,1,3,Divorced,4233.0,No,17,3,1,25-34,1
+EM0656,37,No,0,Travel_Rarely,Sales,2,Marketing,Male,75,Sales Executive,3,2,3,Married,9602.0,Yes,11,3,1,35-45,0
+EM0669,21,No,0,Travel_Rarely,Sales,22,Technical Degree,Male,49,Sales Representative,3,3,3,Single,3447.0,No,11,3,1,Under 25,0
+EM0677,33,No,0,Travel_Rarely,Sales,8,Marketing,Male,39,Sales Executive,3,3,3,Divorced,7104.0,No,12,5,1,25-34,0
+EM0690,29,No,0,Travel_Rarely,Sales,3,Medical,Female,62,Sales Executive,3,2,3,Married,5561.0,No,14,6,1,25-34,0
+EM0707,25,No,0,Travel_Rarely,Sales,8,Life Sciences,Male,57,Sales Executive,2,3,4,Married,4851.0,No,22,3,1,25-34,0
+EM0728,47,No,0,Travel_Rarely,Sales,14,Marketing,Male,42,Sales Executive,1,3,3,Single,4960.0,No,12,7,1,Over 45,0
+EM0776,52,No,0,Travel_Rarely,Sales,3,Marketing,Male,31,Manager,1,4,3,Married,16856.0,No,11,34,1,Over 45,0
+EM0781,25,No,0,Travel_Rarely,Sales,26,Medical,Female,32,Sales Executive,4,2,4,Single,6180.0,No,23,6,1,25-34,0
+EM0786,34,No,0,Travel_Rarely,Sales,2,Other,Male,60,Sales Executive,4,3,4,Single,6274.0,No,22,6,1,25-34,0
+EM0796,26,Yes,1,Travel_Rarely,Sales,8,Technical Degree,Male,38,Sales Executive,1,2,3,Single,5326.0,No,17,4,1,25-34,1
+EM0808,34,No,0,Travel_Rarely,Sales,8,Life Sciences,Female,93,Sales Executive,1,3,3,Married,6500.0,No,17,3,1,25-34,0
+EM0893,38,No,0,Travel_Rarely,Sales,9,Marketing,Male,98,Sales Representative,2,3,3,Married,2899.0,No,19,2,1,35-45,0
+EM0925,47,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,65,Sales Representative,4,2,3,Single,3294.0,Yes,18,3,1,Over 45,0
+EM0975,35,No,0,Travel_Rarely,Sales,18,Medical,Female,86,Sales Executive,3,3,3,Married,4601.0,No,16,5,1,35-45,0
+EM01045,45,No,0,Travel_Rarely,Sales,11,Life Sciences,Female,90,Manager,4,4,3,Married,17650.0,No,13,9,1,35-45,0
+EM01163,34,No,0,Travel_Rarely,Sales,9,Life Sciences,Female,70,Sales Executive,3,2,4,Married,5714.0,No,20,6,1,25-34,0
+EM01164,35,No,0,Travel_Rarely,Human Resources,8,Technical Degree,Male,100,Human Resources,3,1,3,Single,4323.0,No,17,5,1,35-45,0
+EM01171,42,No,0,Travel_Rarely,Sales,4,Marketing,Male,45,Sales Executive,1,4,3,Single,5155.0,No,13,6,1,35-45,0
+EM01179,30,No,0,Travel_Rarely,Sales,10,Marketing,Male,72,Sales Executive,3,3,3,Married,6578.0,No,18,10,1,25-34,0
+EM01188,43,Yes,1,Travel_Rarely,Sales,9,Marketing,Female,85,Sales Executive,3,2,3,Single,5346.0,No,13,4,1,35-45,1
+EM01207,33,No,0,Travel_Rarely,Human Resources,2,Human Resources,Male,99,Human Resources,3,3,3,Married,3600.0,No,13,5,1,25-34,0
+EM01218,35,No,0,Travel_Rarely,Sales,17,Life Sciences,Male,94,Sales Executive,1,3,3,Married,8966.0,Yes,15,7,1,35-45,0
+EM01239,40,No,0,Travel_Rarely,Sales,10,Technical Degree,Female,84,Sales Executive,2,4,3,Divorced,6852.0,No,12,5,1,35-45,0
+EM01240,25,No,0,Travel_Rarely,Sales,10,Life Sciences,Male,57,Sales Executive,4,3,3,Single,4950.0,No,14,4,1,25-34,0
+EM01277,45,Yes,1,Travel_Rarely,Sales,2,Marketing,Female,94,Manager,2,3,3,Single,18824.0,Yes,16,24,1,35-45,1
+EM01318,40,Yes,1,Travel_Rarely,Sales,25,Marketing,Male,57,Sales Executive,2,3,3,Single,9094.0,Yes,12,5,1,35-45,1
+EM01355,38,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,31,Sales Executive,1,3,3,Divorced,6893.0,No,15,7,1,35-45,0
+EM01390,39,No,0,Travel_Rarely,Sales,21,Life Sciences,Male,44,Sales Executive,4,4,3,Married,6120.0,Yes,12,5,1,35-45,0
+EM01396,32,No,0,Travel_Rarely,Sales,2,Marketing,Male,36,Sales Executive,2,2,3,Married,4078.0,Yes,13,3,1,25-34,0
+EM01399,25,No,0,Travel_Rarely,Sales,18,Life Sciences,Male,93,Sales Executive,3,2,3,Married,6232.0,No,11,3,1,25-34,0
+EM01469,28,No,0,Travel_Rarely,Sales,5,Medical,Male,84,Sales Executive,1,3,3,Single,8463.0,No,18,5,1,25-34,0
+EM01499,30,No,0,Travel_Rarely,Human Resources,1,Life Sciences,Male,46,Human Resources,3,4,4,Divorced,2064.0,No,21,5,1,25-34,0
+EM01503,47,No,0,Travel_Rarely,Sales,14,Medical,Female,78,Sales Executive,3,2,3,Married,4591.0,Yes,17,5,1,Over 45,0
+EM01556,36,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,70,Sales Representative,4,2,4,Single,2644.0,Yes,21,3,1,35-45,0
+EM01568,30,No,0,Travel_Rarely,Sales,29,Technical Degree,Male,33,Sales Executive,2,3,3,Married,9250.0,No,12,4,1,25-34,0
+EM01583,38,No,0,Travel_Rarely,Sales,16,Life Sciences,Female,90,Sales Executive,2,4,3,Single,4198.0,No,12,3,1,35-45,0
+EM01598,40,No,0,Travel_Rarely,Sales,14,Life Sciences,Female,84,Sales Executive,1,3,3,Married,4639.0,No,15,5,1,35-45,0
+EM01625,47,No,0,Travel_Rarely,Human Resources,26,Life Sciences,Female,98,Manager,3,3,3,Married,19658.0,No,11,5,1,Over 45,0
+EM01650,29,No,0,Travel_Rarely,Sales,10,Medical,Male,42,Sales Executive,3,3,3,Single,5869.0,No,11,5,1,25-34,0
+EM01676,47,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,47,Manager,2,3,3,Divorced,15972.0,No,14,3,1,Over 45,0
+EM01754,30,No,0,Travel_Rarely,Sales,15,Marketing,Male,94,Sales Executive,1,3,3,Divorced,7140.0,No,11,7,1,25-34,0
+EM01778,43,No,0,Travel_Rarely,Human Resources,2,Life Sciences,Male,97,Human Resources,4,3,3,Single,3539.0,No,13,9,1,35-45,0
+EM01780,21,Yes,1,Travel_Rarely,Sales,7,Marketing,Male,31,Sales Representative,2,3,3,Single,2679.0,No,13,1,1,Under 25,1
+EM01818,26,Yes,1,Travel_Rarely,Human Resources,20,Medical,Female,69,Human Resources,2,3,3,Married,2148.0,Yes,11,5,1,25-34,1
+EM01836,26,No,0,Travel_Rarely,Sales,10,Medical,Male,46,Sales Executive,4,3,3,Single,4684.0,No,13,5,1,25-34,0
+EM01880,36,No,0,Travel_Rarely,Sales,10,Technical Degree,Female,63,Sales Executive,3,3,3,Married,5673.0,Yes,13,10,1,35-45,0
+EM01882,34,No,0,Travel_Rarely,Sales,4,Life Sciences,Male,64,Sales Executive,4,3,3,Married,9713.0,Yes,13,5,1,25-34,0
+EM01908,36,No,0,Travel_Rarely,Sales,17,Marketing,Male,33,Sales Executive,2,1,3,Married,5507.0,No,16,4,1,35-45,0
+EM01909,41,No,0,Travel_Rarely,Sales,8,Marketing,Female,54,Sales Executive,2,3,4,Married,4393.0,No,21,5,1,35-45,0
+EM01912,31,No,0,Travel_Rarely,Sales,10,Medical,Female,86,Sales Executive,4,3,3,Divorced,6583.0,Yes,11,5,1,25-34,0
+EM01951,34,No,0,Travel_Rarely,Sales,13,Medical,Male,39,Sales Executive,3,2,3,Divorced,8628.0,No,18,8,1,25-34,0
+EM01973,55,No,0,Travel_Rarely,Human Resources,26,Human Resources,Male,71,Manager,2,3,3,Married,19636.0,Yes,18,10,1,Over 45,0
+EM01987,25,No,0,Travel_Rarely,Human Resources,2,Human Resources,Female,82,Human Resources,2,3,3,Married,2187.0,No,14,2,1,25-34,0
+EM01996,31,No,0,Travel_Rarely,Sales,2,Life Sciences,Male,54,Sales Representative,3,3,3,Married,3067.0,No,19,2,1,25-34,0
+EM02021,21,No,0,Travel_Rarely,Sales,5,Medical,Male,58,Sales Representative,1,3,3,Single,2380.0,Yes,11,2,1,Under 25,0
+EM02035,34,No,0,Travel_Rarely,Sales,28,Marketing,Female,95,Sales Executive,3,3,4,Married,6712.0,No,21,8,1,25-34,0
+EM02040,35,No,0,Travel_Rarely,Human Resources,26,Life Sciences,Female,31,Human Resources,4,3,3,Single,8837.0,Yes,16,9,1,35-45,0
+EM02041,38,No,0,Travel_Rarely,Sales,10,Life Sciences,Female,100,Sales Executive,4,3,3,Married,5343.0,No,11,10,1,35-45,0
+EM040,44,No,0,Travel_Rarely,Research & Development,10,Other,Male,41,Healthcare Representative,4,4,3,Married,6465.0,Yes,13,4,1,35-45,0
+EM0233,27,No,0,Travel_Rarely,Research & Development,17,Technical Degree,Male,51,Research Scientist,2,2,3,Married,3058.0,Yes,16,5,1,25-34,0
+EM0273,38,No,0,Travel_Rarely,Research & Development,29,Technical Degree,Male,54,Manufacturing Director,4,1,3,Married,6261.0,No,18,7,1,35-45,0
+EM0300,29,Yes,1,Travel_Rarely,Research & Development,1,Technical Degree,Male,85,Research Scientist,3,2,3,Single,2058.0,No,14,6,1,25-34,1
+EM0336,45,No,0,Travel_Rarely,Research & Development,1,Other,Male,70,Manager,4,3,3,Married,19202.0,No,11,24,1,35-45,0
+EM0491,50,No,0,Travel_Rarely,Research & Development,10,Technical Degree,Male,100,Healthcare Representative,4,3,3,Single,10496.0,No,15,4,1,Over 45,0
+EM0565,29,Yes,1,Travel_Rarely,Research & Development,25,Technical Degree,Female,71,Research Scientist,2,4,3,Married,2546.0,No,16,2,1,25-34,1
+EM0611,29,No,0,Travel_Rarely,Research & Development,19,Technical Degree,Male,34,Manufacturing Director,4,4,3,Divorced,4262.0,No,12,3,1,25-34,0
+EM0623,37,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,59,Manufacturing Director,4,4,3,Single,7491.0,No,17,6,1,35-45,0
+EM0845,35,No,0,Travel_Rarely,Research & Development,7,Other,Male,59,Manufacturing Director,3,4,4,Single,10221.0,No,21,8,1,35-45,0
+EM0944,49,No,0,Travel_Rarely,Research & Development,8,Other,Female,51,Laboratory Technician,2,2,3,Married,7403.0,No,11,26,1,Over 45,0
+EM01028,35,No,0,Travel_Rarely,Research & Development,10,Other,Male,45,Laboratory Technician,4,2,4,Divorced,3917.0,No,20,3,1,35-45,0
+EM01097,28,No,0,Travel_Rarely,Research & Development,10,Other,Female,59,Research Scientist,3,4,3,Single,3660.0,No,13,8,1,25-34,0
+EM01228,46,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,60,Manufacturing Director,4,2,3,Divorced,7379.0,No,11,6,1,Over 45,0
+EM01301,28,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Male,84,Research Scientist,1,2,3,Single,2080.0,No,11,3,1,25-34,0
+EM01312,36,No,0,Travel_Rarely,Research & Development,10,Technical Degree,Female,63,Healthcare Representative,3,3,3,Married,7094.0,No,12,7,1,35-45,0
+EM01438,47,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Male,74,Research Scientist,4,2,3,Married,3420.0,No,12,6,1,Over 45,0
+EM01465,45,No,0,Travel_Rarely,Research & Development,29,Technical Degree,Male,55,Manufacturing Director,4,4,3,Married,9380.0,Yes,18,3,1,35-45,0
+EM01473,49,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Male,96,Healthcare Representative,3,2,3,Married,6651.0,No,14,3,1,Over 45,0
+EM01572,53,Yes,1,Travel_Rarely,Research & Development,2,Technical Degree,Female,78,Manufacturing Director,4,3,3,Married,10169.0,No,16,33,1,Over 45,1
+EM01655,49,No,0,Travel_Rarely,Research & Development,22,Other,Female,72,Research Director,2,3,3,Married,16413.0,No,16,4,1,Over 45,0
+EM01694,55,No,0,Travel_Rarely,Research & Development,22,Technical Degree,Male,94,Research Scientist,2,3,3,Divorced,3537.0,No,12,4,1,Over 45,0
+EM01931,27,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,41,Research Scientist,2,2,3,Married,2226.0,No,11,5,1,25-34,0
+EM01982,23,No,0,Travel_Rarely,Research & Development,12,Other,Male,78,Laboratory Technician,4,4,3,Single,2647.0,No,13,5,1,Under 25,0
+EM02038,32,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,78,Research Scientist,1,3,3,Single,2439.0,No,14,4,1,25-34,0
+EM018,34,No,0,Travel_Rarely,Research & Development,19,Medical,Male,93,Laboratory Technician,4,3,3,Divorced,2661.0,No,11,2,1,25-34,0
+EM031,34,Yes,1,Travel_Rarely,Research & Development,6,Medical,Male,83,Research Scientist,1,3,3,Single,2960.0,No,11,4,1,25-34,1
+EM041,30,No,0,Travel_Rarely,Research & Development,9,Medical,Male,83,Laboratory Technician,3,3,3,Single,2206.0,No,13,10,1,25-34,0
+EM046,43,No,0,Travel_Rarely,Research & Development,2,Medical,Female,72,Research Scientist,3,2,3,Divorced,2645.0,No,12,5,1,35-45,0
+EM095,31,No,0,Travel_Rarely,Research & Development,1,Medical,Male,87,Research Scientist,2,3,3,Single,2501.0,No,17,1,1,25-34,0
+EM0110,34,No,0,Travel_Rarely,Research & Development,1,Medical,Male,94,Manufacturing Director,2,3,3,Married,4325.0,No,15,5,1,25-34,0
+EM0198,30,No,0,Travel_Rarely,Research & Development,2,Medical,Male,35,Laboratory Technician,4,3,3,Single,2720.0,No,13,5,1,25-34,0
+EM0247,34,No,0,Travel_Rarely,Research & Development,27,Medical,Female,95,Research Scientist,2,3,3,Single,2311.0,No,15,3,1,25-34,0
+EM0250,53,No,0,Travel_Rarely,Research & Development,13,Medical,Female,57,Manufacturing Director,1,3,3,Divorced,4450.0,No,11,4,1,Over 45,0
+EM0252,33,No,0,Travel_Rarely,Research & Development,14,Medical,Female,72,Research Scientist,2,3,3,Married,2756.0,No,13,8,1,25-34,0
+EM0258,51,No,0,Travel_Rarely,Research & Development,3,Medical,Female,98,Healthcare Representative,2,3,3,Single,13734.0,No,18,7,1,Over 45,0
+EM0305,33,No,0,Travel_Rarely,Research & Development,4,Medical,Female,47,Research Scientist,2,3,4,Married,2622.0,No,21,3,1,25-34,0
+EM0332,39,No,0,Travel_Rarely,Research & Development,1,Medical,Female,96,Laboratory Technician,3,3,3,Divorced,2232.0,No,14,3,1,35-45,0
+EM0379,21,No,0,Travel_Rarely,Research & Development,3,Medical,Male,100,Research Scientist,3,4,3,Single,3230.0,No,17,3,1,Under 25,0
+EM0386,53,No,0,Travel_Rarely,Research & Development,3,Medical,Male,45,Research Director,3,2,3,Married,17584.0,Yes,16,5,1,Over 45,0
+EM0408,51,No,0,Travel_Rarely,Research & Development,2,Medical,Male,84,Manufacturing Director,2,3,3,Divorced,5482.0,No,18,4,1,Over 45,0
+EM0441,30,No,0,Travel_Rarely,Research & Development,28,Medical,Female,64,Research Scientist,4,3,3,Married,5775.0,No,13,10,1,25-34,0
+EM0466,41,No,0,Travel_Rarely,Research & Development,6,Medical,Male,95,Manufacturing Director,2,3,3,Single,6032.0,Yes,15,5,1,35-45,0
+EM0482,57,No,0,Travel_Rarely,Research & Development,1,Medical,Male,88,Healthcare Representative,3,3,3,Married,6755.0,No,11,3,1,Over 45,0
+EM0511,22,No,0,Travel_Rarely,Research & Development,11,Medical,Female,43,Research Scientist,2,3,3,Married,2244.0,No,13,2,1,Under 25,0
+EM0522,54,No,0,Travel_Rarely,Research & Development,5,Medical,Male,86,Research Director,1,2,3,Married,19406.0,No,11,4,1,Over 45,0
+EM0536,28,No,0,Travel_Rarely,Research & Development,17,Medical,Male,79,Laboratory Technician,1,3,3,Divorced,4558.0,No,12,10,1,25-34,0
+EM0584,33,Yes,1,Travel_Rarely,Research & Development,10,Medical,Male,38,Laboratory Technician,4,3,3,Divorced,3408.0,No,13,4,1,25-34,1
+EM0639,24,No,0,Travel_Rarely,Research & Development,23,Medical,Male,89,Research Scientist,4,3,3,Married,2725.0,Yes,11,6,1,Under 25,0
+EM0700,27,No,0,Travel_Rarely,Research & Development,3,Medical,Male,54,Research Scientist,4,3,3,Single,2045.0,No,13,4,1,25-34,0
+EM0701,20,Yes,1,Travel_Rarely,Research & Development,10,Medical,Male,32,Research Scientist,3,3,3,Single,1009.0,Yes,11,1,1,Under 25,1
+EM0762,56,No,0,Travel_Rarely,Research & Development,9,Medical,Male,81,Healthcare Representative,4,2,3,Married,11103.0,No,11,10,1,Over 45,0
+EM0787,55,Yes,1,Travel_Rarely,Research & Development,2,Medical,Male,78,Manager,1,3,3,Married,19859.0,Yes,13,5,1,Over 45,1
+EM0793,29,No,0,Travel_Rarely,Research & Development,27,Medical,Female,66,Healthcare Representative,3,2,3,Married,4335.0,No,12,8,1,25-34,0
+EM0799,54,No,0,Travel_Rarely,Research & Development,19,Medical,Female,95,Manufacturing Director,1,3,3,Divorced,5485.0,Yes,11,5,1,Over 45,0
+EM0804,34,No,0,Travel_Rarely,Research & Development,2,Medical,Female,86,Research Scientist,1,3,3,Single,4381.0,No,11,6,1,25-34,0
+EM0856,35,No,0,Travel_Rarely,Research & Development,27,Medical,Female,53,Research Scientist,1,2,3,Single,2559.0,No,11,6,1,35-45,0
+EM0865,32,No,0,Travel_Rarely,Research & Development,8,Medical,Female,91,Research Scientist,3,2,3,Married,5175.0,No,12,5,1,25-34,0
+EM0997,50,No,0,Travel_Rarely,Research & Development,1,Medical,Male,66,Research Director,4,2,4,Divorced,17399.0,No,22,5,1,Over 45,0
+EM01018,26,No,0,Travel_Rarely,Research & Development,2,Medical,Male,32,Manufacturing Director,4,3,3,Married,5472.0,No,12,8,1,25-34,0
+EM01083,26,No,0,Travel_Rarely,Research & Development,1,Medical,Male,59,Laboratory Technician,1,3,3,Married,3955.0,No,16,5,1,25-34,0
+EM01121,28,No,0,Travel_Rarely,Research & Development,3,Medical,Female,93,Manufacturing Director,2,2,3,Divorced,7655.0,No,17,9,1,25-34,0
+EM01150,29,No,0,Travel_Rarely,Research & Development,8,Medical,Male,79,Manufacturing Director,4,2,3,Married,5056.0,Yes,15,10,1,25-34,0
+EM01161,37,No,0,Travel_Rarely,Research & Development,25,Medical,Female,52,Healthcare Representative,4,3,3,Divorced,5731.0,No,13,6,1,35-45,0
+EM01172,35,No,0,Travel_Rarely,Research & Development,1,Medical,Male,58,Laboratory Technician,3,3,3,Married,2258.0,No,12,8,1,35-45,0
+EM01173,24,No,0,Travel_Rarely,Research & Development,24,Medical,Male,49,Laboratory Technician,2,3,4,Single,3597.0,No,22,4,1,Under 25,0
+EM01252,31,No,0,Travel_Rarely,Research & Development,24,Medical,Female,96,Healthcare Representative,1,3,3,Single,6812.0,No,19,10,1,25-34,0
+EM01358,25,No,0,Travel_Rarely,Research & Development,19,Medical,Male,67,Laboratory Technician,4,2,3,Married,3669.0,No,11,3,1,25-34,0
+EM01402,43,No,0,Travel_Rarely,Research & Development,6,Medical,Female,73,Research Scientist,3,1,3,Single,4081.0,Yes,14,20,1,35-45,0
+EM01407,26,No,0,Travel_Rarely,Research & Development,2,Medical,Male,36,Research Scientist,4,3,3,Single,3904.0,No,12,4,1,25-34,0
+EM01423,58,No,0,Travel_Rarely,Research & Development,1,Medical,Female,76,Research Director,1,3,4,Married,19701.0,Yes,21,9,1,Over 45,0
+EM01474,40,No,0,Travel_Rarely,Research & Development,2,Medical,Male,68,Research Scientist,3,4,3,Divorced,2345.0,No,14,3,1,35-45,0
+EM01509,49,No,0,Travel_Rarely,Research & Development,3,Medical,Female,43,Laboratory Technician,1,3,4,Married,4789.0,No,25,3,1,Over 45,0
+EM01564,35,No,0,Travel_Rarely,Research & Development,1,Medical,Male,68,Laboratory Technician,1,3,3,Single,2450.0,No,19,3,1,35-45,0
+EM01573,38,Yes,1,Travel_Rarely,Research & Development,2,Medical,Male,81,Manufacturing Director,2,3,3,Married,4855.0,No,11,5,1,35-45,1
+EM01586,29,No,0,Travel_Rarely,Research & Development,3,Medical,Male,87,Laboratory Technician,1,3,3,Single,4723.0,Yes,18,10,1,25-34,0
+EM01608,44,No,0,Travel_Rarely,Research & Development,7,Medical,Female,31,Research Director,4,2,3,Divorced,19049.0,Yes,14,22,1,35-45,0
+EM01609,30,No,0,Travel_Rarely,Research & Development,7,Medical,Male,48,Research Scientist,2,2,3,Married,2141.0,No,12,6,1,25-34,0
+EM01611,45,No,0,Travel_Rarely,Research & Development,5,Medical,Female,50,Laboratory Technician,1,3,3,Single,5769.0,Yes,14,10,1,35-45,0
+EM01654,39,No,0,Travel_Rarely,Research & Development,12,Medical,Male,66,Manufacturing Director,2,3,4,Married,5295.0,No,21,5,1,35-45,0
+EM01671,32,No,0,Travel_Rarely,Research & Development,2,Medical,Male,45,Research Scientist,2,2,3,Divorced,5470.0,No,13,9,1,25-34,0
+EM01684,23,Yes,1,Travel_Rarely,Research & Development,8,Medical,Male,93,Laboratory Technician,3,3,3,Single,3989.0,Yes,11,5,1,Under 25,1
+EM01689,53,No,0,Travel_Rarely,Research & Development,24,Medical,Male,48,Healthcare Representative,4,3,3,Married,7005.0,No,15,4,1,Over 45,0
+EM01709,29,No,0,Travel_Rarely,Research & Development,9,Medical,Female,43,Laboratory Technician,3,3,3,Married,2974.0,No,17,5,1,25-34,0
+EM01725,24,No,0,Travel_Rarely,Research & Development,29,Medical,Male,91,Laboratory Technician,1,4,3,Divorced,3907.0,No,13,6,1,Under 25,0
+EM01735,23,No,0,Travel_Rarely,Research & Development,4,Medical,Female,51,Laboratory Technician,2,1,3,Single,3295.0,No,13,3,1,Under 25,0
+EM01751,27,No,0,Travel_Rarely,Research & Development,8,Medical,Female,67,Research Scientist,4,2,3,Single,3445.0,No,11,6,1,25-34,0
+EM01755,34,No,0,Travel_Rarely,Research & Development,2,Medical,Male,97,Research Scientist,4,3,3,Married,2932.0,Yes,14,5,1,25-34,0
+EM01766,38,No,0,Travel_Rarely,Research & Development,18,Medical,Male,60,Healthcare Representative,4,3,3,Married,5811.0,Yes,16,1,1,35-45,0
+EM01830,54,No,0,Travel_Rarely,Research & Development,7,Medical,Female,68,Research Scientist,4,2,3,Married,6854.0,No,15,7,1,Over 45,0
+EM01834,28,No,0,Travel_Rarely,Research & Development,1,Medical,Female,67,Research Scientist,1,3,4,Married,3591.0,No,25,3,1,25-34,0
+EM01980,54,No,0,Travel_Rarely,Research & Development,10,Medical,Female,77,Manufacturing Director,1,3,3,Single,4440.0,Yes,19,5,1,Over 45,0
+EM01989,30,No,0,Travel_Rarely,Research & Development,1,Medical,Male,76,Laboratory Technician,2,2,3,Married,3748.0,No,13,12,1,25-34,0
+EM02015,38,No,0,Travel_Rarely,Research & Development,10,Medical,Female,99,Research Director,3,3,3,Married,13206.0,No,12,18,1,35-45,0
+EM02020,44,No,0,Travel_Rarely,Research & Development,1,Medical,Male,42,Research Scientist,4,3,3,Single,2436.0,Yes,12,4,1,35-45,0
+EM02062,39,No,0,Travel_Rarely,Research & Development,6,Medical,Male,42,Healthcare Representative,1,3,3,Married,9991.0,No,15,7,1,35-45,0
+EM02068,34,No,0,Travel_Rarely,Research & Development,8,Medical,Male,82,Laboratory Technician,3,4,3,Married,4404.0,No,12,4,1,25-34,0
+EM024,38,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,45,Research Scientist,4,3,3,Single,3944.0,Yes,11,3,1,35-45,0
+EM076,31,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,48,Laboratory Technician,4,2,4,Divorced,5915.0,No,22,7,1,25-34,0
+EM098,31,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,61,Manufacturing Director,4,3,4,Single,4424.0,No,23,11,1,25-34,0
+EM0150,24,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Male,52,Laboratory Technician,3,3,3,Married,2774.0,No,12,5,1,Under 25,0
+EM0200,41,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,94,Laboratory Technician,1,3,4,Married,2238.0,No,21,5,1,35-45,0
+EM0223,57,No,0,Travel_Rarely,Research & Development,24,Life Sciences,Male,83,Healthcare Representative,4,1,3,Divorced,9439.0,Yes,16,5,1,Over 45,0
+EM0227,41,No,0,Travel_Rarely,Research & Development,14,Life Sciences,Male,56,Research Scientist,3,3,3,Divorced,2451.0,No,12,9,1,35-45,0
+EM0231,32,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,43,Research Scientist,3,3,4,Single,3038.0,No,20,5,1,25-34,0
+EM0243,19,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Male,47,Laboratory Technician,4,2,4,Single,1102.0,No,22,1,1,Under 25,1
+EM0267,37,No,0,Travel_Rarely,Research & Development,21,Life Sciences,Male,65,Research Scientist,1,2,3,Married,3564.0,Yes,12,8,1,35-45,0
+EM0328,33,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Female,39,Laboratory Technician,1,4,4,Married,2707.0,No,20,9,1,25-34,1
+EM0331,32,Yes,1,Travel_Rarely,Research & Development,1,Life Sciences,Male,62,Laboratory Technician,3,1,3,Single,3730.0,Yes,14,3,1,25-34,1
+EM0346,29,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,60,Research Scientist,4,3,3,Single,2340.0,No,19,6,1,25-34,0
+EM0350,25,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,62,Manufacturing Director,3,3,3,Married,4898.0,No,12,4,1,25-34,0
+EM0385,50,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,96,Research Director,2,2,3,Divorced,19144.0,No,14,10,1,Over 45,0
+EM0393,38,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Male,82,Healthcare Representative,4,3,3,Divorced,5745.0,No,14,2,1,35-45,0
+EM0434,27,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Female,85,Research Scientist,2,2,3,Single,2478.0,Yes,12,4,1,25-34,0
+EM0447,47,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,42,Research Director,3,3,3,Married,18300.0,No,11,3,1,Over 45,0
+EM0483,40,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Female,46,Laboratory Technician,3,3,3,Married,2213.0,Yes,13,7,1,35-45,0
+EM0495,29,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Male,54,Research Scientist,4,3,3,Single,2201.0,No,16,3,1,25-34,0
+EM0505,55,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,97,Manager,4,3,3,Single,16659.0,Yes,13,5,1,Over 45,0
+EM0517,42,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,95,Laboratory Technician,1,3,3,Divorced,2576.0,No,16,5,1,35-45,0
+EM0546,52,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Female,30,Manager,4,1,3,Married,16555.0,No,13,5,1,Over 45,0
+EM0649,34,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,83,Research Scientist,4,3,3,Married,3622.0,Yes,13,6,1,25-34,0
+EM0724,38,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,33,Healthcare Representative,4,2,3,Single,7625.0,No,13,9,1,35-45,0
+EM0730,53,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,59,Research Director,3,3,3,Married,14814.0,No,19,5,1,Over 45,0
+EM0797,34,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,72,Research Scientist,4,3,3,Single,3280.0,No,16,4,1,25-34,0
+EM0813,52,No,0,Travel_Rarely,Research & Development,11,Life Sciences,Female,82,Laboratory Technician,3,3,4,Married,3149.0,No,20,5,1,Over 45,0
+EM0843,43,No,0,Travel_Rarely,Research & Development,14,Life Sciences,Male,94,Research Director,1,3,4,Married,17159.0,No,24,4,1,35-45,0
+EM0894,42,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Female,95,Laboratory Technician,4,2,3,Married,5231.0,Yes,13,5,1,35-45,0
+EM0927,41,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Female,57,Laboratory Technician,4,2,3,Divorced,2778.0,Yes,13,7,1,35-45,1
+EM0934,34,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,83,Laboratory Technician,2,3,3,Divorced,2008.0,No,14,1,1,25-34,0
+EM0969,33,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,42,Healthcare Representative,4,3,3,Single,6949.0,No,14,5,1,25-34,0
+EM01005,50,No,0,Travel_Rarely,Research & Development,24,Life Sciences,Male,95,Manufacturing Director,3,3,3,Married,13973.0,Yes,18,12,1,Over 45,0
+EM01015,30,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,73,Research Director,1,2,3,Married,11416.0,Yes,12,8,1,25-34,0
+EM01019,22,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,94,Laboratory Technician,1,2,3,Married,2451.0,No,15,4,1,Under 25,0
+EM01079,21,Yes,1,Travel_Rarely,Research & Development,10,Life Sciences,Female,36,Laboratory Technician,1,2,3,Single,1416.0,No,13,1,1,Under 25,1
+EM01080,46,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,74,Research Scientist,1,3,4,Divorced,4615.0,Yes,23,16,1,Over 45,0
+EM01088,38,No,0,Travel_Rarely,Research & Development,17,Life Sciences,Female,65,Healthcare Representative,3,2,3,Married,8823.0,No,18,19,1,35-45,0
+EM01099,33,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,34,Healthcare Representative,4,3,3,Divorced,7119.0,No,15,3,1,25-34,0
+EM01120,29,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Female,93,Research Scientist,4,3,4,Divorced,2514.0,No,22,7,1,25-34,0
+EM01198,20,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Male,87,Laboratory Technician,3,2,3,Single,3033.0,No,12,2,1,Under 25,0
+EM01202,29,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Female,69,Research Scientist,4,2,3,Married,2168.0,Yes,18,5,1,25-34,0
+EM01221,36,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,60,Laboratory Technician,3,3,3,Divorced,2741.0,No,14,7,1,35-45,0
+EM01249,29,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,97,Research Scientist,4,3,3,Divorced,3760.0,No,15,3,1,25-34,0
+EM01260,29,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,82,Healthcare Representative,4,3,3,Divorced,6623.0,Yes,11,6,1,25-34,0
+EM01264,29,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,87,Research Director,4,2,3,Divorced,16124.0,No,14,7,1,25-34,0
+EM01309,32,Yes,1,Travel_Rarely,Research & Development,7,Life Sciences,Male,79,Laboratory Technician,3,3,3,Married,4883.0,No,18,10,1,25-34,1
+EM01317,50,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Female,43,Research Director,1,3,3,Married,16880.0,Yes,11,3,1,Over 45,0
+EM01322,39,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Male,32,Manufacturing Director,3,3,3,Single,4534.0,No,11,8,1,35-45,0
+EM01333,44,Yes,1,Travel_Rarely,Research & Development,3,Life Sciences,Male,89,Laboratory Technician,1,4,3,Married,2362.0,No,12,3,1,35-45,1
+EM01344,34,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,86,Healthcare Representative,4,2,3,Divorced,8500.0,No,11,9,1,25-34,0
+EM01394,37,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,54,Research Scientist,3,3,3,Married,2996.0,Yes,15,6,1,35-45,0
+EM01430,31,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,93,Research Director,2,4,3,Single,16422.0,No,11,3,1,25-34,0
+EM01434,27,No,0,Travel_Rarely,Research & Development,11,Life Sciences,Male,91,Laboratory Technician,1,4,3,Married,2099.0,No,14,5,1,25-34,0
+EM01435,36,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,37,Laboratory Technician,4,2,3,Single,5810.0,No,16,10,1,35-45,0
+EM01441,56,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,90,Research Scientist,1,4,4,Married,2066.0,No,22,3,1,Over 45,0
+EM01475,44,No,0,Travel_Rarely,Research & Development,20,Life Sciences,Male,49,Research Scientist,2,2,3,Single,3420.0,No,13,5,1,35-45,0
+EM01501,55,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,30,Healthcare Representative,3,3,3,Married,4035.0,Yes,16,3,1,Over 45,0
+EM01514,28,No,0,Travel_Rarely,Research & Development,29,Life Sciences,Male,96,Manufacturing Director,2,2,3,Married,6549.0,No,14,8,1,25-34,0
+EM01533,23,No,0,Travel_Rarely,Research & Development,20,Life Sciences,Male,97,Laboratory Technician,3,3,3,Single,2272.0,No,14,4,1,Under 25,0
+EM01534,40,Yes,1,Travel_Rarely,Research & Development,9,Life Sciences,Male,86,Laboratory Technician,1,1,3,Single,2018.0,No,14,5,1,35-45,1
+EM01614,36,No,0,Travel_Rarely,Research & Development,12,Life Sciences,Female,76,Manufacturing Director,3,3,3,Married,4663.0,Yes,12,3,1,35-45,0
+EM01617,49,No,0,Travel_Rarely,Research & Development,25,Life Sciences,Female,84,Laboratory Technician,1,2,3,Married,3211.0,No,14,9,1,Over 45,0
+EM01621,35,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Male,48,Research Scientist,1,3,3,Married,5208.0,No,11,16,1,35-45,0
+EM01656,50,No,0,Travel_Rarely,Research & Development,17,Life Sciences,Female,50,Research Director,1,3,3,Divorced,13269.0,No,15,14,1,Over 45,0
+EM01659,36,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,77,Laboratory Technician,2,3,3,Single,2013.0,No,11,4,1,35-45,0
+EM01763,30,No,0,Travel_Rarely,Research & Development,16,Life Sciences,Male,58,Healthcare Representative,3,3,3,Married,5294.0,No,16,7,1,25-34,0
+EM01814,41,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,85,Healthcare Representative,2,1,3,Single,6870.0,No,12,3,1,35-45,0
+EM01859,29,No,0,Travel_Rarely,Research & Development,29,Life Sciences,Male,93,Healthcare Representative,3,3,3,Divorced,6384.0,No,17,7,1,25-34,0
+EM01883,29,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,59,Laboratory Technician,1,3,3,Single,2062.0,No,14,3,1,25-34,0
+EM01893,26,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,90,Research Scientist,3,2,3,Married,2933.0,Yes,13,1,1,25-34,0
+EM01907,56,Yes,1,Travel_Rarely,Research & Development,24,Life Sciences,Male,97,Laboratory Technician,4,3,3,Single,2587.0,No,16,4,1,Over 45,1
+EM01981,24,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,45,Healthcare Representative,3,2,3,Single,4617.0,No,12,4,1,Under 25,0
+EM01998,42,No,0,Travel_Rarely,Research & Development,18,Life Sciences,Male,35,Research Scientist,1,2,3,Divorced,5410.0,Yes,17,4,1,35-45,0
+EM01999,41,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,76,Research Scientist,4,3,4,Married,2782.0,No,22,5,1,35-45,0
+EM02007,22,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,63,Research Scientist,3,4,3,Single,3375.0,No,12,3,1,Under 25,0
+EM02014,39,No,0,Travel_Rarely,Research & Development,24,Life Sciences,Male,52,Research Scientist,4,3,3,Single,4108.0,No,13,7,1,35-45,0
+EM02052,35,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,62,Research Scientist,4,3,3,Married,2977.0,No,12,4,1,35-45,0
+EM02,49,No,0,Travel_Frequently,Research & Development,8,Life Sciences,Male,61,Research Scientist,2,3,4,Married,5130.0,No,23,10,1,Over 45,0
+EM012,38,No,0,Travel_Frequently,Research & Development,23,Life Sciences,Male,44,Manufacturing Director,3,3,4,Single,9526.0,No,21,9,1,35-45,0
+EM026,24,No,0,Non-Travel,Research & Development,11,Other,Female,96,Manufacturing Director,3,2,3,Divorced,4011.0,No,18,4,1,Under 25,0
+EM088,35,No,0,Travel_Frequently,Research & Development,1,Medical,Male,79,Research Scientist,1,2,3,Married,2194.0,No,13,3,1,35-45,0
+EM0107,38,No,0,Non-Travel,Research & Development,6,Medical,Female,79,Research Scientist,4,3,3,Divorced,5329.0,Yes,12,13,1,35-45,0
+EM0132,44,No,0,Non-Travel,Research & Development,23,Medical,Male,67,Laboratory Technician,2,4,3,Married,2042.0,No,12,3,1,35-45,0
+EM0137,20,Yes,1,Travel_Frequently,Research & Development,6,Life Sciences,Female,66,Laboratory Technician,4,3,3,Single,2926.0,Yes,18,1,1,Under 25,1
+EM0171,43,No,0,Travel_Frequently,Research & Development,28,Medical,Female,72,Research Scientist,3,3,3,Single,4739.0,No,12,3,1,35-45,0
+EM0256,34,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,45,Manufacturing Director,3,2,3,Married,9547.0,No,17,10,1,25-34,0
+EM0269,35,No,0,Travel_Frequently,Research & Development,2,Medical,Female,37,Laboratory Technician,2,3,3,Single,4425.0,No,11,6,1,35-45,0
+EM0275,49,No,0,Non-Travel,Research & Development,18,Life Sciences,Male,92,Manufacturing Director,4,3,3,Divorced,6804.0,Yes,15,7,1,Over 45,0
+EM0286,36,No,0,Travel_Frequently,Research & Development,18,Medical,Female,73,Laboratory Technician,4,3,3,Single,2153.0,No,13,8,1,35-45,0
+EM0308,31,No,0,Non-Travel,Research & Development,1,Medical,Male,90,Manufacturing Director,3,3,3,Married,4345.0,No,12,5,1,25-34,0
+EM0355,31,Yes,1,Travel_Frequently,Research & Development,29,Medical,Male,71,Laboratory Technician,2,4,3,Single,3479.0,No,11,5,1,25-34,1
+EM0369,25,No,0,Non-Travel,Research & Development,5,Life Sciences,Male,85,Healthcare Representative,1,3,3,Divorced,4000.0,No,12,6,1,25-34,0
+EM0384,26,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,84,Manufacturing Director,2,1,4,Divorced,6397.0,No,20,6,1,25-34,0
+EM0396,49,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Female,35,Research Director,1,3,3,Single,18665.0,Yes,11,3,1,Over 45,0
+EM0403,37,No,0,Travel_Frequently,Research & Development,9,Medical,Male,53,Research Scientist,4,2,3,Married,2326.0,Yes,12,4,1,35-45,0
+EM0422,58,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,32,Healthcare Representative,3,3,3,Divorced,5660.0,Yes,13,5,1,Over 45,0
+EM0430,43,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Female,33,Laboratory Technician,4,3,3,Single,2455.0,No,19,8,1,35-45,0
+EM0525,43,No,0,Travel_Frequently,Research & Development,21,Medical,Male,61,Laboratory Technician,4,3,4,Married,2258.0,No,20,3,1,35-45,0
+EM0531,39,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,52,Manager,3,3,3,Divorced,19197.0,Yes,14,21,1,35-45,0
+EM0562,30,No,0,Non-Travel,Research & Development,3,Life Sciences,Male,53,Laboratory Technician,4,1,3,Married,2097.0,No,15,5,1,25-34,0
+EM0593,22,Yes,1,Travel_Frequently,Research & Development,4,Technical Degree,Male,99,Laboratory Technician,3,3,3,Single,3894.0,No,16,2,1,Under 25,1
+EM0624,46,No,0,Travel_Frequently,Research & Development,18,Medical,Female,86,Healthcare Representative,3,2,3,Married,10527.0,No,11,2,1,Over 45,0
+EM0647,24,Yes,1,Travel_Frequently,Research & Development,7,Life Sciences,Female,55,Laboratory Technician,3,3,3,Married,2886.0,Yes,16,6,1,Under 25,1
+EM0733,27,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Male,32,Manufacturing Director,1,2,4,Divorced,8793.0,No,21,9,1,25-34,0
+EM0744,44,No,0,Non-Travel,Research & Development,24,Medical,Male,49,Laboratory Technician,3,3,3,Single,3708.0,No,14,5,1,35-45,0
+EM0791,52,No,0,Non-Travel,Research & Development,19,Medical,Male,41,Research Scientist,4,3,3,Married,4258.0,No,18,4,1,Over 45,0
+EM0837,38,No,0,Travel_Frequently,Research & Development,12,Life Sciences,Male,45,Healthcare Representative,1,2,3,Divorced,6288.0,No,15,4,1,35-45,0
+EM0838,34,No,0,Travel_Frequently,Research & Development,16,Life Sciences,Female,100,Research Scientist,4,3,3,Single,2553.0,No,16,5,1,25-34,0
+EM0848,26,Yes,1,Travel_Frequently,Research & Development,5,Medical,Female,88,Research Scientist,3,3,3,Married,2366.0,Yes,14,8,1,25-34,1
+EM0991,31,Yes,1,Non-Travel,Research & Development,9,Medical,Male,46,Research Scientist,1,3,4,Single,2321.0,Yes,22,3,1,25-34,1
+EM0998,33,No,0,Travel_Frequently,Research & Development,1,Other,Female,84,Healthcare Representative,2,3,3,Married,5488.0,Yes,13,6,1,25-34,0
+EM01017,30,Yes,1,Travel_Frequently,Research & Development,5,Medical,Female,60,Laboratory Technician,2,3,3,Single,2422.0,No,17,3,1,25-34,1
+EM01053,26,Yes,1,Travel_Frequently,Research & Development,2,Life Sciences,Male,57,Research Scientist,1,3,3,Married,2042.0,Yes,14,3,1,25-34,1
+EM01068,26,No,0,Travel_Frequently,Research & Development,1,Medical,Female,66,Research Scientist,3,3,3,Divorced,2007.0,No,13,5,1,25-34,0
+EM01082,28,Yes,1,Non-Travel,Research & Development,24,Technical Degree,Male,72,Healthcare Representative,1,2,3,Single,8722.0,No,12,10,1,25-34,1
+EM01094,27,No,0,Non-Travel,Research & Development,8,Life Sciences,Male,87,Laboratory Technician,3,3,3,Married,4621.0,No,19,3,1,25-34,0
+EM01096,55,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,65,Manufacturing Director,2,3,3,Married,10976.0,No,18,3,1,Over 45,0
+EM01143,29,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Female,61,Research Scientist,2,2,3,Divorced,3291.0,No,14,7,1,25-34,0
+EM01245,54,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,53,Manufacturing Director,3,1,3,Divorced,10502.0,No,17,5,1,Over 45,0
+EM01298,30,No,0,Non-Travel,Research & Development,9,Medical,Female,72,Manufacturing Director,3,3,3,Single,4695.0,Yes,18,8,1,25-34,0
+EM01350,35,No,0,Travel_Frequently,Research & Development,4,Life Sciences,Male,87,Research Scientist,3,3,3,Single,4249.0,Yes,11,9,1,35-45,0
+EM01420,49,Yes,1,Travel_Frequently,Research & Development,28,Life Sciences,Male,97,Laboratory Technician,1,3,4,Single,4284.0,No,20,4,1,Over 45,1
+EM01431,34,No,0,Travel_Frequently,Research & Development,1,Other,Male,91,Research Scientist,1,3,3,Divorced,2996.0,No,14,4,1,25-34,0
+EM01440,37,No,0,Non-Travel,Research & Development,5,Technical Degree,Male,84,Laboratory Technician,3,1,3,Single,3500.0,No,14,6,1,35-45,0
+EM01520,54,No,0,Travel_Frequently,Research & Development,11,Medical,Female,87,Manager,4,3,4,Divorced,16032.0,No,20,14,1,Over 45,0
+EM01574,32,No,0,Non-Travel,Research & Development,1,Technical Degree,Male,62,Research Scientist,1,2,3,Married,4087.0,No,14,6,1,25-34,0
+EM01590,29,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,87,Healthcare Representative,4,4,3,Divorced,8853.0,No,19,6,1,25-34,0
+EM01605,22,No,0,Non-Travel,Research & Development,26,Other,Female,85,Research Scientist,3,2,3,Married,2814.0,Yes,14,4,1,Under 25,0
+EM01646,24,No,0,Travel_Frequently,Research & Development,2,Technical Degree,Female,32,Research Scientist,4,3,3,Single,3760.0,Yes,13,6,1,Under 25,0
+EM01648,27,No,0,Travel_Frequently,Research & Development,2,Medical,Male,87,Research Scientist,4,2,3,Single,2580.0,No,13,4,1,25-34,0
+EM01662,36,No,0,Non-Travel,Research & Development,1,Medical,Female,33,Manufacturing Director,3,3,3,Married,4374.0,No,15,3,1,35-45,0
+EM01704,35,No,0,Travel_Frequently,Research & Development,2,Medical,Male,79,Research Scientist,4,4,3,Single,4930.0,Yes,14,5,1,35-45,0
+EM01720,32,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Male,56,Research Scientist,3,2,3,Married,3433.0,No,13,5,1,25-34,0
+EM01736,31,No,0,Travel_Frequently,Research & Development,24,Technical Degree,Female,30,Manufacturing Director,4,2,4,Single,5238.0,No,20,5,1,25-34,0
+EM01771,33,No,0,Non-Travel,Research & Development,4,Technical Degree,Male,90,Research Scientist,2,2,3,Divorced,3055.0,No,15,9,1,25-34,0
+EM01804,35,No,0,Non-Travel,Research & Development,2,Medical,Male,90,Manufacturing Director,4,3,3,Divorced,5762.0,No,14,7,1,35-45,0
+EM01813,43,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,52,Research Scientist,3,2,3,Single,2438.0,No,13,3,1,35-45,0
+EM01868,29,Yes,1,Travel_Frequently,Research & Development,24,Life Sciences,Male,73,Research Scientist,4,2,4,Single,2439.0,Yes,24,1,1,25-34,1
+EM01934,47,No,0,Non-Travel,Research & Development,14,Technical Degree,Male,64,Research Scientist,2,4,3,Married,5467.0,No,18,8,1,Over 45,0
+EM01947,28,No,0,Non-Travel,Research & Development,16,Medical,Male,49,Research Scientist,3,2,3,Single,2144.0,No,14,5,1,25-34,0
+EM01955,32,No,0,Non-Travel,Research & Development,15,Medical,Female,34,Healthcare Representative,4,3,3,Divorced,6667.0,No,18,5,1,25-34,0
+EM02022,39,No,0,Non-Travel,Research & Development,9,Life Sciences,Male,87,Manager,4,2,3,Single,19431.0,No,13,6,1,35-45,0
+EM02026,56,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,57,Healthcare Representative,3,2,4,Divorced,6306.0,No,21,13,1,Over 45,0
+EM02057,31,No,0,Non-Travel,Research & Development,5,Medical,Male,74,Manufacturing Director,1,3,3,Single,9936.0,No,19,9,1,25-34,0
+EM052,33,No,0,Travel_Frequently,Sales,1,Life Sciences,Female,42,Sales Executive,1,3,3,Married,5376.0,No,19,5,1,25-34,0
+EM056,27,No,0,Travel_Frequently,Sales,8,Life Sciences,Male,37,Sales Executive,3,3,3,Single,8726.0,No,15,9,1,25-34,0
+EM074,35,No,0,Travel_Frequently,Sales,18,Life Sciences,Male,71,Sales Executive,1,2,4,Married,9069.0,No,22,9,1,35-45,0
+EM091,59,No,0,Travel_Frequently,Sales,1,Life Sciences,Female,57,Sales Executive,3,2,3,Single,5473.0,No,11,4,1,Over 45,0
+EM0216,34,No,0,Travel_Frequently,Sales,2,Marketing,Female,75,Sales Representative,3,3,3,Married,2231.0,No,18,4,1,25-34,0
+EM0449,27,No,0,Non-Travel,Sales,1,Marketing,Male,73,Sales Executive,2,3,3,Married,6349.0,Yes,13,5,1,25-34,0
+EM0478,21,Yes,1,Travel_Frequently,Sales,1,Technical Degree,Female,99,Sales Representative,2,3,3,Single,2174.0,Yes,11,3,1,Under 25,1
+EM0481,36,No,0,Travel_Frequently,Sales,3,Medical,Male,48,Sales Executive,4,3,3,Married,9699.0,No,11,13,1,35-45,0
+EM0523,34,No,0,Non-Travel,Sales,4,Marketing,Female,72,Sales Executive,3,3,3,Married,6538.0,No,15,3,1,25-34,0
+EM0555,34,Yes,1,Travel_Frequently,Sales,6,Marketing,Female,33,Sales Representative,3,2,3,Divorced,2351.0,No,16,2,1,25-34,1
+EM0599,41,No,0,Non-Travel,Sales,10,Life Sciences,Male,56,Sales Executive,4,3,3,Single,6230.0,No,14,14,1,35-45,0
+EM0608,26,Yes,1,Travel_Frequently,Human Resources,17,Life Sciences,Female,58,Human Resources,3,2,3,Divorced,2741.0,Yes,11,7,1,25-34,1
+EM0631,32,Yes,1,Non-Travel,Sales,11,Other,Male,60,Sales Executive,3,3,3,Married,4707.0,No,12,4,1,25-34,1
+EM0723,50,Yes,1,Travel_Frequently,Sales,8,Technical Degree,Male,50,Sales Executive,3,3,3,Married,6796.0,Yes,14,4,1,Over 45,1
+EM0729,40,No,0,Travel_Frequently,Sales,5,Life Sciences,Male,48,Sales Executive,1,3,4,Married,10475.0,Yes,21,18,1,35-45,0
+EM0785,47,Yes,1,Travel_Frequently,Sales,27,Life Sciences,Female,77,Sales Executive,3,3,3,Single,6397.0,Yes,12,5,1,Over 45,1
+EM0800,27,No,0,Travel_Frequently,Sales,8,Marketing,Male,84,Sales Executive,4,3,3,Married,4342.0,No,19,4,1,25-34,0
+EM0983,38,No,0,Non-Travel,Sales,10,Technical Degree,Female,85,Sales Executive,4,3,3,Single,5666.0,Yes,13,5,1,35-45,0
+EM01273,25,Yes,1,Travel_Frequently,Sales,24,Life Sciences,Male,73,Sales Representative,4,3,3,Single,1118.0,Yes,14,1,1,25-34,1
+EM01289,34,No,0,Travel_Frequently,Human Resources,11,Life Sciences,Male,56,Human Resources,2,4,3,Married,4490.0,No,11,10,1,25-34,0
+EM01349,41,No,0,Travel_Frequently,Sales,1,Marketing,Female,66,Sales Executive,1,3,3,Divorced,4103.0,No,17,9,1,35-45,0
+EM01395,33,No,0,Travel_Frequently,Sales,5,Life Sciences,Male,61,Sales Executive,4,4,3,Married,9998.0,No,13,5,1,25-34,0
+EM01486,28,Yes,1,Travel_Frequently,Sales,1,Technical Degree,Male,92,Sales Representative,3,4,3,Married,2909.0,No,15,3,1,25-34,1
+EM01507,28,No,0,Travel_Frequently,Sales,7,Life Sciences,Male,55,Sales Executive,1,3,3,Single,4898.0,No,14,4,1,25-34,0
+EM01563,38,No,0,Travel_Frequently,Human Resources,10,Human Resources,Male,71,Human Resources,3,3,3,Married,6077.0,No,11,6,1,35-45,0
+EM01681,33,No,0,Non-Travel,Sales,16,Life Sciences,Female,36,Sales Executive,4,3,4,Divorced,5368.0,Yes,25,6,1,25-34,0
+EM01700,37,No,0,Travel_Frequently,Sales,1,Medical,Male,31,Sales Executive,4,2,3,Divorced,9525.0,No,14,6,1,35-45,0
+EM01722,41,No,0,Non-Travel,Human Resources,4,Human Resources,Male,60,Human Resources,2,3,3,Married,6430.0,No,19,3,1,35-45,0
+EM01747,30,Yes,1,Travel_Frequently,Human Resources,8,Human Resources,Female,66,Human Resources,4,2,3,Divorced,2180.0,No,11,4,1,25-34,1
+EM01756,33,No,0,Non-Travel,Sales,2,Marketing,Female,62,Sales Executive,2,2,3,Single,5147.0,No,15,11,1,25-34,0
+EM01929,39,No,0,Non-Travel,Sales,21,Life Sciences,Female,32,Sales Executive,3,3,3,Married,5736.0,No,19,3,1,35-45,0
+EM01972,38,No,0,Travel_Frequently,Human Resources,1,Other,Male,88,Human Resources,2,3,3,Married,2991.0,Yes,11,6,1,35-45,0
+EM02023,23,Yes,1,Travel_Frequently,Sales,9,Marketing,Male,33,Sales Representative,1,2,3,Married,1790.0,No,19,1,1,Under 25,1
+EM060,34,No,0,Non-Travel,Sales,23,Marketing,Male,72,Sales Executive,3,3,4,Single,4568.0,No,20,9,8,25-34,0
+EM070,35,No,0,Non-Travel,Research & Development,11,Medical,Male,79,Healthcare Representative,1,3,3,Married,9884.0,Yes,13,4,2,35-45,0
+EM0140,59,No,0,Non-Travel,Human Resources,2,Human Resources,Female,32,Manager,4,3,4,Married,18844.0,No,21,3,2,Over 45,0
+EM0148,54,No,0,Non-Travel,Human Resources,26,Human Resources,Female,30,Manager,4,3,3,Single,17328.0,Yes,12,5,4,Over 45,0
+EM0218,27,No,0,Non-Travel,Research & Development,9,Medical,Male,57,Research Scientist,2,1,3,Divorced,2024.0,No,18,2,2,25-34,0
+EM0239,30,No,0,Non-Travel,Research & Development,9,Medical,Male,66,Laboratory Technician,1,3,3,Divorced,3072.0,No,11,12,6,25-34,0
+EM0262,43,No,0,Non-Travel,Research & Development,7,Medical,Male,37,Research Scientist,4,4,3,Divorced,2089.0,No,14,5,2,35-45,0
+EM0264,45,No,0,Non-Travel,Research & Development,2,Medical,Male,65,Manager,4,3,4,Married,16792.0,No,23,20,11,35-45,0
+EM0292,30,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,88,Manufacturing Director,3,3,4,Single,8474.0,No,22,11,5,25-34,0
+EM0302,45,No,0,Non-Travel,Sales,6,Medical,Female,57,Sales Executive,4,3,3,Single,8865.0,No,12,19,12,35-45,0
+EM0329,52,No,0,Non-Travel,Sales,2,Life Sciences,Male,79,Manager,3,4,3,Single,19068.0,Yes,18,33,15,Over 45,0
+EM0333,32,No,0,Non-Travel,Sales,26,Marketing,Male,100,Sales Executive,4,3,3,Married,4465.0,No,18,3,2,25-34,0
+EM0361,38,No,0,Non-Travel,Sales,2,Life Sciences,Male,39,Sales Executive,4,3,3,Married,5249.0,No,18,8,7,35-45,0
+EM0376,47,Yes,1,Non-Travel,Research & Development,29,Life Sciences,Male,88,Manager,2,2,3,Married,11849.0,Yes,12,10,9,Over 45,1
+EM0475,30,No,0,Non-Travel,Sales,25,Technical Degree,Female,85,Sales Executive,3,4,3,Married,4736.0,Yes,12,2,2,25-34,0
+EM0484,21,No,0,Non-Travel,Sales,9,Medical,Male,39,Sales Representative,4,2,4,Single,2610.0,No,24,3,2,Under 25,0
+EM0529,37,No,0,Non-Travel,Research & Development,25,Medical,Female,72,Research Scientist,3,3,3,Married,4449.0,Yes,15,13,10,35-45,0
+EM0567,30,No,0,Non-Travel,Sales,22,Other,Female,69,Sales Executive,1,3,3,Married,8412.0,No,11,9,7,25-34,0
+EM0571,30,No,0,Non-Travel,Research & Development,2,Medical,Female,49,Laboratory Technician,4,2,3,Single,2564.0,No,14,11,6,25-34,0
+EM0592,36,No,0,Non-Travel,Sales,10,Medical,Male,32,Sales Executive,4,2,3,Single,9980.0,No,14,10,9,35-45,0
+EM0626,37,No,0,Non-Travel,Sales,9,Medical,Male,69,Sales Executive,2,3,3,Divorced,8834.0,No,13,9,7,35-45,0
+EM0888,24,No,0,Non-Travel,Research & Development,4,Life Sciences,Male,46,Laboratory Technician,4,2,3,Married,3162.0,No,17,5,3,Under 25,0
+EM0905,50,No,0,Non-Travel,Research & Development,2,Life Sciences,Male,98,Manager,1,3,3,Divorced,17924.0,No,11,31,14,Over 45,0
+EM0992,33,No,0,Non-Travel,Sales,17,Life Sciences,Male,38,Manager,3,3,3,Single,17444.0,No,11,10,6,25-34,0
+EM01035,41,No,0,Non-Travel,Research & Development,7,Life Sciences,Female,55,Research Director,3,3,4,Divorced,19973.0,No,22,21,5,35-45,0
+EM01037,26,Yes,1,Non-Travel,Sales,29,Medical,Male,79,Sales Executive,1,3,3,Single,4969.0,No,18,2,2,25-34,1
+EM01044,33,No,0,Non-Travel,Sales,8,Life Sciences,Female,88,Sales Representative,4,2,3,Single,2342.0,No,19,2,2,25-34,0
+EM01046,32,No,0,Non-Travel,Research & Development,29,Medical,Female,69,Laboratory Technician,3,3,3,Single,4025.0,No,12,8,7,25-34,0
+EM01074,55,No,0,Non-Travel,Research & Development,2,Medical,Male,40,Manager,1,4,3,Single,16756.0,No,15,9,6,Over 45,0
+EM01116,48,No,0,Non-Travel,Research & Development,1,Medical,Male,35,Manager,4,2,4,Single,16885.0,No,22,5,2,Over 45,0
+EM01117,45,No,0,Non-Travel,Sales,9,Life Sciences,Female,65,Sales Executive,3,3,3,Married,5593.0,No,13,15,4,35-45,0
+EM01243,35,No,0,Non-Travel,Sales,8,Marketing,Female,78,Sales Executive,4,2,3,Married,10377.0,Yes,11,13,4,35-45,0
+EM01278,55,No,0,Non-Travel,Research & Development,8,Medical,Male,37,Healthcare Representative,2,3,3,Divorced,13577.0,Yes,15,33,15,Over 45,0
+EM01315,28,No,0,Non-Travel,Research & Development,1,Life Sciences,Female,55,Laboratory Technician,4,3,3,Married,6674.0,No,11,9,7,25-34,0
+EM01324,31,No,0,Non-Travel,Sales,2,Life Sciences,Female,57,Sales Executive,3,2,3,Divorced,9852.0,Yes,19,10,9,25-34,0
+EM01329,41,No,0,Non-Travel,Sales,10,Medical,Male,40,Sales Executive,2,3,3,Single,6151.0,No,13,19,11,35-45,0
+EM01334,42,No,0,Non-Travel,Research & Development,2,Life Sciences,Male,37,Manager,3,2,3,Married,17861.0,Yes,13,20,2,35-45,0
+EM01468,40,No,0,Non-Travel,Research & Development,8,Medical,Male,55,Research Director,2,3,3,Divorced,13757.0,No,11,9,4,35-45,0
+EM01552,40,No,0,Non-Travel,Research & Development,8,Life Sciences,Male,72,Healthcare Representative,4,3,3,Divorced,4069.0,Yes,18,2,2,35-45,0
+EM01612,45,No,0,Non-Travel,Sales,26,Marketing,Male,52,Sales Executive,1,3,3,Married,4385.0,No,15,10,4,35-45,0
+EM01630,35,No,0,Non-Travel,Research & Development,8,Life Sciences,Female,52,Healthcare Representative,3,3,3,Married,4148.0,No,12,14,2,35-45,0
+EM01693,26,No,0,Non-Travel,Research & Development,7,Medical,Male,76,Laboratory Technician,4,3,4,Single,2570.0,No,20,7,5,25-34,0
+EM01712,45,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,74,Healthcare Representative,3,2,4,Married,10748.0,No,23,23,14,35-45,0
+EM01737,39,No,0,Non-Travel,Research & Development,1,Life Sciences,Male,77,Laboratory Technician,4,3,3,Married,6472.0,Yes,15,9,5,35-45,0
+EM01801,46,No,0,Non-Travel,Sales,26,Life Sciences,Male,98,Sales Executive,2,3,3,Single,7991.0,No,15,2,2,Over 45,0
+EM01805,38,No,0,Non-Travel,Human Resources,2,Human Resources,Male,100,Human Resources,2,3,3,Divorced,2592.0,No,13,11,3,35-45,0
+EM01824,58,No,0,Non-Travel,Sales,2,Medical,Male,52,Manager,2,2,4,Divorced,16291.0,No,22,16,14,Over 45,0
+EM01845,45,No,0,Non-Travel,Sales,2,Life Sciences,Female,67,Sales Executive,3,4,4,Married,5154.0,No,22,8,5,35-45,0
+EM01854,42,No,0,Non-Travel,Research & Development,10,Technical Degree,Male,38,Research Scientist,3,2,4,Married,2936.0,No,22,6,3,35-45,0
+EM01858,28,No,0,Non-Travel,Human Resources,1,Life Sciences,Male,43,Human Resources,4,3,3,Divorced,2706.0,No,15,3,2,25-34,0
+EM01905,34,Yes,1,Non-Travel,Research & Development,16,Technical Degree,Male,85,Research Scientist,1,3,4,Married,2307.0,Yes,23,5,3,25-34,1
+EM01948,31,No,0,Non-Travel,Research & Development,3,Medical,Male,48,Research Scientist,1,4,3,Divorced,3065.0,Yes,13,4,2,25-34,0
+EM01976,42,No,0,Non-Travel,Research & Development,23,Life Sciences,Male,37,Research Scientist,3,3,3,Single,4332.0,No,12,20,3,35-45,0
+EM01979,31,No,0,Non-Travel,Research & Development,10,Medical,Female,40,Research Director,3,4,4,Married,11031.0,No,20,11,4,25-34,0
+EM02000,47,No,0,Non-Travel,Research & Development,1,Medical,Female,98,Research Director,2,1,3,Married,11957.0,No,18,13,5,Over 45,0
+EM02036,36,No,0,Non-Travel,Sales,15,Marketing,Male,88,Sales Executive,4,2,4,Divorced,5406.0,No,24,15,11,35-45,0
+EM0154,36,No,0,Travel_Frequently,Sales,11,Technical Degree,Female,92,Sales Executive,4,3,3,Married,9738.0,No,14,9,2,35-45,0
+EM0158,43,No,0,Travel_Frequently,Sales,26,Life Sciences,Male,92,Manager,4,4,3,Married,16959.0,Yes,12,25,4,35-45,0
+EM0174,50,No,0,Travel_Frequently,Sales,12,Marketing,Female,77,Sales Executive,4,3,3,Single,9208.0,No,11,2,2,Over 45,0
+EM0207,32,No,0,Travel_Frequently,Sales,8,Marketing,Female,43,Sales Executive,4,3,3,Single,8998.0,No,14,9,3,25-34,0
+EM0311,37,No,0,Travel_Frequently,Sales,4,Marketing,Male,41,Sales Representative,4,3,3,Divorced,2793.0,No,17,9,5,35-45,0
+EM0312,29,No,0,Travel_Frequently,Sales,1,Medical,Female,42,Sales Executive,4,3,3,Married,7918.0,No,14,11,4,25-34,0
+EM0399,31,No,0,Travel_Frequently,Sales,5,Marketing,Female,84,Sales Representative,2,2,3,Divorced,2789.0,No,11,2,2,25-34,0
+EM0404,42,No,0,Travel_Frequently,Sales,26,Marketing,Female,77,Sales Executive,2,4,3,Married,13525.0,No,14,20,4,35-45,0
+EM0488,41,Yes,1,Travel_Frequently,Sales,4,Marketing,Male,56,Sales Executive,2,3,3,Single,9355.0,No,18,8,7,35-45,1
+EM0532,56,No,0,Travel_Frequently,Sales,6,Life Sciences,Female,86,Sales Executive,1,2,3,Married,13212.0,No,11,7,7,Over 45,0
+EM0632,24,No,0,Travel_Frequently,Sales,24,Medical,Male,38,Sales Representative,4,3,3,Married,2400.0,No,13,2,2,Under 25,0
+EM0644,50,No,0,Travel_Frequently,Human Resources,3,Medical,Male,99,Manager,2,3,3,Married,18200.0,No,11,32,10,Over 45,0
+EM0746,47,No,0,Travel_Frequently,Sales,3,Medical,Female,49,Sales Executive,3,2,3,Divorced,13770.0,Yes,12,22,11,Over 45,0
+EM0754,43,No,0,Travel_Frequently,Sales,15,Life Sciences,Male,47,Sales Executive,4,3,3,Married,6804.0,No,18,2,2,35-45,0
+EM0889,32,No,0,Travel_Frequently,Sales,5,Life Sciences,Male,48,Sales Executive,2,3,3,Married,6524.0,No,14,10,5,25-34,0
+EM01050,53,No,0,Travel_Frequently,Sales,2,Marketing,Female,38,Sales Executive,2,3,3,Married,7525.0,No,12,15,6,Over 45,0
+EM01135,31,No,0,Travel_Frequently,Sales,20,Life Sciences,Male,67,Sales Representative,4,3,3,Married,2791.0,No,12,2,2,25-34,0
+EM01167,42,Yes,1,Travel_Frequently,Sales,12,Life Sciences,Male,44,Sales Executive,1,2,3,Single,13758.0,Yes,12,21,13,35-45,1
+EM01282,51,No,0,Travel_Frequently,Sales,9,Life Sciences,Male,83,Manager,2,2,4,Divorced,19847.0,Yes,24,29,11,Over 45,0
+EM01331,31,Yes,1,Travel_Frequently,Sales,1,Life Sciences,Female,54,Sales Representative,2,4,3,Single,2302.0,Yes,11,3,2,25-34,1
+EM01362,36,No,0,Travel_Frequently,Sales,7,Marketing,Female,83,Sales Executive,1,2,3,Married,4639.0,No,16,15,6,35-45,0
+EM01380,35,Yes,1,Travel_Frequently,Sales,18,Marketing,Female,67,Sales Executive,3,2,3,Married,4614.0,Yes,18,4,3,35-45,1
+EM01391,51,No,0,Travel_Frequently,Sales,2,Marketing,Male,52,Sales Executive,2,3,3,Married,10596.0,No,11,4,3,Over 45,0
+EM01667,35,Yes,1,Travel_Frequently,Sales,12,Other,Male,36,Sales Executive,4,4,4,Single,4581.0,Yes,24,11,6,35-45,1
+EM01691,48,Yes,1,Travel_Frequently,Sales,7,Medical,Female,95,Sales Representative,3,3,3,Married,2655.0,Yes,11,9,7,Over 45,1
+EM01716,47,Yes,1,Travel_Frequently,Sales,9,Life Sciences,Male,82,Sales Executive,3,1,3,Married,12936.0,No,11,23,14,Over 45,1
+EM01746,24,No,0,Travel_Frequently,Human Resources,10,Medical,Male,59,Human Resources,4,3,3,Married,2145.0,No,14,2,2,Under 25,0
+EM01812,39,No,0,Travel_Frequently,Sales,20,Life Sciences,Male,83,Sales Executive,4,3,3,Divorced,4127.0,No,18,2,2,35-45,0
+EM01833,31,No,0,Travel_Frequently,Sales,7,Marketing,Female,68,Sales Executive,1,3,3,Married,9637.0,No,14,3,2,25-34,0
+EM01849,43,No,0,Travel_Frequently,Sales,2,Life Sciences,Male,92,Sales Executive,4,3,4,Married,5675.0,No,20,7,7,35-45,0
+EM05,33,No,0,Travel_Frequently,Research & Development,3,Life Sciences,Female,56,Research Scientist,3,3,3,Married,2909.0,Yes,11,8,3,25-34,0
+EM08,32,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,79,Laboratory Technician,4,2,3,Single,3068.0,No,13,7,3,25-34,0
+EM033,32,Yes,1,Travel_Frequently,Research & Development,16,Life Sciences,Female,72,Research Scientist,1,3,4,Single,3919.0,Yes,22,10,6,25-34,1
+EM057,30,No,0,Travel_Frequently,Research & Development,1,Medical,Female,58,Laboratory Technician,4,3,4,Single,4011.0,No,23,12,3,25-34,0
+EM073,33,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,98,Research Director,4,3,3,Single,13458.0,Yes,12,15,8,25-34,0
+EM079,38,No,0,Travel_Frequently,Research & Development,29,Life Sciences,Female,50,Laboratory Technician,4,3,3,Single,2406.0,No,11,10,9,35-45,0
+EM0119,40,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,78,Healthcare Representative,2,2,4,Married,13503.0,No,22,22,11,35-45,0
+EM0124,46,No,0,Travel_Frequently,Research & Development,1,Medical,Male,40,Healthcare Representative,1,2,3,Married,10673.0,Yes,13,10,9,Over 45,0
+EM0145,51,No,0,Travel_Frequently,Research & Development,1,Medical,Female,30,Healthcare Representative,1,2,4,Single,7484.0,No,20,13,12,Over 45,0
+EM0199,41,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Male,91,Manager,1,2,3,Divorced,17181.0,No,13,7,7,35-45,0
+EM0202,40,No,0,Travel_Frequently,Research & Development,26,Medical,Female,54,Research Scientist,2,3,3,Divorced,5605.0,No,11,20,2,35-45,0
+EM0238,36,No,0,Travel_Frequently,Research & Development,3,Medical,Male,30,Laboratory Technician,2,2,3,Single,2088.0,No,12,8,7,35-45,0
+EM0274,27,No,0,Travel_Frequently,Research & Development,1,Technical Degree,Male,60,Manufacturing Director,1,3,3,Married,4298.0,No,19,2,2,25-34,0
+EM0277,34,No,0,Travel_Frequently,Research & Development,10,Medical,Male,43,Research Scientist,3,4,3,Divorced,3815.0,Yes,17,5,2,25-34,0
+EM0337,31,No,0,Travel_Frequently,Research & Development,3,Medical,Male,73,Research Director,3,3,3,Divorced,13675.0,No,12,2,2,25-34,0
+EM0343,39,No,0,Travel_Frequently,Research & Development,2,Technical Degree,Female,64,Healthcare Representative,3,3,4,Single,10938.0,No,25,19,11,35-45,0
+EM0390,26,No,0,Travel_Frequently,Research & Development,11,Medical,Male,60,Healthcare Representative,1,3,3,Married,4741.0,Yes,13,5,3,25-34,0
+EM0425,45,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Male,97,Laboratory Technician,1,3,3,Divorced,5210.0,No,18,24,9,35-45,0
+EM0428,33,No,0,Travel_Frequently,Research & Development,5,Life Sciences,Female,74,Manager,2,3,3,Married,11878.0,No,11,10,8,25-34,0
+EM0442,31,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Female,48,Manufacturing Director,3,3,4,Married,8943.0,No,24,10,8,25-34,0
+EM0444,39,No,0,Travel_Frequently,Research & Development,7,Medical,Male,54,Manager,4,3,3,Married,19272.0,No,15,21,13,35-45,0
+EM0591,42,No,0,Travel_Frequently,Research & Development,5,Other,Male,97,Laboratory Technician,3,3,3,Married,2093.0,No,17,2,2,35-45,0
+EM0663,43,No,0,Travel_Frequently,Research & Development,9,Medical,Male,72,Laboratory Technician,3,3,3,Divorced,5679.0,Yes,13,8,4,35-45,0
+EM0692,33,No,0,Travel_Frequently,Research & Development,6,Life Sciences,Male,30,Healthcare Representative,4,1,4,Divorced,7725.0,No,23,13,4,25-34,0
+EM0702,33,Yes,1,Travel_Frequently,Research & Development,3,Life Sciences,Male,70,Research Scientist,1,3,3,Single,3348.0,Yes,11,10,9,25-34,1
+EM0710,29,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,76,Research Scientist,4,3,3,Divorced,2720.0,No,18,10,2,25-34,0
+EM0752,42,Yes,1,Travel_Frequently,Research & Development,19,Medical,Male,57,Research Scientist,3,3,3,Divorced,2759.0,Yes,12,2,2,35-45,1
+EM0772,32,No,0,Travel_Frequently,Research & Development,24,Life Sciences,Male,80,Laboratory Technician,4,3,3,Married,5309.0,No,15,10,4,25-34,0
+EM0792,26,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,71,Laboratory Technician,4,3,3,Divorced,4364.0,No,14,2,2,25-34,0
+EM0803,38,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Female,75,Manufacturing Director,1,3,3,Single,5980.0,Yes,12,15,4,35-45,0
+EM0807,40,No,0,Travel_Frequently,Research & Development,2,Medical,Female,38,Healthcare Representative,2,3,4,Married,4244.0,No,24,8,3,35-45,0
+EM0809,42,No,0,Travel_Frequently,Research & Development,8,Life Sciences,Male,66,Manager,4,2,3,Divorced,18430.0,No,13,24,14,35-45,0
+EM0875,42,No,0,Travel_Frequently,Research & Development,2,Medical,Male,35,Research Scientist,4,3,3,Single,2515.0,Yes,14,2,2,35-45,0
+EM0881,35,Yes,1,Travel_Frequently,Research & Development,25,Life Sciences,Female,96,Research Scientist,2,2,3,Divorced,2022.0,Yes,19,10,7,35-45,1
+EM0902,43,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Female,33,Healthcare Representative,4,2,3,Married,5562.0,No,13,5,2,35-45,0
+EM0987,47,No,0,Travel_Frequently,Research & Development,16,Medical,Male,64,Manufacturing Director,3,4,3,Divorced,5067.0,Yes,19,19,2,Over 45,0
+EM01034,55,No,0,Travel_Frequently,Research & Development,18,Medical,Male,62,Healthcare Representative,2,3,3,Married,6385.0,Yes,14,8,6,Over 45,0
+EM01043,39,No,0,Travel_Frequently,Research & Development,22,Medical,Female,82,Manufacturing Director,1,3,3,Single,10880.0,Yes,13,21,2,35-45,0
+EM01060,38,No,0,Travel_Frequently,Research & Development,3,Other,Male,44,Research Scientist,3,3,3,Married,2821.0,No,16,2,2,35-45,0
+EM01101,33,Yes,1,Travel_Frequently,Research & Development,29,Medical,Female,54,Research Scientist,3,3,4,Single,4508.0,No,22,13,3,25-34,1
+EM01127,39,Yes,1,Travel_Frequently,Research & Development,2,Life Sciences,Male,84,Healthcare Representative,4,3,3,Divorced,12169.0,No,11,18,11,35-45,1
+EM01160,31,Yes,1,Travel_Frequently,Research & Development,15,Medical,Male,72,Laboratory Technician,3,2,3,Married,2610.0,No,12,2,2,25-34,1
+EM01166,40,No,0,Travel_Frequently,Research & Development,9,Medical,Female,88,Research Director,3,2,3,Single,13499.0,No,17,18,2,35-45,0
+EM01184,34,No,0,Travel_Frequently,Research & Development,1,Medical,Male,97,Healthcare Representative,1,3,4,Single,5343.0,No,20,13,4,25-34,0
+EM01185,35,No,0,Travel_Frequently,Research & Development,4,Other,Male,47,Laboratory Technician,4,4,3,Married,2376.0,No,13,2,2,35-45,0
+EM01215,50,No,0,Travel_Frequently,Research & Development,2,Medical,Female,30,Manager,1,3,4,Married,17856.0,No,22,2,2,Over 45,0
+EM01234,32,No,0,Travel_Frequently,Research & Development,13,Other,Female,77,Laboratory Technician,2,3,4,Married,2743.0,No,20,2,2,25-34,0
+EM01279,21,Yes,1,Travel_Frequently,Research & Development,10,Life Sciences,Female,45,Laboratory Technician,3,1,4,Single,2625.0,No,20,2,2,Under 25,1
+EM01285,34,No,0,Travel_Frequently,Research & Development,19,Medical,Female,46,Laboratory Technician,2,4,3,Divorced,4444.0,No,13,11,5,25-34,0
+EM01296,28,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,52,Laboratory Technician,4,3,3,Married,3867.0,Yes,12,2,2,25-34,0
+EM01297,51,No,0,Travel_Frequently,Research & Development,6,Medical,Female,40,Laboratory Technician,3,2,3,Single,2838.0,No,14,7,7,Over 45,0
+EM01392,41,No,0,Travel_Frequently,Research & Development,22,Life Sciences,Female,75,Research Scientist,4,2,3,Divorced,5467.0,Yes,14,6,3,35-45,0
+EM01412,35,No,0,Travel_Frequently,Research & Development,18,Life Sciences,Male,60,Manufacturing Director,4,3,3,Single,9362.0,No,11,2,2,35-45,0
+EM01421,29,Yes,1,Travel_Frequently,Research & Development,14,Other,Female,84,Healthcare Representative,4,3,3,Single,7553.0,Yes,12,8,7,25-34,1
+EM01459,31,Yes,1,Travel_Frequently,Research & Development,1,Life Sciences,Female,100,Manufacturing Director,2,3,3,Single,7446.0,No,11,10,4,25-34,1
+EM01464,31,Yes,1,Travel_Frequently,Research & Development,2,Life Sciences,Male,94,Laboratory Technician,4,1,3,Married,3722.0,Yes,13,2,2,25-34,1
+EM01480,42,No,0,Travel_Frequently,Research & Development,9,Medical,Female,74,Laboratory Technician,4,3,3,Single,3673.0,No,13,12,5,35-45,0
+EM01485,34,No,0,Travel_Frequently,Research & Development,15,Medical,Male,71,Research Director,1,2,3,Divorced,17007.0,No,14,14,6,25-34,0
+EM01496,44,No,0,Travel_Frequently,Research & Development,2,Medical,Male,86,Manufacturing Director,3,2,3,Single,10209.0,Yes,18,2,2,35-45,0
+EM01537,31,Yes,1,Travel_Frequently,Research & Development,3,Life Sciences,Female,33,Research Scientist,3,1,3,Single,4084.0,No,12,7,7,25-34,1
+EM01539,50,No,0,Travel_Frequently,Research & Development,22,Medical,Male,88,Research Director,4,3,3,Single,14411.0,Yes,13,32,13,Over 45,0
+EM01547,42,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,40,Healthcare Representative,4,1,3,Married,10124.0,Yes,14,20,13,35-45,0
+EM01597,34,No,0,Travel_Frequently,Research & Development,10,Technical Degree,Male,92,Healthcare Representative,3,2,3,Married,5063.0,No,14,8,7,25-34,0
+EM01606,50,No,0,Travel_Frequently,Research & Development,20,Medical,Male,41,Healthcare Representative,3,3,3,Married,11245.0,Yes,15,30,12,Over 45,0
+EM01615,34,No,0,Travel_Frequently,Research & Development,10,Life Sciences,Male,42,Manufacturing Director,4,3,3,Divorced,4724.0,No,13,9,7,25-34,0
+EM01633,39,No,0,Travel_Frequently,Research & Development,4,Medical,Female,81,Manufacturing Director,3,1,3,Single,5042.0,No,13,9,3,35-45,0
+EM01644,48,No,0,Travel_Frequently,Research & Development,4,Medical,Male,89,Manager,4,3,4,Married,15202.0,No,25,2,2,Over 45,0
+EM01668,38,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,90,Research Scientist,4,4,3,Married,4735.0,No,15,13,2,35-45,0
+EM01675,38,No,0,Travel_Frequently,Research & Development,2,Medical,Female,42,Laboratory Technician,2,3,4,Single,2440.0,No,22,4,3,35-45,0
+EM01792,44,Yes,1,Travel_Frequently,Research & Development,1,Medical,Male,99,Research Scientist,2,2,3,Divorced,2342.0,Yes,12,5,2,35-45,1
+EM01837,58,No,0,Travel_Frequently,Research & Development,15,Life Sciences,Male,87,Research Director,3,3,3,Married,15787.0,Yes,14,2,2,Over 45,0
+EM01852,29,No,0,Travel_Frequently,Research & Development,20,Medical,Male,40,Laboratory Technician,4,4,3,Married,3812.0,No,13,11,3,25-34,0
+EM01870,27,No,0,Travel_Frequently,Research & Development,15,Life Sciences,Female,77,Research Scientist,1,2,3,Married,4774.0,No,19,7,7,25-34,0
+EM01900,48,No,0,Travel_Frequently,Research & Development,22,Medical,Female,58,Manager,4,3,3,Divorced,17174.0,No,11,22,4,Over 45,0
+EM01918,26,No,0,Travel_Frequently,Research & Development,6,Other,Male,61,Laboratory Technician,4,3,3,Married,2544.0,No,18,7,7,25-34,0
+EM01932,34,No,0,Travel_Frequently,Research & Development,22,Other,Male,86,Research Scientist,4,3,3,Married,5747.0,Yes,15,15,6,25-34,0
+EM01941,49,No,0,Travel_Frequently,Research & Development,2,Life Sciences,Male,42,Research Director,4,3,3,Married,19161.0,No,15,5,4,Over 45,0
+EM01956,31,No,0,Travel_Frequently,Research & Development,1,Life Sciences,Male,48,Research Scientist,1,3,4,Married,5003.0,No,21,10,8,25-34,0
+EM01970,33,No,0,Travel_Frequently,Research & Development,7,Life Sciences,Male,36,Healthcare Representative,3,3,4,Divorced,5968.0,No,20,9,2,25-34,0
+EM01985,40,No,0,Travel_Frequently,Research & Development,11,Technical Degree,Female,73,Laboratory Technician,3,4,3,Married,6323.0,No,11,10,9,35-45,0
+EM01997,38,No,0,Travel_Frequently,Research & Development,6,Life Sciences,Male,72,Manufacturing Director,3,3,3,Married,5321.0,No,11,8,7,35-45,0
+EM023,53,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,78,Manager,4,3,3,Married,15427.0,No,16,25,3,Over 45,0
+EM038,46,No,0,Travel_Rarely,Sales,2,Marketing,Female,83,Manager,1,2,3,Single,18947.0,No,12,2,2,Over 45,0
+EM049,35,No,0,Travel_Rarely,Sales,2,Marketing,Female,97,Sales Representative,4,3,3,Married,2014.0,No,13,2,2,35-45,0
+EM0177,26,No,0,Travel_Rarely,Human Resources,25,Life Sciences,Female,61,Human Resources,3,3,4,Married,2942.0,No,23,8,5,25-34,0
+EM0184,30,No,0,Travel_Rarely,Human Resources,9,Human Resources,Male,48,Human Resources,4,1,3,Married,6347.0,Yes,19,11,4,25-34,0
+EM0205,53,No,0,Travel_Rarely,Sales,6,Marketing,Male,34,Sales Representative,3,1,4,Married,2306.0,Yes,20,7,4,Over 45,0
+EM0321,59,No,0,Travel_Rarely,Human Resources,6,Medical,Male,52,Human Resources,3,2,3,Married,2267.0,No,17,2,2,Over 45,0
+EM0363,46,No,0,Travel_Rarely,Sales,2,Technical Degree,Female,75,Manager,2,2,3,Married,16872.0,Yes,12,7,7,Over 45,0
+EM0597,55,No,0,Travel_Rarely,Sales,18,Life Sciences,Female,83,Manager,2,3,4,Single,16835.0,No,23,10,7,Over 45,0
+EM0625,41,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,91,Manager,1,3,3,Married,16595.0,No,16,18,11,35-45,0
+EM0698,54,No,0,Travel_Rarely,Human Resources,19,Medical,Male,88,Human Resources,2,4,3,Married,10725.0,No,15,9,7,Over 45,0
+EM0731,41,No,0,Travel_Rarely,Human Resources,10,Human Resources,Male,73,Manager,4,2,3,Divorced,19141.0,No,15,21,12,35-45,0
+EM0734,41,No,0,Travel_Rarely,Human Resources,1,Human Resources,Male,59,Manager,3,3,3,Married,19189.0,No,12,22,2,35-45,0
+EM0738,50,No,0,Travel_Rarely,Sales,8,Marketing,Male,54,Sales Representative,2,3,3,Married,3875.0,No,15,2,2,Over 45,0
+EM0760,39,No,0,Travel_Rarely,Human Resources,3,Human Resources,Female,44,Human Resources,2,1,3,Married,6389.0,No,15,8,3,35-45,0
+EM0766,29,No,0,Travel_Rarely,Sales,10,Marketing,Male,83,Sales Representative,2,3,3,Divorced,2297.0,No,14,2,2,25-34,0
+EM0783,45,No,0,Travel_Rarely,Sales,2,Technical Degree,Male,46,Sales Representative,3,3,3,Single,6632.0,No,13,8,3,35-45,0
+EM0851,51,No,0,Travel_Rarely,Sales,26,Marketing,Female,66,Manager,3,2,3,Married,16307.0,No,14,20,4,Over 45,0
+EM0941,31,No,0,Travel_Rarely,Sales,7,Life Sciences,Male,41,Sales Representative,3,4,3,Married,2329.0,No,15,7,5,25-34,0
+EM0981,53,No,0,Travel_Rarely,Sales,2,Medical,Male,45,Manager,3,4,3,Divorced,14852.0,No,13,17,15,Over 45,0
+EM01038,52,Yes,1,Travel_Rarely,Sales,2,Marketing,Female,57,Manager,4,3,3,Married,19845.0,No,15,32,6,Over 45,1
+EM01098,44,Yes,1,Travel_Rarely,Human Resources,1,Medical,Male,91,Human Resources,1,3,3,Married,10482.0,No,14,20,3,35-45,1
+EM01124,46,No,0,Travel_Rarely,Sales,3,Marketing,Male,52,Manager,3,3,3,Married,17465.0,No,12,12,4,Over 45,0
+EM01152,38,No,0,Travel_Rarely,Human Resources,1,Human Resources,Male,37,Human Resources,3,4,3,Married,2844.0,No,13,7,5,35-45,0
+EM01204,46,No,0,Travel_Rarely,Sales,2,Marketing,Female,69,Manager,1,3,4,Married,17048.0,No,23,26,15,Over 45,0
+EM01226,20,No,0,Travel_Rarely,Sales,21,Marketing,Male,43,Sales Representative,4,3,3,Single,2678.0,No,17,2,2,Under 25,0
+EM01267,44,No,0,Travel_Rarely,Sales,5,Marketing,Male,88,Manager,2,3,3,Married,18213.0,No,11,22,3,35-45,0
+EM01314,46,No,0,Travel_Rarely,Human Resources,1,Life Sciences,Female,44,Human Resources,1,4,3,Single,3423.0,No,12,7,5,Over 45,0
+EM01338,56,No,0,Travel_Rarely,Human Resources,8,Life Sciences,Male,99,Manager,2,3,3,Single,19717.0,No,14,7,7,Over 45,0
+EM01439,25,Yes,1,Travel_Rarely,Sales,9,Life Sciences,Male,68,Sales Representative,1,3,3,Married,4400.0,No,12,3,2,25-34,1
+EM01467,34,Yes,1,Travel_Rarely,Human Resources,9,Technical Degree,Female,52,Human Resources,3,3,3,Married,2742.0,No,15,2,2,25-34,1
+EM01527,46,No,0,Travel_Rarely,Sales,3,Life Sciences,Female,51,Manager,2,4,3,Married,16606.0,No,12,13,5,Over 45,0
+EM01541,34,No,0,Travel_Rarely,Sales,7,Technical Degree,Male,55,Sales Representative,3,3,4,Married,2308.0,Yes,25,11,5,25-34,0
+EM01550,40,No,0,Travel_Rarely,Human Resources,6,Medical,Male,38,Manager,4,3,4,Single,16437.0,Yes,21,21,7,35-45,0
+EM01554,35,No,0,Travel_Rarely,Sales,28,Life Sciences,Female,98,Sales Representative,3,3,4,Married,2430.0,No,23,5,4,35-45,0
+EM01578,55,No,0,Travel_Rarely,Sales,26,Marketing,Male,60,Manager,4,3,4,Married,19586.0,No,21,36,2,Over 45,0
+EM01657,20,No,0,Travel_Rarely,Sales,2,Medical,Female,31,Sales Representative,3,3,3,Single,2783.0,No,19,2,2,Under 25,0
+EM01683,44,No,0,Travel_Rarely,Human Resources,1,Life Sciences,Female,44,Human Resources,4,3,3,Divorced,3195.0,Yes,18,2,2,35-45,0
+EM01710,36,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,51,Sales Representative,4,2,3,Single,4502.0,No,15,13,6,35-45,0
+EM01740,40,No,0,Travel_Rarely,Sales,7,Medical,Male,88,Manager,2,2,3,Single,19833.0,No,14,21,12,35-45,0
+EM01752,29,Yes,1,Travel_Rarely,Sales,9,Marketing,Female,52,Sales Representative,2,3,3,Single,2760.0,No,13,2,2,25-34,1
+EM01794,37,No,0,Travel_Rarely,Human Resources,8,Other,Male,89,Human Resources,2,2,3,Divorced,4071.0,No,13,10,4,35-45,0
+EM01844,29,Yes,1,Travel_Rarely,Human Resources,13,Human Resources,Male,56,Human Resources,1,3,3,Divorced,2335.0,Yes,15,2,2,25-34,1
+EM01864,27,No,0,Travel_Rarely,Sales,23,Medical,Female,36,Sales Representative,3,3,4,Married,3540.0,No,21,9,5,25-34,0
+EM02013,32,No,0,Travel_Rarely,Sales,1,Medical,Male,68,Sales Representative,2,3,3,Married,2269.0,No,14,2,2,25-34,0
+EM035,42,No,0,Travel_Rarely,Sales,8,Marketing,Male,48,Sales Executive,2,3,3,Married,6825.0,No,11,9,4,35-45,0
+EM081,59,No,0,Travel_Rarely,Sales,25,Life Sciences,Female,99,Sales Executive,1,2,3,Single,7637.0,No,11,21,7,Over 45,0
+EM0100,35,No,0,Travel_Rarely,Sales,1,Marketing,Male,32,Sales Executive,1,3,3,Single,4312.0,No,14,15,2,35-45,0
+EM0118,46,Yes,1,Travel_Rarely,Sales,9,Medical,Male,64,Sales Executive,4,3,3,Single,9619.0,No,16,9,4,Over 45,1
+EM0121,30,No,0,Travel_Rarely,Sales,4,Medical,Female,63,Sales Executive,2,2,3,Divorced,5209.0,Yes,12,11,2,25-34,0
+EM0125,32,No,0,Travel_Rarely,Sales,6,Medical,Male,87,Sales Executive,3,3,3,Single,5010.0,No,16,11,5,25-34,0
+EM0163,31,Yes,1,Travel_Rarely,Sales,6,Life Sciences,Male,76,Sales Executive,3,2,3,Married,6172.0,Yes,18,7,7,25-34,1
+EM0175,31,Yes,1,Travel_Rarely,Sales,20,Life Sciences,Female,71,Sales Executive,3,3,3,Married,4559.0,Yes,11,2,2,25-34,1
+EM0182,39,No,0,Travel_Rarely,Sales,4,Life Sciences,Female,47,Sales Executive,3,4,3,Married,5902.0,No,14,15,5,35-45,0
+EM0183,25,No,0,Travel_Rarely,Sales,28,Life Sciences,Male,41,Sales Executive,3,3,3,Married,8639.0,No,18,2,2,25-34,0
+EM0215,40,No,0,Travel_Rarely,Sales,4,Marketing,Male,67,Sales Executive,4,2,3,Married,10855.0,No,11,12,2,35-45,0
+EM0228,30,No,0,Travel_Rarely,Sales,5,Life Sciences,Female,41,Sales Executive,4,3,3,Married,9419.0,No,12,10,7,25-34,0
+EM0244,46,No,0,Travel_Rarely,Sales,1,Marketing,Female,92,Sales Executive,1,3,4,Divorced,10453.0,No,25,24,15,Over 45,0
+EM0291,32,Yes,1,Travel_Rarely,Sales,4,Medical,Male,32,Sales Executive,4,2,3,Married,10400.0,No,11,14,9,25-34,1
+EM0307,38,No,0,Travel_Rarely,Sales,3,Life Sciences,Male,76,Sales Executive,3,2,3,Divorced,10609.0,No,12,16,5,35-45,0
+EM0382,38,No,0,Travel_Rarely,Sales,7,Medical,Female,44,Sales Executive,1,3,4,Divorced,5605.0,Yes,24,8,7,35-45,0
+EM0387,42,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,99,Sales Executive,3,3,4,Married,4907.0,No,25,20,11,35-45,0
+EM0401,26,Yes,1,Travel_Rarely,Sales,4,Marketing,Male,48,Sales Executive,4,3,3,Single,5828.0,Yes,12,8,7,25-34,1
+EM0406,35,No,0,Travel_Rarely,Sales,16,Marketing,Male,96,Sales Executive,2,2,3,Married,8020.0,No,15,11,6,35-45,0
+EM0416,31,No,0,Travel_Rarely,Sales,7,Technical Degree,Male,100,Sales Executive,4,2,3,Married,6929.0,No,11,8,7,25-34,0
+EM0420,32,No,0,Travel_Rarely,Sales,7,Life Sciences,Male,91,Sales Executive,3,2,3,Married,5484.0,No,14,13,4,25-34,0
+EM0436,32,No,0,Travel_Rarely,Sales,8,Technical Degree,Female,65,Sales Executive,2,3,3,Married,5228.0,Yes,11,13,11,25-34,0
+EM0476,26,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,57,Sales Executive,3,3,3,Married,5296.0,No,17,8,7,25-34,0
+EM0513,36,No,0,Travel_Rarely,Sales,2,Medical,Male,61,Sales Executive,3,3,3,Married,7596.0,No,13,10,9,35-45,0
+EM0533,30,No,0,Travel_Rarely,Sales,12,Technical Degree,Female,83,Sales Executive,3,3,3,Single,6577.0,No,11,5,4,25-34,0
+EM0595,48,No,0,Travel_Rarely,Sales,2,Marketing,Female,37,Sales Executive,4,3,3,Married,4051.0,No,14,9,6,Over 45,0
+EM0600,35,No,0,Travel_Rarely,Sales,1,Marketing,Male,85,Sales Executive,3,3,3,Married,4717.0,No,11,11,6,35-45,0
+EM0606,45,No,0,Travel_Rarely,Sales,2,Other,Male,61,Sales Executive,2,4,3,Married,4805.0,No,19,8,3,35-45,0
+EM0621,34,No,0,Travel_Rarely,Sales,21,Life Sciences,Male,74,Sales Executive,4,3,3,Single,5337.0,No,12,10,5,25-34,0
+EM0653,31,No,0,Travel_Rarely,Sales,6,Medical,Male,66,Sales Executive,4,4,4,Divorced,5460.0,No,22,7,5,25-34,0
+EM0682,53,No,0,Travel_Rarely,Sales,1,Medical,Female,34,Sales Executive,1,4,4,Single,8381.0,No,20,14,8,Over 45,0
+EM0712,48,No,0,Travel_Rarely,Sales,2,Marketing,Male,56,Sales Executive,2,3,3,Married,8120.0,No,12,2,2,Over 45,0
+EM0720,24,Yes,1,Travel_Rarely,Sales,3,Life Sciences,Female,65,Sales Executive,3,3,3,Single,4577.0,No,14,2,2,Under 25,1
+EM0747,30,No,0,Travel_Rarely,Sales,27,Marketing,Male,99,Sales Executive,4,2,4,Divorced,5304.0,No,23,8,7,25-34,0
+EM0840,49,Yes,1,Travel_Rarely,Sales,11,Marketing,Female,43,Sales Executive,4,4,3,Married,7654.0,No,18,9,7,Over 45,1
+EM0842,55,Yes,1,Travel_Rarely,Sales,2,Medical,Male,37,Sales Executive,4,2,3,Single,5160.0,No,16,9,7,Over 45,1
+EM0846,28,No,0,Travel_Rarely,Sales,2,Marketing,Female,81,Sales Executive,2,3,4,Married,4779.0,Yes,20,8,7,25-34,0
+EM0857,36,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,56,Sales Executive,4,2,3,Married,6201.0,Yes,14,18,4,35-45,0
+EM0897,53,No,0,Travel_Rarely,Sales,8,Marketing,Male,73,Sales Executive,4,3,3,Married,11836.0,No,14,2,2,Over 45,0
+EM0903,47,No,0,Travel_Rarely,Sales,2,Marketing,Female,35,Sales Executive,4,3,4,Married,4537.0,Yes,22,7,7,Over 45,0
+EM0967,36,Yes,1,Travel_Rarely,Sales,3,Life Sciences,Male,51,Sales Executive,4,3,3,Married,10325.0,Yes,11,16,3,35-45,1
+EM0970,37,Yes,1,Travel_Rarely,Sales,1,Life Sciences,Male,46,Sales Executive,3,1,3,Married,10609.0,No,11,14,11,35-45,1
+EM0982,30,No,0,Travel_Rarely,Sales,8,Other,Male,62,Sales Executive,3,4,3,Divorced,7264.0,No,11,8,7,25-34,0
+EM01039,44,No,0,Travel_Rarely,Sales,28,Medical,Female,53,Sales Executive,4,3,3,Married,13320.0,Yes,18,12,11,35-45,0
+EM01066,40,No,0,Travel_Rarely,Sales,26,Marketing,Male,74,Sales Executive,1,2,3,Married,8396.0,No,14,7,7,35-45,0
+EM01070,54,No,0,Travel_Rarely,Sales,2,Life Sciences,Female,41,Sales Executive,3,3,3,Married,10686.0,No,11,9,7,Over 45,0
+EM01100,35,Yes,1,Travel_Rarely,Sales,4,Technical Degree,Male,86,Sales Executive,1,3,4,Single,9582.0,Yes,22,8,4,35-45,1
+EM01119,38,No,0,Travel_Rarely,Sales,10,Marketing,Male,73,Sales Executive,3,3,3,Divorced,8740.0,Yes,14,8,2,35-45,0
+EM01138,49,No,0,Travel_Rarely,Sales,8,Technical Degree,Male,56,Sales Executive,2,3,3,Married,13120.0,No,17,9,2,Over 45,0
+EM01165,29,Yes,1,Travel_Rarely,Sales,23,Life Sciences,Female,45,Sales Executive,1,1,3,Married,7336.0,No,13,11,3,25-34,1
+EM01293,43,No,0,Travel_Rarely,Sales,4,Marketing,Female,56,Sales Executive,4,4,3,Single,10231.0,No,14,21,15,35-45,0
+EM01319,52,Yes,1,Travel_Rarely,Sales,5,Life Sciences,Male,64,Sales Executive,2,2,3,Single,8446.0,Yes,19,8,7,Over 45,1
+EM01356,34,No,0,Travel_Rarely,Sales,15,Medical,Female,66,Sales Executive,1,4,3,Single,6125.0,No,12,10,9,25-34,0
+EM01372,55,Yes,1,Travel_Rarely,Sales,13,Marketing,Male,85,Sales Executive,3,2,3,Single,13695.0,Yes,17,19,3,Over 45,1
+EM01403,27,No,0,Travel_Rarely,Sales,10,Marketing,Female,98,Sales Executive,4,3,3,Married,5769.0,Yes,11,6,4,25-34,0
+EM01453,31,No,0,Travel_Rarely,Sales,8,Life Sciences,Male,31,Sales Executive,4,3,3,Divorced,10793.0,No,18,13,9,25-34,0
+EM01457,46,Yes,1,Travel_Rarely,Sales,9,Marketing,Male,52,Sales Executive,4,4,3,Divorced,10096.0,No,11,7,4,Over 45,1
+EM01466,48,No,0,Travel_Rarely,Sales,7,Marketing,Male,96,Sales Executive,1,3,3,Divorced,5486.0,No,11,2,2,Over 45,0
+EM01478,34,No,0,Travel_Rarely,Sales,3,Other,Male,81,Sales Executive,1,3,3,Single,4759.0,No,18,13,3,25-34,0
+EM01479,30,No,0,Travel_Rarely,Sales,16,Life Sciences,Male,96,Sales Executive,3,2,3,Married,5301.0,No,15,2,2,25-34,0
+EM01489,34,Yes,1,Travel_Rarely,Sales,24,Medical,Female,40,Sales Executive,2,4,4,Single,4599.0,Yes,23,15,10,25-34,1
+EM01535,34,No,0,Travel_Rarely,Sales,1,Technical Degree,Male,64,Sales Executive,3,3,3,Married,7083.0,Yes,14,10,8,25-34,0
+EM01548,40,No,0,Travel_Rarely,Sales,9,Medical,Male,47,Sales Executive,1,4,3,Married,5473.0,No,12,8,7,35-45,0
+EM01557,48,No,0,Travel_Rarely,Sales,16,Life Sciences,Female,96,Sales Executive,3,3,3,Divorced,6439.0,No,14,8,7,Over 45,0
+EM01560,33,No,0,Travel_Rarely,Sales,8,Life Sciences,Male,46,Sales Executive,1,1,3,Married,6392.0,No,13,2,2,25-34,0
+EM01562,30,Yes,1,Travel_Rarely,Sales,1,Life Sciences,Male,64,Sales Executive,1,3,3,Married,9714.0,No,11,10,6,25-34,1
+EM01582,38,No,0,Travel_Rarely,Sales,14,Life Sciences,Male,80,Sales Executive,2,3,3,Married,9924.0,No,11,9,7,35-45,0
+EM01588,39,No,0,Travel_Rarely,Sales,6,Medical,Male,38,Sales Executive,3,3,3,Married,8237.0,No,11,7,7,35-45,0
+EM01639,35,Yes,1,Travel_Rarely,Sales,10,Medical,Male,55,Sales Executive,1,3,3,Married,10306.0,No,17,13,6,35-45,1
+EM01645,35,Yes,1,Travel_Rarely,Sales,15,Medical,Male,59,Sales Executive,4,2,3,Divorced,5440.0,Yes,14,2,2,35-45,1
+EM01706,43,No,0,Travel_Rarely,Sales,2,Medical,Male,73,Sales Executive,4,3,3,Married,7847.0,Yes,17,10,8,35-45,0
+EM01708,41,No,0,Travel_Rarely,Sales,6,Marketing,Male,35,Sales Executive,3,3,3,Single,9241.0,No,12,10,8,35-45,0
+EM01733,36,Yes,1,Travel_Rarely,Sales,13,Marketing,Male,96,Sales Executive,1,3,3,Divorced,6134.0,Yes,13,2,2,35-45,1
+EM01779,34,No,0,Travel_Rarely,Sales,3,Life Sciences,Female,32,Sales Executive,4,3,3,Single,6029.0,No,12,2,2,25-34,0
+EM01784,31,No,0,Travel_Rarely,Sales,29,Marketing,Female,91,Sales Executive,4,3,3,Married,5468.0,No,14,12,5,25-34,0
+EM01797,35,Yes,1,Travel_Rarely,Sales,27,Life Sciences,Male,84,Sales Executive,4,3,3,Single,5813.0,Yes,18,10,7,35-45,1
+EM01815,41,No,0,Travel_Rarely,Sales,4,Marketing,Female,81,Sales Executive,3,4,3,Divorced,10447.0,Yes,13,22,13,35-45,0
+EM01823,34,No,0,Travel_Rarely,Sales,8,Technical Degree,Male,92,Sales Executive,3,3,4,Married,4907.0,No,21,10,4,25-34,0
+EM01862,32,Yes,1,Travel_Rarely,Sales,2,Marketing,Male,82,Sales Executive,2,2,3,Single,9907.0,Yes,12,2,2,25-34,1
+EM01863,46,No,0,Travel_Rarely,Sales,3,Technical Degree,Female,45,Sales Executive,1,3,3,Divorced,13225.0,No,12,19,2,Over 45,0
+EM01933,28,Yes,1,Travel_Rarely,Sales,13,Marketing,Female,84,Sales Executive,3,3,3,Single,9854.0,Yes,11,2,2,25-34,1
+EM01950,34,No,0,Travel_Rarely,Sales,1,Marketing,Male,32,Sales Executive,4,2,4,Single,9888.0,No,21,14,2,25-34,0
+EM01968,53,Yes,1,Travel_Rarely,Sales,24,Life Sciences,Male,66,Sales Executive,1,2,3,Single,10448.0,Yes,13,2,2,Over 45,1
+EM01975,39,No,0,Travel_Rarely,Sales,15,Marketing,Male,77,Sales Executive,1,3,3,Single,13341.0,No,12,20,11,35-45,0
+EM01986,40,No,0,Travel_Rarely,Sales,2,Marketing,Female,92,Sales Executive,2,3,3,Married,5677.0,No,14,11,5,35-45,0
+EM01995,38,No,0,Travel_Rarely,Sales,1,Life Sciences,Male,86,Sales Executive,2,3,3,Married,4440.0,No,15,15,5,35-45,0
+EM02016,32,No,0,Travel_Rarely,Sales,1,Marketing,Female,48,Sales Executive,4,3,3,Married,10422.0,No,19,14,5,25-34,0
+EM02024,36,No,0,Travel_Rarely,Sales,3,Medical,Female,94,Sales Executive,4,3,3,Married,7644.0,No,19,9,3,35-45,0
+EM02055,50,Yes,1,Travel_Rarely,Sales,28,Marketing,Male,39,Sales Executive,1,3,3,Divorced,10854.0,Yes,13,3,2,Over 45,1
+EM02056,39,No,0,Travel_Rarely,Sales,24,Marketing,Female,60,Sales Executive,4,2,3,Married,12031.0,No,11,20,9,35-45,0
+EM032,53,No,0,Travel_Rarely,Research & Development,5,Other,Female,58,Manager,3,2,3,Divorced,19094.0,No,11,14,4,Over 45,0
+EM058,41,Yes,1,Travel_Rarely,Research & Development,12,Technical Degree,Female,49,Research Director,3,3,3,Married,19545.0,No,12,22,15,35-45,1
+EM065,28,Yes,1,Travel_Rarely,Research & Development,5,Technical Degree,Male,50,Laboratory Technician,3,2,3,Single,3441.0,Yes,13,2,2,25-34,1
+EM083,36,No,0,Travel_Rarely,Research & Development,8,Technical Degree,Female,59,Healthcare Representative,3,3,3,Divorced,10096.0,No,13,17,12,35-45,0
+EM0138,34,No,0,Travel_Rarely,Research & Development,6,Other,Female,41,Research Scientist,3,3,3,Single,4907.0,No,14,16,2,25-34,0
+EM0164,26,No,0,Travel_Rarely,Research & Development,6,Other,Female,46,Research Scientist,2,2,3,Married,2368.0,No,19,5,4,25-34,0
+EM0169,22,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Male,100,Laboratory Technician,4,3,3,Married,2523.0,No,14,2,2,Under 25,0
+EM0193,38,No,0,Travel_Rarely,Research & Development,3,Technical Degree,Female,32,Research Scientist,3,3,4,Single,4317.0,Yes,20,3,2,35-45,0
+EM0197,30,No,0,Travel_Rarely,Research & Development,5,Technical Degree,Female,84,Research Scientist,1,3,3,Divorced,3204.0,No,14,3,2,25-34,0
+EM0319,42,No,0,Travel_Rarely,Research & Development,4,Technical Degree,Male,58,Manager,4,3,3,Married,19232.0,No,11,22,11,35-45,0
+EM0335,40,No,0,Travel_Rarely,Research & Development,24,Technical Degree,Male,62,Research Scientist,4,3,3,Divorced,3319.0,No,17,9,4,35-45,0
+EM0397,36,No,0,Travel_Rarely,Research & Development,3,Technical Degree,Male,30,Research Scientist,2,3,3,Single,4485.0,No,12,8,7,35-45,0
+EM0452,45,No,0,Travel_Rarely,Research & Development,8,Other,Male,75,Research Scientist,4,3,3,Married,3697.0,No,14,10,9,35-45,0
+EM0455,29,No,0,Travel_Rarely,Research & Development,9,Other,Male,30,Laboratory Technician,4,3,3,Single,3983.0,No,17,3,2,25-34,0
+EM0630,52,No,0,Travel_Rarely,Research & Development,6,Technical Degree,Male,78,Research Scientist,1,3,3,Divorced,5577.0,Yes,12,10,6,Over 45,0
+EM0689,37,No,0,Travel_Rarely,Research & Development,3,Other,Male,36,Manufacturing Director,3,3,3,Married,9434.0,No,15,10,7,35-45,0
+EM0721,39,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Female,80,Healthcare Representative,3,3,3,Single,4553.0,No,11,20,11,35-45,0
+EM0780,33,Yes,1,Travel_Rarely,Research & Development,1,Other,Male,63,Research Scientist,4,2,3,Single,2686.0,Yes,13,10,7,25-34,1
+EM0820,47,No,0,Travel_Rarely,Research & Development,2,Other,Female,33,Manager,4,2,3,Married,16752.0,Yes,11,26,3,Over 45,0
+EM0899,35,No,0,Travel_Rarely,Research & Development,25,Technical Degree,Male,78,Manufacturing Director,2,3,3,Married,10903.0,No,16,13,4,35-45,0
+EM0950,38,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,80,Research Director,1,3,3,Married,13582.0,No,13,15,5,35-45,0
+EM01001,27,No,0,Travel_Rarely,Research & Development,16,Technical Degree,Female,37,Laboratory Technician,2,3,3,Married,2811.0,No,14,2,2,25-34,0
+EM01092,40,No,0,Travel_Rarely,Research & Development,20,Technical Degree,Male,61,Healthcare Representative,4,3,4,Married,10322.0,No,20,11,11,35-45,0
+EM01106,25,Yes,1,Travel_Rarely,Research & Development,4,Technical Degree,Male,32,Laboratory Technician,4,4,3,Married,3691.0,Yes,15,7,5,25-34,1
+EM01131,21,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,70,Research Scientist,2,4,3,Single,2070.0,Yes,11,2,2,Under 25,0
+EM01191,56,No,0,Travel_Rarely,Research & Development,4,Technical Degree,Female,92,Manager,1,3,3,Divorced,19943.0,No,13,5,4,Over 45,0
+EM01225,44,No,0,Travel_Rarely,Research & Development,29,Other,Male,32,Research Scientist,4,3,4,Single,4541.0,No,25,20,13,35-45,0
+EM01237,36,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Female,77,Manufacturing Director,1,3,4,Divorced,10252.0,Yes,21,7,7,35-45,0
+EM01299,29,Yes,1,Travel_Rarely,Research & Development,7,Technical Degree,Female,39,Laboratory Technician,3,3,3,Divorced,3339.0,Yes,13,7,7,25-34,1
+EM01311,30,No,0,Travel_Rarely,Research & Development,6,Technical Degree,Female,48,Laboratory Technician,4,3,3,Married,4627.0,No,12,9,6,25-34,0
+EM01383,34,No,0,Travel_Rarely,Research & Development,2,Technical Degree,Female,98,Healthcare Representative,4,4,3,Single,6687.0,No,11,14,4,25-34,0
+EM01553,45,No,0,Travel_Rarely,Research & Development,1,Technical Degree,Male,66,Healthcare Representative,2,3,3,Divorced,7441.0,No,12,10,7,35-45,0
+EM01576,48,No,0,Travel_Rarely,Research & Development,15,Other,Female,65,Research Scientist,1,2,3,Married,2367.0,No,12,8,7,Over 45,0
+EM01592,23,No,0,Travel_Rarely,Research & Development,10,Technical Degree,Male,45,Research Scientist,3,3,3,Married,2073.0,No,16,2,2,Under 25,0
+EM01635,45,No,0,Travel_Rarely,Research & Development,2,Other,Female,59,Manufacturing Director,4,3,3,Divorced,5770.0,No,19,10,3,35-45,0
+EM01719,45,No,0,Travel_Rarely,Research & Development,28,Technical Degree,Female,48,Research Director,2,3,3,Single,16704.0,No,11,21,8,35-45,0
+EM01786,51,No,0,Travel_Rarely,Research & Development,3,Technical Degree,Female,53,Manager,3,3,3,Married,13116.0,No,11,2,2,Over 45,0
+EM01871,39,No,0,Travel_Rarely,Research & Development,19,Other,Male,41,Research Scientist,4,3,3,Divorced,3902.0,No,14,2,2,35-45,0
+EM02032,56,Yes,1,Travel_Rarely,Research & Development,7,Technical Degree,Male,72,Laboratory Technician,3,1,3,Married,2339.0,No,11,10,9,Over 45,1
+EM07,27,No,0,Travel_Rarely,Research & Development,2,Medical,Male,40,Laboratory Technician,2,3,3,Married,3468.0,No,12,2,2,25-34,0
+EM013,36,No,0,Travel_Rarely,Research & Development,27,Medical,Male,94,Healthcare Representative,3,2,3,Married,5237.0,No,13,7,7,35-45,0
+EM036,44,No,0,Travel_Rarely,Research & Development,7,Medical,Female,42,Healthcare Representative,4,3,3,Married,10248.0,No,14,22,5,35-45,0
+EM045,24,Yes,1,Travel_Rarely,Research & Development,1,Medical,Male,61,Research Scientist,4,2,3,Married,2293.0,Yes,16,2,2,Under 25,1
+EM075,35,No,0,Travel_Rarely,Research & Development,23,Medical,Female,30,Laboratory Technician,1,3,3,Married,4014.0,Yes,15,2,2,35-45,0
+EM078,32,No,0,Travel_Rarely,Research & Development,1,Medical,Male,33,Manufacturing Director,4,3,4,Married,6162.0,Yes,22,9,7,25-34,0
+EM080,50,No,0,Travel_Rarely,Research & Development,7,Medical,Female,43,Research Director,3,2,3,Divorced,18740.0,Yes,12,27,13,Over 45,0
+EM0143,25,No,0,Travel_Rarely,Research & Development,7,Medical,Male,64,Research Scientist,4,3,3,Married,2889.0,No,11,2,2,25-34,0
+EM0153,34,No,0,Travel_Rarely,Research & Development,5,Medical,Female,45,Manager,1,3,3,Single,11631.0,No,12,11,5,25-34,0
+EM0165,58,Yes,1,Travel_Rarely,Research & Development,23,Medical,Female,94,Healthcare Representative,4,2,3,Married,10312.0,No,12,40,15,Over 45,1
+EM0170,49,No,0,Travel_Rarely,Research & Development,20,Medical,Female,96,Manufacturing Director,1,2,3,Married,6567.0,No,14,15,5,Over 45,0
+EM0217,22,No,0,Travel_Rarely,Research & Development,19,Medical,Male,80,Research Scientist,4,3,4,Married,2323.0,No,24,2,2,Under 25,0
+EM0253,40,No,0,Travel_Rarely,Research & Development,4,Medical,Female,46,Manager,3,3,3,Married,19033.0,No,14,20,9,35-45,0
+EM0254,55,No,0,Travel_Rarely,Research & Development,14,Medical,Male,61,Research Director,2,3,3,Single,18722.0,No,11,24,2,Over 45,0
+EM0281,40,No,0,Travel_Rarely,Research & Development,19,Medical,Male,99,Laboratory Technician,4,4,3,Married,2741.0,Yes,15,7,3,35-45,0
+EM0351,42,No,0,Travel_Rarely,Research & Development,2,Medical,Female,56,Laboratory Technician,1,3,3,Divorced,2593.0,Yes,11,9,7,35-45,0
+EM0352,40,No,0,Travel_Rarely,Research & Development,2,Medical,Male,49,Research Director,3,3,3,Divorced,19436.0,No,19,21,3,35-45,0
+EM0367,31,No,0,Travel_Rarely,Research & Development,23,Medical,Male,64,Healthcare Representative,4,3,4,Married,5582.0,No,21,9,7,25-34,0
+EM0372,45,No,0,Travel_Rarely,Research & Development,20,Medical,Male,79,Healthcare Representative,4,3,3,Married,13496.0,Yes,14,20,4,35-45,0
+EM0374,55,No,0,Travel_Rarely,Research & Development,1,Medical,Male,81,Manager,1,3,3,Single,19045.0,Yes,14,36,4,Over 45,0
+EM0417,39,No,0,Travel_Rarely,Research & Development,1,Medical,Male,48,Healthcare Representative,4,2,3,Divorced,9613.0,No,17,18,3,35-45,0
+EM0429,39,No,0,Travel_Rarely,Research & Development,10,Medical,Male,99,Manager,1,3,3,Married,17068.0,Yes,14,21,11,35-45,0
+EM0433,52,Yes,1,Travel_Rarely,Research & Development,8,Medical,Male,85,Research Scientist,2,2,3,Married,4941.0,No,15,8,7,Over 45,1
+EM0440,28,Yes,1,Travel_Rarely,Research & Development,2,Medical,Male,84,Research Scientist,4,2,3,Married,3464.0,Yes,13,3,2,25-34,1
+EM0462,31,No,0,Travel_Rarely,Research & Development,7,Medical,Female,39,Manufacturing Director,4,2,3,Single,7143.0,Yes,14,11,4,25-34,0
+EM0474,37,No,0,Travel_Rarely,Research & Development,6,Medical,Male,51,Research Scientist,1,3,3,Divorced,5974.0,Yes,13,7,6,35-45,0
+EM0524,31,No,0,Travel_Rarely,Research & Development,7,Medical,Female,31,Manufacturing Director,1,1,3,Married,4306.0,No,12,13,3,25-34,0
+EM0582,33,Yes,1,Travel_Rarely,Research & Development,15,Medical,Male,56,Manager,3,4,3,Married,13610.0,Yes,12,7,7,25-34,1
+EM0605,42,No,0,Travel_Rarely,Research & Development,24,Medical,Male,56,Manufacturing Director,1,2,4,Married,7406.0,Yes,21,10,5,35-45,0
+EM0675,22,No,0,Travel_Rarely,Research & Development,6,Medical,Male,69,Research Scientist,3,3,4,Married,2773.0,No,20,2,2,Under 25,0
+EM0716,50,No,0,Travel_Rarely,Research & Development,28,Medical,Male,74,Laboratory Technician,3,3,3,Married,3221.0,Yes,11,20,3,Over 45,0
+EM0717,34,No,0,Travel_Rarely,Research & Development,9,Medical,Female,46,Healthcare Representative,2,4,3,Single,8621.0,No,14,8,7,25-34,0
+EM0757,34,No,0,Travel_Rarely,Research & Development,8,Medical,Female,96,Healthcare Representative,3,3,3,Single,6142.0,No,11,5,4,25-34,0
+EM0763,40,No,0,Travel_Rarely,Research & Development,2,Medical,Female,86,Research Scientist,4,2,4,Single,2342.0,Yes,20,4,2,35-45,0
+EM0817,33,No,0,Travel_Rarely,Research & Development,7,Medical,Male,49,Research Director,3,4,3,Married,11691.0,No,11,13,3,25-34,0
+EM0828,28,Yes,1,Travel_Rarely,Research & Development,2,Medical,Male,46,Research Scientist,3,2,3,Single,4382.0,No,17,2,2,25-34,1
+EM0852,44,No,0,Travel_Rarely,Research & Development,4,Medical,Male,50,Healthcare Representative,2,2,3,Single,5933.0,No,12,5,2,35-45,0
+EM0930,28,No,0,Travel_Rarely,Research & Development,9,Medical,Female,77,Research Scientist,3,3,3,Divorced,2377.0,No,18,2,2,25-34,0
+EM0932,39,Yes,1,Travel_Rarely,Research & Development,6,Medical,Male,70,Laboratory Technician,1,1,4,Married,2404.0,Yes,21,2,2,35-45,1
+EM0957,41,No,0,Travel_Rarely,Research & Development,6,Medical,Male,59,Laboratory Technician,1,3,3,Single,4721.0,Yes,13,18,2,35-45,0
+EM0958,36,No,0,Travel_Rarely,Research & Development,2,Medical,Male,79,Laboratory Technician,3,3,4,Single,2519.0,No,21,11,3,35-45,0
+EM0961,31,No,0,Travel_Rarely,Research & Development,12,Medical,Female,41,Healthcare Representative,4,1,3,Married,5855.0,Yes,11,9,8,25-34,0
+EM0966,32,No,0,Travel_Rarely,Research & Development,3,Medical,Female,93,Manufacturing Director,1,4,3,Married,6725.0,No,12,8,6,25-34,0
+EM01009,24,No,0,Travel_Rarely,Research & Development,17,Medical,Female,41,Manufacturing Director,3,3,3,Divorced,4377.0,No,15,4,3,Under 25,0
+EM01014,35,No,0,Travel_Rarely,Research & Development,25,Medical,Female,57,Healthcare Representative,3,2,3,Divorced,10388.0,Yes,11,16,10,35-45,0
+EM01025,41,No,0,Travel_Rarely,Research & Development,7,Medical,Female,42,Manufacturing Director,3,3,3,Single,5003.0,No,14,2,2,35-45,0
+EM01061,50,No,0,Travel_Rarely,Research & Development,2,Medical,Male,62,Research Director,3,2,3,Married,19237.0,Yes,11,8,7,Over 45,0
+EM01069,46,No,0,Travel_Rarely,Research & Development,1,Medical,Male,40,Research Director,4,3,3,Divorced,19627.0,No,17,2,2,Over 45,0
+EM01073,36,No,0,Travel_Rarely,Research & Development,12,Medical,Female,51,Manufacturing Director,4,2,3,Single,8858.0,No,11,14,7,35-45,0
+EM01108,33,Yes,1,Travel_Rarely,Research & Development,25,Medical,Male,55,Research Scientist,2,3,4,Single,2313.0,Yes,20,2,2,25-34,1
+EM01109,42,No,0,Travel_Rarely,Research & Development,2,Medical,Male,35,Manager,1,3,3,Married,17665.0,No,17,22,13,35-45,0
+EM01128,40,No,0,Travel_Rarely,Research & Development,14,Medical,Male,44,Research Director,3,4,3,Single,19626.0,No,14,20,4,35-45,0
+EM01201,53,No,0,Travel_Rarely,Research & Development,7,Medical,Female,50,Manager,3,3,3,Divorced,18606.0,No,18,7,4,Over 45,0
+EM01216,28,No,0,Travel_Rarely,Research & Development,19,Medical,Male,78,Laboratory Technician,1,3,3,Married,3196.0,No,12,6,3,25-34,0
+EM01238,33,No,0,Travel_Rarely,Research & Development,9,Medical,Male,60,Research Scientist,4,3,3,Married,2781.0,No,13,14,4,25-34,0
+EM01241,30,No,0,Travel_Rarely,Research & Development,1,Medical,Male,63,Research Scientist,2,3,4,Married,3579.0,Yes,21,11,5,25-34,0
+EM01283,59,No,0,Travel_Rarely,Research & Development,18,Medical,Male,67,Manufacturing Director,4,2,3,Single,10512.0,No,12,9,5,Over 45,0
+EM01303,25,No,0,Travel_Rarely,Research & Development,1,Medical,Female,40,Research Scientist,2,2,3,Single,2096.0,No,18,2,2,25-34,0
+EM01307,39,No,0,Travel_Rarely,Research & Development,13,Medical,Female,94,Manager,2,3,3,Divorced,17123.0,Yes,13,19,15,35-45,0
+EM01336,55,No,0,Travel_Rarely,Research & Development,2,Medical,Female,58,Manager,3,3,3,Married,19187.0,No,14,19,9,Over 45,0
+EM01360,58,Yes,1,Travel_Rarely,Research & Development,7,Medical,Female,53,Manufacturing Director,1,2,3,Married,10008.0,Yes,14,10,5,Over 45,1
+EM01375,40,No,0,Travel_Rarely,Research & Development,2,Medical,Female,89,Healthcare Representative,3,3,4,Divorced,6377.0,No,20,12,11,35-45,0
+EM01377,34,No,0,Travel_Rarely,Research & Development,29,Medical,Male,86,Laboratory Technician,3,3,3,Married,5429.0,No,13,8,7,25-34,0
+EM01389,31,Yes,1,Travel_Rarely,Research & Development,22,Medical,Male,98,Manufacturing Director,3,2,3,Married,6179.0,Yes,15,10,6,25-34,1
+EM01422,54,No,0,Travel_Rarely,Research & Development,1,Medical,Female,54,Research Director,4,2,3,Single,17328.0,No,19,20,12,Over 45,0
+EM01443,47,No,0,Travel_Rarely,Research & Development,2,Medical,Female,82,Research Director,3,4,3,Married,17169.0,No,19,20,5,Over 45,0
+EM01472,53,No,0,Travel_Rarely,Research & Development,2,Medical,Male,39,Research Director,2,2,3,Single,16598.0,No,12,9,8,Over 45,0
+EM01543,37,No,0,Travel_Rarely,Research & Development,13,Medical,Male,47,Research Scientist,4,3,3,Married,4285.0,No,17,10,3,35-45,0
+EM01618,39,No,0,Travel_Rarely,Research & Development,10,Medical,Male,76,Manufacturing Director,1,3,3,Married,5377.0,No,13,7,7,35-45,0
+EM01623,21,No,0,Travel_Rarely,Research & Development,5,Medical,Male,97,Research Scientist,4,3,3,Single,3117.0,No,18,2,2,Under 25,0
+EM01640,37,No,0,Travel_Rarely,Research & Development,10,Medical,Female,71,Research Scientist,2,1,3,Married,3936.0,No,11,8,7,35-45,0
+EM01665,54,No,0,Travel_Rarely,Research & Development,22,Medical,Female,91,Manager,3,3,4,Married,17426.0,No,25,10,4,Over 45,0
+EM01674,49,No,0,Travel_Rarely,Research & Development,16,Medical,Female,74,Laboratory Technician,1,2,3,Divorced,2587.0,Yes,16,2,2,Over 45,0
+EM01696,34,No,0,Travel_Rarely,Research & Development,5,Medical,Male,57,Laboratory Technician,4,4,3,Married,3986.0,No,14,15,4,25-34,0
+EM01698,33,No,0,Travel_Rarely,Research & Development,21,Medical,Male,79,Laboratory Technician,2,3,3,Married,2028.0,No,18,14,2,25-34,0
+EM01789,46,No,0,Travel_Rarely,Research & Development,2,Medical,Male,46,Research Director,4,3,3,Divorced,19328.0,Yes,17,2,2,Over 45,0
+EM01800,39,No,0,Travel_Rarely,Research & Development,10,Medical,Male,65,Research Director,3,3,4,Single,13464.0,No,21,4,2,35-45,0
+EM01821,46,Yes,1,Travel_Rarely,Research & Development,21,Medical,Female,66,Healthcare Representative,2,4,4,Married,8926.0,No,22,9,3,Over 45,1
+EM01866,43,No,0,Travel_Rarely,Research & Development,6,Medical,Female,81,Manager,3,3,3,Married,4907.0,No,13,16,6,35-45,0
+EM01911,42,No,0,Travel_Rarely,Research & Development,6,Medical,Male,83,Research Director,1,4,3,Married,13348.0,No,13,13,5,35-45,0
+EM01916,31,No,0,Travel_Rarely,Research & Development,4,Medical,Female,62,Laboratory Technician,3,2,3,Divorced,3978.0,No,12,2,2,25-34,0
+EM01936,39,No,0,Travel_Rarely,Research & Development,9,Medical,Male,87,Manufacturing Director,1,3,4,Married,5151.0,No,25,10,7,35-45,0
+EM01952,26,No,0,Travel_Rarely,Research & Development,1,Medical,Male,95,Laboratory Technician,1,2,3,Single,2867.0,No,13,7,7,25-34,0
+EM01993,47,No,0,Travel_Rarely,Research & Development,25,Medical,Male,84,Healthcare Representative,3,3,4,Single,8633.0,No,23,17,12,Over 45,0
+EM02003,35,No,0,Travel_Rarely,Research & Development,11,Medical,Male,43,Laboratory Technician,3,3,3,Married,2660.0,Yes,11,2,2,35-45,0
+EM02009,33,No,0,Travel_Rarely,Research & Development,15,Medical,Female,95,Healthcare Representative,4,3,3,Married,4878.0,Yes,13,9,8,25-34,0
+EM02027,29,Yes,1,Travel_Rarely,Research & Development,1,Medical,Male,36,Research Scientist,4,4,3,Married,4787.0,Yes,14,2,2,25-34,1
+EM016,31,No,0,Travel_Rarely,Research & Development,26,Life Sciences,Male,31,Research Scientist,3,2,3,Divorced,2911.0,No,17,5,4,25-34,0
+EM0104,30,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,55,Laboratory Technician,4,2,3,Married,5126.0,Yes,12,10,3,25-34,0
+EM0284,22,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,60,Research Scientist,2,2,3,Divorced,2328.0,Yes,16,4,2,Under 25,0
+EM0296,51,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,81,Research Director,2,1,3,Married,12490.0,No,16,10,4,Over 45,0
+EM0304,36,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Male,62,Laboratory Technician,2,4,3,Single,5914.0,No,16,13,3,35-45,0
+EM0316,52,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,89,Laboratory Technician,4,2,3,Single,3212.0,No,15,2,2,Over 45,0
+EM0381,35,No,0,Travel_Rarely,Research & Development,22,Life Sciences,Female,71,Manager,2,2,3,Divorced,11996.0,No,18,7,6,35-45,0
+EM0426,31,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,32,Research Scientist,4,1,3,Divorced,2695.0,Yes,18,2,2,25-34,0
+EM0515,37,No,0,Travel_Rarely,Research & Development,14,Life Sciences,Female,95,Laboratory Technician,1,2,3,Divorced,3034.0,No,12,18,12,35-45,0
+EM0635,37,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,65,Manufacturing Director,2,2,3,Married,6447.0,No,12,6,4,35-45,0
+EM0683,34,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,42,Research Scientist,4,2,3,Married,2691.0,No,12,10,8,25-34,0
+EM0802,37,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Female,82,Research Scientist,1,2,3,Divorced,2782.0,Yes,13,5,4,35-45,0
+EM0836,42,No,0,Travel_Rarely,Research & Development,29,Life Sciences,Male,98,Manufacturing Director,2,2,3,Married,4434.0,No,13,9,7,35-45,0
+EM0872,22,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,33,Manufacturing Director,4,1,4,Married,4775.0,No,22,2,2,Under 25,0
+EM0924,36,No,0,Travel_Rarely,Research & Development,14,Life Sciences,Male,68,Healthcare Representative,4,2,3,Married,6586.0,Yes,17,16,4,35-45,0
+EM0976,52,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,70,Manager,4,2,3,Married,17099.0,No,15,9,7,Over 45,0
+EM01081,51,Yes,1,Travel_Rarely,Research & Development,4,Life Sciences,Male,34,Research Scientist,3,4,3,Married,2461.0,Yes,12,10,2,Over 45,1
+EM01102,28,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,50,Laboratory Technician,3,2,3,Divorced,2207.0,No,16,4,2,25-34,0
+EM01182,35,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,44,Manufacturing Director,2,4,3,Divorced,10274.0,No,18,7,6,35-45,0
+EM01196,37,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,56,Manufacturing Director,4,2,3,Married,6474.0,No,13,14,3,35-45,0
+EM01224,30,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,49,Laboratory Technician,3,2,3,Divorced,3491.0,No,13,10,8,25-34,0
+EM01244,27,No,0,Travel_Rarely,Research & Development,14,Life Sciences,Male,42,Research Scientist,1,2,3,Married,2235.0,Yes,14,9,6,25-34,0
+EM01275,26,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,53,Research Scientist,4,2,4,Single,2875.0,Yes,20,8,2,25-34,0
+EM01288,44,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,92,Manager,1,2,3,Divorced,19190.0,No,14,25,14,35-45,0
+EM01483,57,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,93,Research Scientist,3,2,4,Married,4900.0,No,24,12,2,Over 45,0
+EM01523,44,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Male,32,Research Director,1,4,3,Married,16328.0,No,13,20,14,35-45,0
+EM01529,35,No,0,Travel_Rarely,Research & Development,16,Life Sciences,Female,91,Healthcare Representative,2,1,3,Single,8606.0,No,19,11,3,35-45,0
+EM01580,34,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,45,Research Scientist,4,2,3,Married,5484.0,No,17,2,2,25-34,0
+EM01596,35,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Male,46,Laboratory Technician,3,2,3,Married,3407.0,No,17,10,6,35-45,0
+EM01641,40,No,0,Travel_Rarely,Research & Development,16,Life Sciences,Female,84,Manufacturing Director,4,2,3,Single,7945.0,Yes,15,4,3,35-45,0
+EM01857,46,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,82,Manufacturing Director,4,2,3,Divorced,8578.0,No,14,9,4,Over 45,0
+EM01888,45,No,0,Travel_Rarely,Research & Development,25,Life Sciences,Female,93,Manufacturing Director,4,2,3,Married,5906.0,No,13,9,3,35-45,0
+EM01969,54,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Female,67,Research Scientist,3,2,3,Married,2897.0,No,11,4,2,Over 45,0
+EM02031,42,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,56,Manager,3,2,3,Married,18880.0,No,11,22,4,35-45,0
+EM020,29,No,0,Travel_Rarely,Research & Development,21,Life Sciences,Female,51,Manufacturing Director,1,3,3,Divorced,9980.0,No,11,10,8,25-34,0
+EM028,34,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Female,53,Research Director,2,3,3,Single,11994.0,No,11,12,2,25-34,0
+EM0117,30,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,99,Healthcare Representative,4,3,3,Married,4152.0,No,19,11,10,25-34,0
+EM0161,56,Yes,1,Travel_Rarely,Research & Development,14,Life Sciences,Female,72,Research Scientist,2,3,3,Married,4963.0,Yes,18,5,4,Over 45,1
+EM0162,51,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,51,Research Director,3,3,3,Single,19537.0,No,13,20,15,Over 45,0
+EM0226,50,No,0,Travel_Rarely,Research & Development,11,Life Sciences,Female,53,Manager,2,3,3,Single,19926.0,No,15,5,4,Over 45,0
+EM0241,56,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Female,67,Research Scientist,1,3,3,Divorced,4257.0,Yes,18,2,2,Over 45,0
+EM0245,38,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Female,75,Laboratory Technician,4,3,3,Single,2288.0,No,12,2,2,35-45,0
+EM0259,52,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,65,Manager,3,3,3,Married,19999.0,No,14,33,11,Over 45,0
+EM0339,34,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,84,Manufacturing Director,1,3,3,Married,5957.0,No,13,11,5,25-34,0
+EM0373,36,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,47,Laboratory Technician,4,3,3,Married,3210.0,No,11,15,10,35-45,0
+EM0391,37,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,42,Research Scientist,4,3,3,Single,2115.0,No,12,17,5,35-45,0
+EM0461,38,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,92,Research Director,4,3,3,Divorced,11510.0,Yes,14,11,2,35-45,0
+EM0493,31,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,42,Research Scientist,2,3,3,Single,2657.0,Yes,16,2,2,25-34,0
+EM0501,36,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,96,Research Scientist,3,3,3,Married,2543.0,No,13,2,2,35-45,0
+EM0520,43,No,0,Travel_Rarely,Research & Development,12,Life Sciences,Male,59,Research Director,2,3,3,Divorced,14336.0,No,11,25,3,35-45,0
+EM0530,31,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,98,Laboratory Technician,1,3,3,Married,2218.0,No,12,4,3,25-34,0
+EM0569,50,No,0,Travel_Rarely,Research & Development,29,Life Sciences,Male,88,Manager,3,3,3,Married,17046.0,No,15,27,15,Over 45,0
+EM0577,35,No,0,Travel_Rarely,Research & Development,22,Life Sciences,Male,46,Laboratory Technician,3,3,3,Single,4230.0,No,15,5,4,35-45,0
+EM0579,34,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,62,Research Scientist,3,3,3,Divorced,2768.0,No,12,7,5,25-34,0
+EM0601,40,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,75,Manufacturing Director,3,3,3,Single,13237.0,No,15,20,5,35-45,0
+EM0659,42,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,81,Healthcare Representative,4,3,3,Married,4089.0,No,13,10,2,35-45,0
+EM0691,35,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,82,Research Scientist,4,3,3,Single,6646.0,No,13,17,11,35-45,0
+EM0727,32,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Female,39,Research Director,4,3,3,Single,11159.0,No,15,7,7,25-34,0
+EM0741,28,Yes,1,Travel_Rarely,Research & Development,1,Life Sciences,Female,67,Research Scientist,2,3,3,Single,2216.0,Yes,13,7,3,25-34,1
+EM0769,53,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,86,Laboratory Technician,4,3,3,Single,2450.0,No,17,2,2,Over 45,0
+EM0825,58,Yes,1,Travel_Rarely,Research & Development,2,Life Sciences,Male,31,Research Director,2,3,3,Single,19246.0,Yes,12,31,13,Over 45,1
+EM0826,35,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,40,Research Scientist,3,3,3,Single,2506.0,No,13,2,2,35-45,0
+EM0830,32,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Female,98,Manufacturing Director,3,3,3,Married,6162.0,No,12,14,6,25-34,0
+EM0880,35,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Female,66,Manufacturing Director,3,3,4,Married,10685.0,Yes,20,17,5,35-45,0
+EM0901,53,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Female,72,Research Director,4,3,3,Single,14275.0,No,18,12,3,Over 45,0
+EM0913,44,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Male,61,Research Scientist,1,3,3,Married,2559.0,Yes,13,8,7,35-45,0
+EM01022,48,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,97,Healthcare Representative,3,3,3,Single,4240.0,No,13,2,2,Over 45,0
+EM01024,48,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Male,78,Healthcare Representative,3,3,3,Single,10999.0,No,14,15,4,Over 45,0
+EM01026,39,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Female,65,Manufacturing Director,4,3,3,Married,12742.0,No,16,21,11,35-45,0
+EM01027,27,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,47,Manufacturing Director,4,3,3,Married,4227.0,No,18,3,2,25-34,0
+EM01032,59,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,69,Manufacturing Director,4,3,3,Single,13726.0,Yes,13,5,4,Over 45,0
+EM01042,36,Yes,1,Travel_Rarely,Research & Development,16,Life Sciences,Female,43,Laboratory Technician,1,3,3,Single,2743.0,No,16,17,15,35-45,1
+EM01118,52,No,0,Travel_Rarely,Research & Development,7,Life Sciences,Male,87,Healthcare Representative,2,3,3,Single,10445.0,No,19,8,4,Over 45,0
+EM01162,27,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,55,Research Scientist,3,3,3,Married,2539.0,No,13,4,2,25-34,0
+EM01246,44,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,72,Research Scientist,4,3,3,Married,2011.0,No,13,10,7,35-45,0
+EM01291,35,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,66,Research Scientist,3,3,3,Married,3506.0,Yes,14,3,2,35-45,0
+EM01294,36,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,53,Manufacturing Director,2,3,3,Single,5410.0,Yes,11,16,5,35-45,0
+EM01308,58,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Male,88,Research Scientist,3,3,3,Divorced,2372.0,No,12,2,2,Over 45,0
+EM01346,40,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,98,Research Scientist,4,3,3,Single,4661.0,No,13,9,8,35-45,0
+EM01373,56,No,0,Travel_Rarely,Research & Development,23,Life Sciences,Male,68,Manufacturing Director,2,3,3,Married,13402.0,Yes,12,19,15,Over 45,0
+EM01405,27,Yes,1,Travel_Rarely,Research & Development,17,Life Sciences,Female,51,Research Scientist,3,3,3,Single,2394.0,Yes,13,8,7,25-34,1
+EM01525,39,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,32,Manufacturing Director,2,3,3,Single,8376.0,No,18,2,2,35-45,0
+EM01549,33,No,0,Travel_Rarely,Research & Development,28,Life Sciences,Male,79,Laboratory Technician,3,3,3,Married,5207.0,Yes,12,15,5,25-34,0
+EM01555,32,No,0,Travel_Rarely,Research & Development,5,Life Sciences,Female,67,Research Scientist,2,3,3,Married,5878.0,No,12,7,2,25-34,0
+EM01628,40,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Female,80,Manufacturing Director,3,3,3,Married,10435.0,No,13,18,14,35-45,0
+EM01658,34,No,0,Travel_Rarely,Research & Development,3,Life Sciences,Female,66,Research Scientist,2,3,3,Divorced,5433.0,No,12,11,7,25-34,0
+EM01661,49,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Female,41,Healthcare Representative,3,3,3,Married,13966.0,Yes,19,15,2,Over 45,0
+EM01666,43,No,0,Travel_Rarely,Research & Development,15,Life Sciences,Male,65,Research Director,3,3,4,Married,17603.0,No,24,14,6,35-45,0
+EM01701,34,No,0,Travel_Rarely,Research & Development,19,Life Sciences,Female,35,Research Scientist,4,3,3,Married,2929.0,No,12,10,8,25-34,0
+EM01703,44,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,96,Healthcare Representative,4,3,3,Married,7879.0,Yes,19,8,6,35-45,0
+EM01790,36,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,90,Healthcare Representative,1,3,3,Married,8321.0,Yes,13,12,5,35-45,0
+EM01798,33,No,0,Travel_Rarely,Research & Development,8,Life Sciences,Male,90,Research Scientist,1,3,3,Married,3143.0,No,19,10,7,25-34,0
+EM01827,47,No,0,Travel_Rarely,Research & Development,4,Life Sciences,Female,92,Manufacturing Director,2,3,3,Divorced,4907.0,Yes,12,22,14,Over 45,0
+EM01829,40,No,0,Travel_Rarely,Research & Development,12,Life Sciences,Female,47,Healthcare Representative,1,3,3,Divorced,4907.0,No,12,7,7,35-45,0
+EM01856,47,No,0,Travel_Rarely,Research & Development,9,Life Sciences,Female,64,Laboratory Technician,3,3,3,Single,4907.0,No,12,2,2,Over 45,0
+EM01867,48,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Male,91,Research Director,2,3,3,Married,4907.0,No,12,22,12,Over 45,0
+EM01892,40,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,98,Manager,1,3,3,Divorced,16823.0,No,11,19,11,35-45,0
+EM01903,44,No,0,Travel_Rarely,Research & Development,1,Life Sciences,Male,78,Healthcare Representative,1,3,3,Married,5033.0,No,15,2,2,35-45,0
+EM02010,32,No,0,Travel_Rarely,Research & Development,29,Life Sciences,Female,49,Laboratory Technician,2,3,3,Single,2837.0,No,13,6,4,25-34,0
+EM02017,37,No,0,Travel_Rarely,Research & Development,10,Life Sciences,Female,42,Research Director,4,3,4,Married,13744.0,Yes,25,16,6,35-45,0
+EM02048,40,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Male,52,Research Scientist,3,3,3,Single,2809.0,No,14,2,2,35-45,0
+EM01246,44,No,0,Travel_Rarely,Research & Development,2,Life Sciences,Female,72,Research Scientist,4,3,3,Married,4907.0,No,13,10,7,35-45,0
+EM01291,35,No,0,Travel_Rarely,Research & Development,6,Life Sciences,Male,66,Research Scientist,3,3,3,Married,4907.0,Yes,14,3,2,35-45,0
